@@ -1,11 +1,14 @@
+@font-face{font-family:"Lexend";src:url("fonts/lexend-regular.woff") format("woff");font-weight:300 449;font-display:swap}
+@font-face{font-family:"Lexend";src:url("fonts/lexend-medium.woff") format("woff");font-weight:450 599;font-display:swap}
+@font-face{font-family:"Lexend";src:url("fonts/lexend-bold.woff") format("woff");font-weight:600 900;font-display:swap}
 /* Chemie-Labor 8 – Gestaltung
    Farben: Laborpapier hell, Tintenblau, Akzentfarbe je Kapitel (--k) */
 :root{
   --papier:#f7f4ec; --karte:#ffffff; --tinte:#1d2a3a; --grau:#5b6573; --linie:#dcd6c8;
   --blau:#2e86ab; --gruen:#2a9d55; --rot:#d62828; --gelb:#f4b400;
   --k:#2e86ab; --radius:14px; --schatten:0 2px 0 rgba(29,42,58,.08),0 6px 18px rgba(29,42,58,.06);
-  --schrift:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
-  --titel:"Fredoka","Atkinson Hyperlegible",system-ui,sans-serif;
+  --schrift:"Lexend",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --titel:"Lexend",system-ui,sans-serif;
   font-size:17px;
 }
 html.gross{font-size:20px}

@@ -2,17 +2,7 @@
 
 ## Kapitel 5: 🍮 Die chemische Reaktion
 
-*Neue Stoffe entstehen – vom Zucker zum Karamell · ca. 4 Wochen*
-
-💻 Lernseite: Kapitel 5 · 📘 Schulbuch: Thema „Chemische Reaktion / Kennzeichen / Energie bei Reaktionen / Massenerhaltung“, Seite: ________
-
-**🎯 Das lernst du:**
-
-- Ich kann physikalische Vorgänge und chemische Reaktionen unterscheiden.
-- Ich kenne die zwei Kennzeichen einer chemischen Reaktion.
-- Ich kann eine Wortgleichung aufstellen und Edukte und Produkte benennen.
-- Ich kann exotherme und endotherme Reaktionen unterscheiden.
-- Ich weiß: Bei einer Reaktion geht keine Masse verloren.
+*Lerntext, Beispiel, Labor und Selbsttest: Lernseite Kapitel 5 · Schulbuch: „Chemische Reaktion / Kennzeichen / Energie bei Reaktionen / Massenerhaltung“*
 
 ### 🚪 Einstieg: Ist das noch Zucker?
 
@@ -22,68 +12,12 @@ Weißer Zucker wird in einer Pfanne erhitzt. Erst schmilzt er. Dann wird er gold
 
 _______________________________________________________________
 
-_______________________________________________________________
-
-### 📖 Lerntext
-
-#### 1. Physikalischer Vorgang oder chemische Reaktion?
-
-Beim physikalischen Vorgang ändert sich nur der Zustand oder die Form. Der Stoff bleibt derselbe. Beispiele: Eis schmilzt, Zucker löst sich in Wasser, Papier wird zerschnitten.
-
-Bei einer **chemischen Reaktion** entstehen **neue Stoffe mit neuen Eigenschaften**. Beispiele: Zucker wird zu Karamell, Holz verbrennt, Eisen rostet, Brot wird getoastet.
-
-#### 2. Kennzeichen einer chemischen Reaktion
-
-Jede chemische Reaktion hat **zwei Kennzeichen**:
-
-1. **Stoffumwandlung:** Aus den Ausgangsstoffen entstehen neue Stoffe.
-2. **Energieumwandlung:** Energie wird abgegeben (Wärme, Licht) oder aufgenommen.
-
-Daran erkennst du eine Reaktion oft: neue Farbe, neuer Geruch, Gasbläschen, Licht oder Wärme, eine Trübung (Niederschlag).
-
-#### 3. Wortgleichung: Edukte und Produkte
-
-Eine Reaktion schreibt man als Wortgleichung. Links stehen die Ausgangsstoffe (Edukte). Rechts stehen die neuen Stoffe (Produkte). Der Pfeil bedeutet „reagiert zu“.
-
-Eisen + Schwefel → Eisensulfid
-
-Zucker → Karamell + Wasser(dampf)
-
-Erhitzt man Karamell weiter, wird er schwarz. Dann ist Kohlenstoff entstanden. Der Zucker wurde zerlegt. Zerlegen heißt Analyse, Aufbauen heißt Synthese.
-
-#### 4. Energie bei Reaktionen
-
-**Exotherme** Reaktionen geben Wärme ab. Einmal gestartet, laufen sie von selbst weiter, z. B. eine Verbrennung.
-
-**Endotherme** Reaktionen brauchen ständig Wärme. Hört man auf zu erhitzen, stoppt die Reaktion, z. B. beim Karamellisieren.
-
-Viele Reaktionen brauchen einen Anstoß zum Start, die Aktivierungsenergie: Ein Streichholz muss man reiben, eine Kerze anzünden.
-
-#### 5. Nichts geht verloren
-
-Der Forscher Antoine Lavoisier hat vor über 200 Jahren genau gewogen. Bei einer Reaktion in einem geschlossenen Gefäß ist die Masse vorher und nachher gleich.
-
-Masse der Edukte = Masse der Produkte
-
-Verbranntes Holz scheint leichter zu werden. Der Grund: Es entstehen Gase, die in die Luft entweichen.
-
-### 💡 Merke
+### 💡 Das Wichtigste
 
 - Chemische Reaktion: Neue Stoffe mit neuen Eigenschaften entstehen (Stoffumwandlung) und Energie wird umgesetzt (Energieumwandlung).
 - Wortgleichung: Edukte → Produkte. Beispiel: Zucker → Karamell + Wasser.
 - Exotherm = gibt Wärme ab. Endotherm = braucht ständig Wärme.
 - Bei einer Reaktion bleibt die Gesamtmasse gleich.
-
-### ✏️ Beispiel: Reaktion erkennen und Wortgleichung schreiben
-
-**Aufgabe:** Eisenpulver und gelbes Schwefelpulver werden gemischt und mit einem glühenden Draht angestoßen. Das Gemisch glüht von selbst durch. Danach liegt ein grauschwarzer Stoff da. Er wird nicht mehr vom Magneten angezogen. Ist das eine chemische Reaktion?
-
-1. Stoffumwandlung? Ja: Der neue Stoff ist grauschwarz und nicht magnetisch – neue Eigenschaften.
-2. Energieumwandlung? Ja: Das Gemisch glüht, Wärme und Licht werden frei.
-3. Edukte: Eisen und Schwefel. Produkt: Eisensulfid.
-4. Wortgleichung: Eisen + Schwefel → Eisensulfid. Die Reaktion läuft von selbst weiter, also exotherm.
-
-**Ergebnis:** Es ist eine exotherme chemische Reaktion: Eisen + Schwefel → Eisensulfid.
 
 ### ✍️ Aufgaben
 
@@ -120,24 +54,6 @@ Die Ausgangsstoffe heißen __________, die neuen Stoffe heißen __________. Eine
 **Aufgabe 5.5 (★ Zusatz):** In einem geschlossenen Glas reagieren 5,6 g Eisen mit 3,2 g Schwefel vollständig. Wie viel Gramm Eisensulfid entstehen?
 
 Es entstehen __________ g Eisensulfid.
-
-**Aufgabe 5.6 (★ Zusatz):** Erkläre, warum ein Lagerfeuer nach dem Abbrennen weniger wiegt, obwohl bei Reaktionen keine Masse verloren geht.
-
-
-_______________________________________________________________
-
-_______________________________________________________________
-
-_______________________________________________________________
-
-
-### 💻 Labor-Aufgabe: Karamell-Küche (virtuell)
-
-*Öffne auf der Lernseite Kapitel 5 → Labor. Erhitze den Zucker. Beobachte Farbe, Geruch und Temperatur. Lass ihn danach abkühlen. Wird er wieder zu weißem Zucker?*
-
-**Aufgabe 5.L1:** Notiere deine Beobachtungen aus dem Labor.
-
-Bei etwa __________ °C schmilzt der Zucker. Danach wird er goldgelb und dann __________. Bei sehr starkem Erhitzen wird er __________. Nach dem Abkühlen ist er __________ weißer Zucker (wieder / nicht wieder).
 
 ### 🔬 Versuch vor Ort: Wir stellen Karamell her
 
@@ -184,22 +100,7 @@ _______________________________________________________________
 
    _______________________________________________________________
 
-### ✅ Selbsttest Kapitel 5
-
-1. Was ist eine chemische Reaktion?  
-   ☐ a) Wasser gefriert   ☐ b) Salz löst sich   ☐ c) Brot wird getoastet
-2. Die zwei Kennzeichen einer chemischen Reaktion sind …  
-   ☐ a) Stoffumwandlung und Energieumwandlung   ☐ b) Schmelzen und Sieden   ☐ c) Farbe und Geruch
-3. In der Wortgleichung stehen die Produkte …  
-   ☐ a) rechts vom Pfeil   ☐ b) über dem Pfeil   ☐ c) links vom Pfeil
-4. Eine Kerzenflamme gibt Wärme ab. Die Reaktion ist …  
-   ☐ a) endotherm   ☐ b) keine Reaktion   ☐ c) exotherm
-5. Was passiert mit der Masse bei einer Reaktion im geschlossenen Gefäß?  
-   ☐ a) Sie wird größer   ☐ b) Sie bleibt gleich   ☐ c) Sie wird kleiner
-
-Meine Punkte: ____ von 5
-
-### Das kann ich jetzt
+### ✅ Das kann ich jetzt
 
 | Ich kann … | 😃 | 😐 | 😟 |
 |---|:-:|:-:|:-:|

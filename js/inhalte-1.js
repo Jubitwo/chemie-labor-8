@@ -89,7 +89,7 @@ window.KAPITEL.push(
     ]
   },
   aufgaben: [
-    { id: "1.1", typ: "wf", frage: "Richtig oder falsch? Kreuze an.",
+    { id: "1.1", typ: "wf", online: true, frage: "Richtig oder falsch? Kreuze an.",
       tipp: "Lies noch einmal die Regeln im Abschnitt „Die wichtigsten Regeln im Chemieraum“.",
       aussagen: [
         ["Im Chemieraum darf ich etwas trinken, wenn ich Durst habe.", false],
@@ -202,7 +202,7 @@ window.KAPITEL.push(
     id: "stoffe", titel: "Labor: Stoff-Detektiv",
     auftrag: "Du bekommst eine unbekannte Stoffprobe. Mache die Tests und notiere die Ergebnisse. Finde heraus, welcher Stoff es ist.",
     aufgaben: [
-      { id: "2.L1", typ: "frei", zeilen: 3, frage: "Notiere den Steckbrief deiner ersten Probe (Aussehen, Magnet, Löslichkeit, Strom, Dichte). Welcher Stoff war es?",
+      { id: "2.L1", typ: "frei", online: true, zeilen: 3, frage: "Notiere den Steckbrief deiner ersten Probe (Aussehen, Magnet, Löslichkeit, Strom, Dichte). Welcher Stoff war es?",
         muster: "Beispiel Probe Eisen: grau glänzend, magnetisch, nicht löslich, leitet Strom, Dichte 7,9 g/cm³ → Eisen." },
       { id: "2.L2", typ: "frei", zeilen: 2, online: true, frage: "Mit welchem Test kannst du Zucker und Salz am sichersten unterscheiden?",
         muster: "Mit dem Strom-Test der Lösung: Salzlösung leitet den Strom, Zuckerlösung nicht. (Auch Erhitzen: Zucker schmilzt und wird braun, Salz nicht.)" }
@@ -212,7 +212,7 @@ window.KAPITEL.push(
     { id: "2.1", typ: "zuordnen", frage: "Ist das ein Stoff oder ein Gegenstand? Ordne zu.",
       tipp: "Frage dich: Hat es eine bestimmte Form (Gegenstand) oder ist es ein Material (Stoff)?",
       paare: [["Nagel", "Gegenstand"], ["Eisen", "Stoff"], ["Glas (Material)", "Stoff"], ["Trinkflasche", "Gegenstand"], ["Holz", "Stoff"]] },
-    { id: "2.2", typ: "zuordnen", frage: "Welches Messgerät oder welcher Versuch gehört zu welcher Eigenschaft?",
+    { id: "2.2", typ: "zuordnen", online: true, frage: "Welches Messgerät oder welcher Versuch gehört zu welcher Eigenschaft?",
       tipp: "Temperaturen misst man mit dem Thermometer, Massen mit der Waage.",
       paare: [["Schmelztemperatur", "Thermometer"], ["Magnetisierbarkeit", "Magnet"], ["elektrische Leitfähigkeit", "Stromkreis mit Lämpchen"], ["Masse", "Waage"], ["Volumen einer Flüssigkeit", "Messzylinder"]] },
     { id: "2.3", typ: "luecke", frage: "Berechne die Dichte. Schreibe nur die Zahl (mit Komma).",
@@ -307,7 +307,7 @@ window.KAPITEL.push(
     id: "teilchen", titel: "Labor: Teilchen-Simulator",
     auftrag: "Verändere die Temperatur mit dem Regler. Beobachte die Wasserteilchen. Wann ändert sich der Aggregatzustand?",
     aufgaben: [
-      { id: "3.L1", typ: "luecke", frage: "Lies die Temperaturen im Simulator ab.",
+      { id: "3.L1", typ: "luecke", online: true, frage: "Lies die Temperaturen im Simulator ab.",
         text: "Wasser schmilzt bei ___ °C. Wasser siedet bei ___ °C. Bei −20 °C ist Wasser ___.",
         loesungen: [["0"], ["100"], ["fest"]] },
       { id: "3.L2", typ: "frei", zeilen: 2, online: true, frage: "Beschreibe, was mit der Bewegung der Teilchen passiert, wenn du die Temperatur erhöhst.",
@@ -323,7 +323,7 @@ window.KAPITEL.push(
     { id: "3.2", typ: "zuordnen", frage: "Ordne die Zustandsänderung dem richtigen Namen zu.",
       tipp: "Nutze die Tabelle „Zustandsänderungen“.",
       paare: [["fest → flüssig", "Schmelzen"], ["flüssig → gasförmig", "Verdampfen"], ["gasförmig → flüssig", "Kondensieren"], ["flüssig → fest", "Erstarren"], ["fest → gasförmig", "Sublimieren"]] },
-    { id: "3.3", typ: "zuordnen", frage: "Welcher Aggregatzustand passt zur Beschreibung?",
+    { id: "3.3", typ: "zuordnen", online: true, frage: "Welcher Aggregatzustand passt zur Beschreibung?",
       tipp: "Im Gas sind die Teilchen am weitesten voneinander entfernt.",
       paare: [["Teilchen eng und geordnet, schwingen auf der Stelle", "fest"], ["Teilchen nah, aber gleiten aneinander vorbei", "flüssig"], ["Teilchen weit entfernt, fliegen frei herum", "gasförmig"]] },
     { id: "3.4", typ: "wf", frage: "Richtig oder falsch?",
@@ -423,7 +423,7 @@ window.KAPITEL.push(
     ]
   },
   aufgaben: [
-    { id: "4.1", typ: "zuordnen", frage: "Reinstoff oder Gemisch? Ordne zu.",
+    { id: "4.1", typ: "zuordnen", online: true, frage: "Reinstoff oder Gemisch? Ordne zu.",
       tipp: "Luft besteht aus mehreren Gasen. Milch enthält Wasser, Fett und Eiweiß.",
       paare: [["destilliertes Wasser", "Reinstoff"], ["Luft", "Gemisch"], ["Kupfer", "Reinstoff"], ["Milch", "Gemisch"], ["Meerwasser", "Gemisch"]] },
     { id: "4.2", typ: "zuordnen", frage: "Wie heißt das Gemisch?",
@@ -518,7 +518,7 @@ window.KAPITEL.push(
     id: "reaktion", titel: "Labor: Karamell-Küche (virtuell)",
     auftrag: "Erhitze den Zucker. Beobachte Farbe, Geruch und Temperatur. Lass ihn danach abkühlen. Wird er wieder zu weißem Zucker?",
     aufgaben: [
-      { id: "5.L1", typ: "luecke", frage: "Notiere deine Beobachtungen aus dem Labor.",
+      { id: "5.L1", typ: "luecke", online: true, frage: "Notiere deine Beobachtungen aus dem Labor.",
         text: "Bei etwa ___ °C schmilzt der Zucker. Danach wird er goldgelb und dann ___. Bei sehr starkem Erhitzen wird er ___. Nach dem Abkühlen ist er ___ weißer Zucker (wieder / nicht wieder).",
         loesungen: [["185", "ca. 185", "etwa 185", "186", "180", "190"], ["braun"], ["schwarz"], ["nicht wieder", "nicht"]] },
       { id: "5.L2", typ: "frei", zeilen: 3, online: true, frage: "Begründe mit den zwei Kennzeichen, dass beim Karamellisieren eine chemische Reaktion abläuft.",
@@ -545,7 +545,7 @@ window.KAPITEL.push(
       tipp: "Masse der Edukte = Masse der Produkte. Addiere.",
       text: "Es entstehen ___ g Eisensulfid.",
       loesungen: [["8,8"]] },
-    { id: "5.6", typ: "frei", zeilen: 3, stern: true, frage: "Erkläre, warum ein Lagerfeuer nach dem Abbrennen weniger wiegt, obwohl bei Reaktionen keine Masse verloren geht.",
+    { id: "5.6", typ: "frei", online: true, zeilen: 3, stern: true, frage: "Erkläre, warum ein Lagerfeuer nach dem Abbrennen weniger wiegt, obwohl bei Reaktionen keine Masse verloren geht.",
       tipp: "Was steigt vom Feuer in die Luft auf?",
       muster: "Beim Verbrennen entstehen Gase (Kohlenstoffdioxid und Wasserdampf). Sie steigen in die Luft auf und werden nicht mitgewogen. Zusammen mit den Gasen wäre die Masse gleich." }
   ],

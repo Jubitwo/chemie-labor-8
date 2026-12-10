@@ -120,9 +120,9 @@ const CSS = `@page{size:A4;margin:14mm 14mm 16mm}
 body{font-family:"Atkinson Hyperlegible",Arial,sans-serif;font-size:11pt;line-height:1.4;color:#1d2a3a;margin:0}
 h1{font-size:26pt;margin:0 0 6mm} h2{font-size:15pt;margin:0 0 2mm;border-bottom:3px solid var(--k,#2e86ab);padding-bottom:1mm} h3{font-size:12.5pt;margin:4mm 0 1.5mm;color:var(--k,#2e86ab);break-after:avoid} h4{margin:3mm 0 1mm;break-after:avoid}
 p{margin:1.2mm 0} ul,ol{margin:1mm 0;padding-left:6mm} li{margin:.4mm 0}
-.seite{break-before:page} .deck{text-align:center;padding-top:30mm}
+.seite{break-before:page} .deck{text-align:center;padding-top:8mm}.deck h1{font-size:24pt;margin:2mm 0 3mm}.deck .gross{font-size:48pt}.inhalt{margin:6mm 0 4mm;text-align:left}.namenfeld{margin:6mm auto 0!important}
 .deck .gross{font-size:72pt}.namenfeld{margin:16mm auto 0;width:120mm;text-align:left;font-size:13pt}.namenfeld div{border-bottom:1px solid #333;height:11mm;margin-bottom:3mm}
-.kapkopf{background:var(--k);color:#fff;padding:3mm 5mm;border-radius:3mm;margin-bottom:2mm}.kapkopf h2{border:0;color:#fff;margin:0;font-size:19pt}
+.kapkopf{background:var(--k);color:#fff;padding:2mm 5mm;border-radius:3mm;margin-bottom:1.5mm;display:flex;align-items:center;gap:4mm}.kapkopf h2{border:0;color:#fff;margin:0;font-size:17pt}.kn{font-size:10pt;opacity:.9;white-space:nowrap}.merke ul{margin:.5mm 0}.merke li{margin:.8mm 0}.einst p{margin:1mm 0}
 .box{border:1.5px solid #c9d1da;border-radius:3mm;padding:2mm 3.5mm;margin:2.5mm 0;break-inside:avoid}
 .box::after{content:"";display:block;clear:both}
 .lern{break-inside:auto}.merke{border:2px dashed var(--k);background:#f7f9fb}.einst{background:#fff8e1;border-color:#f4b400}
@@ -166,55 +166,55 @@ const LEISTE = `<div id="leiste">📒 Arbeitsheft Chemie 8 &nbsp; <select id="ka
 <button onclick="window.print()">🖨 Drucken / als PDF speichern</button><a href="../index.html#/heft">← zur Lernseite</a><span style="opacity:.75">Tipp: Im Druckfenster „Hintergrundgrafiken“ einschalten.</span></div>
 `;
 
-let html = `<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Arbeitsheft Chemie Klasse 8</title><style>${CSS}</style></head><body>${LEISTE}<div class="blatt">
-<section class="deck" data-kap="start"><div class="gross">⚗️</div><h1>Arbeitsheft Chemie<br>Klasse 8</h1><p style="font-size:14pt">Werkrealschule · Baden-Württemberg</p>
-<p>Passend zur Lernseite <b>Chemie-Labor 8</b> und zum Schulbuch<br>„Fachwerk Chemie Baden-Württemberg, Gesamtband“ (Cornelsen)</p>
-<div class="namenfeld">Name:<div></div>Klasse:<div></div>Schuljahr:<div></div></div></section>
-<section class="seite" data-kap="start"><h2>Inhalt</h2><table><tr><th>Kapitel</th><th>Thema</th><th>Zeit</th><th>Erledigt</th></tr>${KAP.map(k => `<tr><td>${k.nr}</td><td>${k.icon} ${k.titel}</td><td>ca. ${k.wochen} Wochen</td><td>☐</td></tr>`).join("")}<tr><td>–</td><td>📖 Anhang: Wörterbuch · Periodensystem · Gefahrensymbole</td><td></td><td></td></tr></table>
-<h3>So arbeitest du mit diesem Heft</h3><ol><li>Jedes Kapitel beginnt mit einem <b>Einstieg</b>. Schreibe deine Vermutung auf.</li><li>Lies den <b>Lerntext</b>. Mehr Erklärungen, Bilder und Vorlesen gibt es auf der Lernseite.</li><li>Im Kasten <b>Merke</b> steht das Wichtigste. Lerne es!</li><li>Die <b>Aufgaben</b> haben dieselben Nummern wie auf der Lernseite (z. B. 2.3). Dort kannst du deine Lösung prüfen und einen <b>Tipp</b> holen.</li><li>Aufgaben mit <span class="st">★ Zusatz</span> sind für Profis. Die anderen Aufgaben machen alle.</li><li>Am Ende: <b>Selbsttest</b>, <b>Das kann ich</b> und der <b>Rückblick</b> auf deine Vermutung.</li></ol>
-<h3>Symbole</h3><p>🚪 Einstieg · 📖 Lerntext · 💡 Merke · ✏️ Beispiel · ✍️ Aufgaben · 💻 Labor auf der Lernseite · 🔬 Versuch vor Ort · ✅ Selbsttest · 🔁 Rückblick</p>
-<p class="hinw">Die Lernseite findest du unter: jubitwo.github.io/chemie-labor-8</p></section>`;
-let mdAll = `# Arbeitsheft Chemie – Klasse 8 (Werkrealschule, Baden-Württemberg)\n\nPassend zur Lernseite **Chemie-Labor 8** und zum Schulbuch „Fachwerk Chemie Baden-Württemberg, Gesamtband“ (Cornelsen).\n\nName: ____________________  Klasse: ______  Schuljahr: ________\n\n## Inhalt\n\n| Kapitel | Thema | Zeit |\n|---|---|---|\n${KAP.map(k => `| ${k.nr} | ${k.icon} ${k.titel} | ca. ${k.wochen} Wochen |`).join("\n")}\n\n---\n\n`;
-
-KAP.forEach(k => {
+// Kurzfassung (Dezember 2026): pro Kapitel eine Doppelseite – Einstieg, Das Wichtigste (Merke), Aufgaben, Das kann ich, Rückblick.
+// Lerntext, Beispiel, Selbsttest, Labor-Aufgaben und Wörterbuch stehen auf der Lernseite (und im Schulbuch).
+const EXTRA = { 1: () => piktoReihe(), 6: () => `<div class="hbalken"><span style="width:78%;background:#5fa8d3">Stickstoff 78 %</span><span style="width:21%;background:#e4572e">Sauerstoff 21 %</span><span style="width:1%;background:#888"></span></div><p class="hinw">Rest (ca. 1 %): Edelgase, Kohlenstoffdioxid</p>`, 9: () => phTabelle() };
+function kapitelHTML(k) {
   const kopf = `--k:${k.farbe}`;
-  const auf = k.aufgaben.filter(imHeft), lab = k.labor.aufgaben.filter(imHeft);
-  let h = `<section class="seite" style="${kopf}" data-kap="${k.nr}"><div class="kapkopf" style="background:${k.farbe}"><small>Kapitel ${k.nr} · ca. ${k.wochen} Wochen</small><h2>${k.icon} ${k.titel}</h2>${k.untertitel}</div>
-  <p class="web">💻 Lernseite: Kapitel ${k.nr} · 📘 Schulbuch: Thema „${k.buch.thema}“${k.buch.seiten ? `, S. ${k.buch.seiten}` : ", Seite: ________"}</p>
-  <div class="box"><b>🎯 Das lernst du:</b><ul>${k.ziele.map(z => `<li>${z}</li>`).join("")}</ul></div>
-  <div class="box einst">${hbilder(k.einstieg.bild)}<h3 style="margin-top:0">🚪 Einstieg: ${k.einstieg.titel}</h3><p>${plain(k.einstieg.text)}</p><p><b>🤔 ${plain(k.einstieg.frage)}</b></p>${linien(3)}</div>
-  <h3>📖 Lerntext</h3>${k.abschnitte.map((a, i) => `<div class="box lern">${hbilder(a.bild)}<h4 style="margin-top:0">${i + 1}. ${a.titel}</h4>${fett(ANHANG(a.text))}</div>`).join("")}
-  <div class="box merke"><h3 style="margin-top:0">💡 Merke</h3><ul>${k.merke.map(m => `<li><b>${plain(m)}</b></li>`).join("")}</ul></div>
-  <div class="box"><h3 style="margin-top:0">✏️ Beispiel: ${k.beispiel.titel}</h3><p><b>Aufgabe:</b> ${plain(k.beispiel.aufgabe)}</p><ol>${k.beispiel.schritte.map(s => `<li>${plain(s).replace(/^\d\.\s*/, "")}</li>`).join("")}</ol><p><b>Ergebnis:</b> ${plain(k.beispiel.ergebnis)}</p></div>
+  const auf = [...k.aufgaben, ...k.labor.aufgaben].filter(imHeft);
+  let h = `<section class="seite kap" style="${kopf}" data-kap="${k.nr}"><div class="kapkopf" style="background:${k.farbe}"><span class="kn">Kapitel ${k.nr}</span><h2>${k.icon} ${k.titel}</h2></div>
+  <p class="web">📖 Lerntext, Beispiel, Labor und Selbsttest: Lernseite Kapitel ${k.nr} · 📘 Schulbuch: „${k.buch.thema}“${k.buch.seiten ? `, S. ${k.buch.seiten}` : ", S. ______"}</p>
+  <div class="box einst"><b>🚪 Einstieg: ${k.einstieg.titel}.</b> ${plain(k.einstieg.text)}<p><b>🤔 ${plain(k.einstieg.frage)}</b></p>${linien(2)}</div>
+  <div class="box merke"><h3 style="margin-top:0">💡 Das Wichtigste</h3><ul>${k.merke.map(m => `<li>${plain(m)}</li>`).join("")}</ul>${EXTRA[k.nr] ? EXTRA[k.nr]() : ""}</div>
   <h3>✍️ Aufgaben</h3>${auf.map(aufgabeHTML).join("")}
-  ${lab.length ? `<h3>💻 Labor-Aufgabe: ${k.labor.titel.replace("Labor: ", "")}</h3><p class="hinw">Öffne auf der Lernseite Kapitel ${k.nr} → Labor. ${plain(k.labor.auftrag)}</p>${lab.map(aufgabeHTML).join("")}` : ""}
-  </section>`;
-  h += `<section class="schluss" style="${kopf}" data-kap="${k.nr}"><h3>✅ Selbsttest Kapitel ${k.nr}</h3><p class="hinw">Kreuze die richtige Antwort an. Prüfe danach auf der Lernseite.</p><div class="testgitter">${k.test.map(C8.testFrage).map((q, i) => `<div class="aufg"><div class="afr">${i + 1}. ${plain(k.test[i].frage)}</div>${q.optionen.map((o, j) => `<span class="ank">☐ ${BU[j]}) ${o}</span>`).join("")}</div>`).join("")}</div>
-  <p>Meine Punkte: ____ von 5</p>
-  <h3>Das kann ich jetzt</h3><table class="smiley"><tr><th>Ich kann …</th><th>😃</th><th>😐</th><th>😟</th></tr>${k.ziele.map(z => `<tr><td>${z}</td><td>☐</td><td>☐</td><td>☐</td></tr>`).join("")}</table>
-  <div class="rueck"><b>🔁 Zurück zum Einstieg „${k.einstieg.titel}“:</b> Lies deine Vermutung. Stimmt sie? Was weißt du jetzt?${linien(1)}</div></section>`;
+  <div class="schluss"><table class="smiley"><tr><th>✅ Das kann ich jetzt …</th><th>😃</th><th>😐</th><th>😟</th></tr>${k.ziele.map(z => `<tr><td>${z.replace(/^Ich /, "")}</td><td>☐</td><td>☐</td><td>☐</td></tr>`).join("")}</table>
+  <div class="rueck"><b>🔁 Zurück zum Einstieg:</b> Stimmt deine Vermutung? Was weißt du jetzt?${linien(1)}</div></div></section>`;
   if (k.lehrerversuch) h += `<div style="${kopf}" data-kap="${k.nr}">${versuchHTML(k.lehrerversuch)}</div>`;
-  html += h;
-
-  let m = `## Kapitel ${k.nr}: ${k.icon} ${k.titel}\n\n*${k.untertitel} · ca. ${k.wochen} Wochen*\n\n💻 Lernseite: Kapitel ${k.nr} · 📘 Schulbuch: Thema „${k.buch.thema}“, Seite: ${k.buch.seiten || "________"}\n\n**🎯 Das lernst du:**\n\n${k.ziele.map(z => "- " + z).join("\n")}\n\n### 🚪 Einstieg: ${k.einstieg.titel}\n\n${plain(k.einstieg.text)}\n\n**🤔 ${plain(k.einstieg.frage)}**\n\n_______________________________________________________________\n\n_______________________________________________________________\n\n### 📖 Lerntext\n\n${k.abschnitte.map((a, i) => `#### ${i + 1}. ${a.titel}\n\n${md(a.text.replace(/<div class="(piktos|pse-mini|phskala|balken|zustaende)".*?<\/div>(<\/div>)?/gs, ""))}\n`).join("\n")}\n### 💡 Merke\n\n${k.merke.map(x => "- " + plain(x)).join("\n")}\n\n### ✏️ Beispiel: ${k.beispiel.titel}\n\n**Aufgabe:** ${plain(k.beispiel.aufgabe)}\n\n${k.beispiel.schritte.map((s, i) => `${i + 1}. ${plain(s).replace(/^\d\.\s*/, "")}`).join("\n")}\n\n**Ergebnis:** ${plain(k.beispiel.ergebnis)}\n\n### ✍️ Aufgaben\n\n${auf.map(aufgabeMD).join("")}${lab.length ? `### 💻 Labor-Aufgabe: ${k.labor.titel.replace("Labor: ", "")}\n\n*Öffne auf der Lernseite Kapitel ${k.nr} → Labor. ${plain(k.labor.auftrag)}*\n\n${lab.map(aufgabeMD).join("")}` : ""}`;
+  return h;
+}
+function kapitelMD(k) {
+  const auf = [...k.aufgaben, ...k.labor.aufgaben].filter(imHeft);
+  let m = `## Kapitel ${k.nr}: ${k.icon} ${k.titel}\n\n*Lerntext, Beispiel, Labor und Selbsttest: Lernseite Kapitel ${k.nr} · Schulbuch: „${k.buch.thema}“*\n\n### 🚪 Einstieg: ${k.einstieg.titel}\n\n${plain(k.einstieg.text)}\n\n**🤔 ${plain(k.einstieg.frage)}**\n\n_______________________________________________________________\n\n### 💡 Das Wichtigste\n\n${k.merke.map(x => "- " + plain(x)).join("\n")}\n\n### ✍️ Aufgaben\n\n${auf.map(aufgabeMD).join("")}`;
   if (k.lehrerversuch) m += versuchMD(k.lehrerversuch);
-  m += `### ✅ Selbsttest Kapitel ${k.nr}\n\n${k.test.map(C8.testFrage).map((q, i) => `${i + 1}. ${plain(k.test[i].frage)}  \n   ${q.optionen.map((o, j) => `☐ ${BU[j]}) ${o}`).join("   ")}`).join("\n")}\n\nMeine Punkte: ____ von 5\n\n### Das kann ich jetzt\n\n| Ich kann … | 😃 | 😐 | 😟 |\n|---|:-:|:-:|:-:|\n${k.ziele.map(z => `| ${z} | ☐ | ☐ | ☐ |`).join("\n")}\n\n**🔁 Zurück zum Einstieg:** Stimmt deine Vermutung? Was weißt du jetzt?\n\n_______________________________________________________________\n\n---\n\n`;
+  m += `### ✅ Das kann ich jetzt\n\n| Ich kann … | 😃 | 😐 | 😟 |\n|---|:-:|:-:|:-:|\n${k.ziele.map(z => `| ${z} | ☐ | ☐ | ☐ |`).join("\n")}\n\n**🔁 Zurück zum Einstieg:** Stimmt deine Vermutung? Was weißt du jetzt?\n\n_______________________________________________________________\n\n---\n\n`;
+  return m;
+}
+let html = `<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Arbeitsheft Chemie Klasse 8</title><style>${CSS}</style></head><body>${LEISTE}<div class="blatt">
+<section class="deck" data-kap="start"><div class="gross">⚗️</div><h1>Arbeitsheft Chemie · Klasse 8</h1><p>Werkrealschule Baden-Württemberg · passend zur Lernseite <b>Chemie-Labor 8</b> (jubitwo.github.io/chemie-labor-8) und zum Schulbuch „Fachwerk Chemie BW“ (Cornelsen)</p>
+<div class="namenfeld">Name:<div></div>Klasse:<div></div></div>
+<table class="inhalt"><tr><th>Kapitel</th><th>Thema</th><th>Erledigt</th></tr>${KAP.map(k => `<tr><td>${k.nr}</td><td>${k.icon} ${k.titel}</td><td>☐</td></tr>`).join("")}</table>
+<div class="box" style="text-align:left"><b>So arbeitest du:</b> 🚪 Schreibe zuerst deine Vermutung auf. 📖 Lies dann den Lerntext auf der Lernseite oder im Schulbuch. 💡 „Das Wichtigste“ lernst du auswendig. ✍️ Die Aufgaben haben dieselben Nummern wie auf der Lernseite – dort prüfst du deine Lösung und holst dir einen 💡 Tipp. <span class="st">★ Zusatz</span> = für Profis. 🔁 Am Ende prüfst du deine Vermutung.</div></section>`;
+let mdAll = `# Arbeitsheft Chemie – Klasse 8 (Werkrealschule, Baden-Württemberg)\n\nPassend zur Lernseite **Chemie-Labor 8** und zum Schulbuch „Fachwerk Chemie Baden-Württemberg, Gesamtband“ (Cornelsen).\n\nName: ____________________  Klasse: ______\n\n| Kapitel | Thema |\n|---|---|\n${KAP.map(k => `| ${k.nr} | ${k.icon} ${k.titel} |`).join("\n")}\n\n---\n\n`;
+const KAPHTML = {};
+KAP.forEach(k => {
+  KAPHTML[k.nr] = kapitelHTML(k); html += KAPHTML[k.nr];
+  const m = kapitelMD(k);
   fs.writeFileSync(path.join(ROOT, "arbeitsheft", `kapitel-${String(k.nr).padStart(2, "0")}.md`), `# Arbeitsheft Chemie 8\n\n` + m);
   mdAll += m;
 });
 
-// Anhang: Wörterbuch + Periodensystem + pH + Gefahrensymbole + Bildnachweis
-const keys = Object.keys(GL).sort((a, b) => a.localeCompare(b, "de"));
-let pse = `<table><tr><th></th>${[1, 2, 3, 4, 5, 6, 7, 8].map(g => `<th>${C8.ROEM[g]}</th>`).join("")}</tr>`;
+// Anhang: Periodensystem + Gefahrensymbole + pH-Skala (Wörterbuch nur online)
+let pse = `<table class="pse"><tr><th></th>${[1, 2, 3, 4, 5, 6, 7, 8].map(g => `<th>${C8.ROEM[g]}</th>`).join("")}</tr>`;
 for (let p = 1; p <= 4; p++) { pse += `<tr><th>${p}</th>`; for (let g = 1; g <= 8; g++) { const e = C8.ELEMENTE.find(x => x.periode === p && x.gruppe === g); pse += e ? `<td style="text-align:center;background:${e.art === "m" ? "#dbeafe" : e.art === "e" ? "#ede4ff" : "#fdf1c7"}"><small>${e.oz}</small><br><b>${e.sym}</b><br><small>${e.name}</small></td>` : "<td></td>"; } pse += "</tr>"; }
 pse += `</table><p class="hinw">Blau = Metalle · Gelb = Nichtmetalle (und Halbmetalle) · Lila = Edelgase · Zeile = Periode (Anzahl Schalen) · Spalte = Hauptgruppe (Anzahl Außenelektronen)</p>`;
-const bilderImHeft = Object.keys(B).filter(k => B[k].heft !== false && KAP.some(kp => [].concat(kp.einstieg.bild || [], ...kp.abschnitte.map(a => a.bild || [])).includes(k)));
-html += `<section class="seite" data-kap="anhang"><h2>📖 Wörterbuch</h2><div class="glo">${keys.map(k => `<p><b>${k}:</b> ${GL[k]}</p>`).join("")}</div></section>
-<section class="seite" data-kap="anhang"><h2>Periodensystem (Elemente 1–20)</h2>${pse}<h3>pH-Skala</h3>${phTabelle()}
-<h3>Gefahrenpiktogramme</h3>${piktoReihe()}
-<h3>Bildnachweis</h3><p class="hinw">Alle Bilder: Wikimedia Commons. Die Gefahrenpiktogramme sind amtliche Werke der Vereinten Nationen (UNECE) und gemeinfrei.</p>
-<table class="bn"><tr><th>Bild (Datei auf Wikimedia Commons)</th><th>Urheber</th><th>Lizenz</th></tr>${bilderImHeft.map(k => `<tr><td>${esc(B[k].datei)}</td><td>${esc(B[k].autor)}</td><td>${B[k].lizenz}</td></tr>`).join("")}</table></section></div>${SKRIPT}</body></html>`;
-mdAll += `## 📖 Wörterbuch\n\n${keys.map(k => `- **${k}:** ${GL[k]}`).join("\n")}\n\n## Periodensystem (Elemente 1–20)\n\n| | I | II | III | IV | V | VI | VII | VIII |\n|---|---|---|---|---|---|---|---|---|\n${[1, 2, 3, 4].map(p => `| **${p}** | ${[1, 2, 3, 4, 5, 6, 7, 8].map(g => { const e = C8.ELEMENTE.find(x => x.periode === p && x.gruppe === g); return e ? `${e.oz} **${e.sym}** ${e.name}` : ""; }).join(" | ")} |`).join("\n")}\n`;
+const ANH = `<section class="seite" data-kap="anhang"><h2>📎 Anhang</h2><h3>Periodensystem (Elemente 1–20)</h3>${pse}<h3>Gefahrenpiktogramme</h3>${piktoReihe()}<h3>pH-Skala</h3>${phTabelle()}
+<p class="hinw">📖 Das Wörterbuch mit allen Fachwörtern findest du auf der Lernseite. Gefahrenpiktogramme: Vereinte Nationen (UNECE), gemeinfrei, über Wikimedia Commons.</p></section>`;
+html += ANH + `</div>${SKRIPT}</body></html>`;
+// Einzelne Kapitel als eigene Druckdateien (für PDF je Kapitel)
+const kopfHTML = html.slice(0, html.indexOf('<div class="blatt">') + '<div class="blatt">'.length).replace(LEISTE, "");
+const EINZELN = {};
+KAP.forEach(k => { EINZELN[k.nr] = kopfHTML + KAPHTML[k.nr].replace('class="seite kap"', 'class="kap"') + `</div></body></html>`; });
+mdAll += `## 📎 Anhang: Periodensystem (Elemente 1–20)\n\n| | I | II | III | IV | V | VI | VII | VIII |\n|---|---|---|---|---|---|---|---|---|\n${[1, 2, 3, 4].map(p => `| **${p}** | ${[1, 2, 3, 4, 5, 6, 7, 8].map(g => { const e = C8.ELEMENTE.find(x => x.periode === p && x.gruppe === g); return e ? `${e.oz} **${e.sym}** ${e.name}` : ""; }).join(" | ")} |`).join("\n")}\n`;
 
 /* ---------- Lösungsblatt + didaktische Hinweise ---------- */
 const LCSS = `@page{size:A4;margin:12mm 13mm 14mm}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -258,6 +258,8 @@ KAP.forEach(k => {
 di += `</div></body></html>`;
 
 fs.writeFileSync(path.join(ROOT, "arbeitsheft", "arbeitsheft.html"), html);
+fs.mkdirSync(path.join(ROOT, "arbeitsheft", "kapitel"), { recursive: true });
+KAP.forEach(k => fs.writeFileSync(path.join(ROOT, "arbeitsheft", "kapitel", `kapitel-${String(k.nr).padStart(2, "0")}.html`), EINZELN[k.nr]));
 fs.writeFileSync(path.join(ROOT, "arbeitsheft", "ARBEITSHEFT.md"), mdAll);
 fs.writeFileSync(path.join(ROOT, "lehrkraft", "LOESUNGEN.md"), loesMD);
 fs.writeFileSync(path.join(ROOT, "lehrkraft", "loesungsblatt.html"), lb);
@@ -266,4 +268,4 @@ fs.writeFileSync(path.join(ROOT, "lehrkraft", "DIDAKTIK.md"), diMD);
 const alle = KAP.reduce((s, k) => s + k.aufgaben.length + k.labor.aufgaben.length, 0);
 const heft = KAP.reduce((s, k) => s + k.aufgaben.filter(imHeft).length + k.labor.aufgaben.filter(imHeft).length, 0);
 const stern = KAP.reduce((s, k) => s + [...k.aufgaben, ...k.labor.aufgaben].filter(a => a.stern && imHeft(a)).length, 0);
-console.log(`Fertig: ${KAP.length} Kapitel, ${alle} Aufgaben (davon ${heft} im Heft, ${stern} mit ★), ${KAP.length * 5} Selbsttest-Fragen, ${keys.length} Wörterbuch-Einträge.`);
+console.log(`Fertig: ${KAP.length} Kapitel, ${alle} Aufgaben (davon ${heft} im Heft, ${stern} mit ★). Selbsttest und Wörterbuch nur online.`);

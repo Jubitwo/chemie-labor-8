@@ -2,16 +2,7 @@
 
 ## Kapitel 4: 🧂 Stoffgemische und Trennverfahren
 
-*Reinstoff oder Gemisch? Gemische erkennen und trennen · ca. 4 Wochen*
-
-💻 Lernseite: Kapitel 4 · 📘 Schulbuch: Thema „Reinstoffe und Stoffgemische / Trennverfahren“, Seite: ________
-
-**🎯 Das lernst du:**
-
-- Ich kann Reinstoffe und Gemische unterscheiden.
-- Ich kann homogene und heterogene Gemische erkennen und benennen.
-- Ich kenne wichtige Trennverfahren und weiß, welche Stoffeigenschaft sie nutzen.
-- Ich kann einen Plan zum Trennen eines Gemisches aufstellen.
+*Lerntext, Beispiel, Labor und Selbsttest: Lernseite Kapitel 4 · Schulbuch: „Reinstoffe und Stoffgemische / Trennverfahren“*
 
 ### 🚪 Einstieg: Salz aus dem Meer
 
@@ -21,75 +12,13 @@ Meerwasser ist salzig. In warmen Ländern gibt es flache Becken am Meer (Salinen
 
 _______________________________________________________________
 
-_______________________________________________________________
-
-### 📖 Lerntext
-
-#### 1. Reinstoff oder Gemisch?
-
-Ein Reinstoff besteht nur aus **einem** Stoff, z. B. destilliertes Wasser, Zucker oder Kupfer. Er hat immer dieselben Eigenschaften.
-
-Ein Gemisch besteht aus **zwei oder mehr** Reinstoffen, z. B. Meerwasser, Luft, Müsli oder Milch.
-
-#### 2. Gemische erkennen
-
-**Heterogen** (uneinheitlich): Man kann die Bestandteile sehen (mit dem Auge oder der Lupe).
-**Homogen** (einheitlich): Man kann die Bestandteile nicht mehr unterscheiden.
-
-| Name | Was ist gemischt? | Art | Beispiel |
-| --- | --- | --- | --- |
-| Lösung | Stoff in Flüssigkeit gelöst | homogen | Salzwasser, Zuckerwasser |
-| Legierung | Metall mit Metall | homogen | Messing |
-| Gasgemisch | Gas mit Gas | homogen | Luft |
-| Suspension | fest in flüssig | heterogen | Schlammwasser |
-| Emulsion | flüssig in flüssig | heterogen | Milch, Salatsoße |
-| Gemenge | fest mit fest | heterogen | Müsli, Sand mit Kies |
-
-#### 3. Trennverfahren
-
-Ein Trennverfahren nutzt aus: Die Stoffe im Gemisch haben **unterschiedliche Eigenschaften**.
-
-| Verfahren | Genutzte Eigenschaft | Beispiel |
-| --- | --- | --- |
-| Sieben | Korngröße | Sand und Kies |
-| Magnet | Magnetisierbarkeit | Eisenspäne aus Sand |
-| Sedimentieren und Dekantieren | Dichte | Schlamm absetzen lassen, Wasser abgießen |
-| Filtrieren | Teilchengröße | Sand aus Wasser, Kaffeefilter |
-| Eindampfen | Siedetemperatur | Salz aus Salzwasser |
-| Destillieren | Siedetemperatur | Trinkwasser aus Meerwasser |
-| Scheidetrichter | Dichte | Öl und Wasser |
-| Chromatografie | Haften und Löslichkeit | Farbstoffe im Filzstift |
-
-Beim Filtrieren heißt das, was im Filter bleibt, Rückstand. Was durchläuft, heißt Filtrat.
-
-### 💡 Merke
+### 💡 Das Wichtigste
 
 - Reinstoff = ein Stoff. Gemisch = mehrere Stoffe.
 - Homogen = Bestandteile nicht erkennbar (Lösung, Legierung). Heterogen = Bestandteile erkennbar (Suspension, Emulsion, Gemenge).
 - Trennverfahren nutzen unterschiedliche Eigenschaften: Filtrieren (Teilchengröße), Eindampfen und Destillieren (Siedetemperatur), Magnet, Dichte.
 
-### ✏️ Beispiel: Sand-Salz-Gemisch trennen
-
-**Aufgabe:** Ein Gemisch aus Sand und Salz soll getrennt werden. Am Ende soll reiner Sand und reines Salz übrig sein. Stelle einen Plan auf.
-
-1. Lösen: Gemisch in Wasser geben und umrühren. Das Salz löst sich, der Sand nicht.
-2. Filtrieren: Der Sand bleibt als Rückstand im Filter. Das Salzwasser läuft als Filtrat durch.
-3. Eindampfen: Das Salzwasser erhitzen. Das Wasser verdampft, das Salz bleibt zurück.
-4. Sand trocknen lassen.
-
-**Ergebnis:** Lösen → Filtrieren → Eindampfen. Genutzt werden Löslichkeit, Teilchengröße und Siedetemperatur.
-
 ### ✍️ Aufgaben
-
-**Aufgabe 4.1:** Reinstoff oder Gemisch? Ordne zu.
-
-> Wähle aus: Gemisch · Reinstoff
-
-1. destilliertes Wasser → __________
-2. Luft → __________
-3. Kupfer → __________
-4. Milch → __________
-5. Meerwasser → __________
 
 **Aufgabe 4.2:** Wie heißt das Gemisch?
 
@@ -177,22 +106,7 @@ _______________________________________________________________
 
    _______________________________________________________________
 
-### ✅ Selbsttest Kapitel 4
-
-1. Was ist ein Reinstoff?  
-   ☐ a) Gold   ☐ b) Luft   ☐ c) Apfelsaft
-2. Milch ist eine …  
-   ☐ a) Emulsion   ☐ b) Legierung   ☐ c) Lösung
-3. Welche Eigenschaft nutzt das Eindampfen?  
-   ☐ a) Magnetisierbarkeit   ☐ b) Farbe   ☐ c) Siedetemperatur
-4. Was bleibt beim Filtrieren im Filter?  
-   ☐ a) Rückstand   ☐ b) Filtrat   ☐ c) Lösung
-5. Wie trennst du Öl und Wasser?  
-   ☐ a) Magnet   ☐ b) Sieb   ☐ c) Scheidetrichter
-
-Meine Punkte: ____ von 5
-
-### Das kann ich jetzt
+### ✅ Das kann ich jetzt
 
 | Ich kann … | 😃 | 😐 | 😟 |
 |---|:-:|:-:|:-:|

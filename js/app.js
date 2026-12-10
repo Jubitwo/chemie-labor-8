@@ -218,7 +218,7 @@
 
     add(el("div", { class: "kapkopf" }, `<div class="ic">${kap.icon}</div><div><span class="marke">Kapitel ${kap.nr} · ca. ${kap.wochen} Wochen</span><h1>${kap.titel}</h1><p style="margin:0">${kap.untertitel}</p></div>`));
     add(el("nav", { class: "kapnav" }, `<a href="#/kapitel/${nr}" data-sprung="einstieg">🚪 Einstieg</a><a href="#/kapitel/${nr}" data-sprung="lernen">📖 Lernen</a><a href="#/kapitel/${nr}" data-sprung="merke">💡 Merke</a><a href="#/kapitel/${nr}" data-sprung="beispiel">✏️ Beispiel</a><a href="#/kapitel/${nr}" data-sprung="labor">🧪 Labor</a><a href="#/kapitel/${nr}" data-sprung="ueben">🏋️ Üben</a><a href="#/kapitel/${nr}" data-sprung="test">✅ Selbsttest</a>`));
-    add(el("div", { class: "buch" }, `<span class="ic">📘</span><div><b>Im Schulbuch:</b> ${BUCH} – Thema „${kap.buch.thema}“${kap.buch.seiten ? `, <b>S. ${kap.buch.seiten}</b>` : ""}.<br><b>Im Arbeitsheft:</b> Kapitel ${kap.nr}. <a href="arbeitsheft/arbeitsheft.html?kapitel=${kap.nr}" target="_blank" rel="noopener">🖨 Heftseiten dieses Kapitels drucken</a> · <a href="#/meinheft/${kap.nr}">📝 Meine Antworten</a></div>`));
+    add(el("div", { class: "buch" }, `<span class="ic">📘</span><div><b>Im Schulbuch:</b> ${BUCH} – Thema „${kap.buch.thema}“${kap.buch.seiten ? `, <b>S. ${kap.buch.seiten}</b>` : ""}.<br><b>Im Arbeitsheft:</b> Kapitel ${kap.nr}. <a href="arbeitsheft/pdf/kapitel-${String(kap.nr).padStart(2, "0")}.pdf" target="_blank" rel="noopener">⬇️ Heftseiten dieses Kapitels (PDF)</a> · <a href="#/meinheft/${kap.nr}">📝 Meine Antworten</a></div>`));
     add(el("section", { class: "karte" }, `<h3>Das lernst du in diesem Kapitel</h3><ul class="ziele">${kap.ziele.map(z => `<li>${z}</li>`).join("")}</ul>`));
 
     // Einstieg
@@ -364,14 +364,14 @@
     setzeFarbe("#2e86ab");
     app.innerHTML = `<h1>📒 Arbeitsheft</h1>
     <section class="karte"><h2>Das ganze Heft</h2>
-      <p>Das Arbeitsheft passt genau zu dieser Lernseite: gleiche Kapitel, gleiche Aufgabennummern. Du kannst es ausdrucken oder am Bildschirm bearbeiten.</p>
+      <p>Das Arbeitsheft passt genau zu dieser Lernseite: gleiche Kapitel, gleiche Aufgabennummern. Jedes Kapitel ist eine Doppelseite: Einstieg, das Wichtigste, Aufgaben und „Das kann ich“. Lerntext, Beispiel, Labor und Selbsttest findest du hier auf der Lernseite.</p>
       <p class="knopfreihe"><a class="knopf" href="arbeitsheft/arbeitsheft.html" target="_blank" rel="noopener">📄 Heft öffnen (drucken oder als PDF speichern)</a>
       <a class="knopf hell" id="pdfKnopf" hidden href="${PDF_HEFT}" target="_blank" rel="noopener">⬇️ PDF herunterladen</a></p>
       <p class="klein">Tipp zum Drucken: Im Druckfenster „Hintergrundgrafiken“ einschalten, damit die farbigen Kästen mitgedruckt werden. Für die Bilder braucht der Computer Internet.</p></section>
     <section class="karte"><h2>Kapitel für Kapitel</h2>
       <p><b>Am Bildschirm bearbeiten:</b> Deine Antworten werden automatisch auf diesem Gerät gespeichert. Unter „Meine Antworten“ siehst du alles auf einen Blick und kannst es ausdrucken oder deiner Lehrkraft zeigen.</p>
       <table class="tab heftliste"><tr><th>Kapitel</th><th>Geschafft</th><th></th></tr>${KAP.map(k => `<tr><td>${k.icon} <b>${k.nr}</b> ${k.titel}</td><td><div class="fortschritt" style="--k:${k.farbe}"><span style="width:${fortschritt(k)}%"></span></div><small>${fortschritt(k)} %</small></td>
-      <td class="knopfreihe"><a class="knopf klein" href="#/kapitel/${k.nr}">✏️ Bearbeiten</a><a class="knopf klein hell" href="#/meinheft/${k.nr}">📝 Meine Antworten</a><a class="knopf klein hell" href="arbeitsheft/arbeitsheft.html?kapitel=${k.nr}" target="_blank" rel="noopener">🖨 Drucken</a></td></tr>`).join("")}</table></section>`;
+      <td class="knopfreihe"><a class="knopf klein" href="#/kapitel/${k.nr}">✏️ Bearbeiten</a><a class="knopf klein hell" href="#/meinheft/${k.nr}">📝 Meine Antworten</a><a class="knopf klein hell" href="arbeitsheft/pdf/kapitel-${String(k.nr).padStart(2, "0")}.pdf" target="_blank" rel="noopener" download>⬇️ PDF</a></td></tr>`).join("")}</table></section>`;
     // PDF-Knopf nur zeigen, wenn die PDF-Datei wirklich vorhanden ist (auf GitHub Pages)
     if (window.fetch && location.protocol.startsWith("http")) fetch(PDF_HEFT, { method: "HEAD" }).then(r => { const b = app.querySelector("#pdfKnopf"); if (r.ok && b) b.hidden = false; }).catch(() => { });
   }

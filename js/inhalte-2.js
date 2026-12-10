@@ -70,7 +70,7 @@ window.KAPITEL.push(
     id: "verbrennung", titel: "Labor: Feuer-Labor",
     auftrag: "Teil A: Stülpe verschieden große Gläser über die Kerze und miss die Brenndauer. Teil B: Lösche das Feuer, indem du eine Seite des Verbrennungsdreiecks entfernst.",
     aufgaben: [
-      { id: "6.L1", typ: "frei", zeilen: 3, frage: "Trage deine Messwerte ein (kleines, mittleres, großes Glas). Was fällt dir auf?",
+      { id: "6.L1", typ: "frei", online: true, zeilen: 3, frage: "Trage deine Messwerte ein (kleines, mittleres, großes Glas). Was fällt dir auf?",
         muster: "z. B. klein: ca. 5 s, mittel: ca. 11 s, groß: ca. 22 s. Je größer das Glas, desto mehr Luft und damit Sauerstoff ist darin, desto länger brennt die Kerze." },
       { id: "6.L2", typ: "zuordnen", online: true, frage: "Welche Seite des Dreiecks entfernt die Löschmethode im Labor?",
         paare: [["Wasser", "Wärme"], ["Löschdecke", "Sauerstoff"], ["Gashahn zu", "brennbarer Stoff"]] }
@@ -91,7 +91,7 @@ window.KAPITEL.push(
     { id: "6.4", typ: "zuordnen", frage: "Welche Seite des Verbrennungsdreiecks wird entfernt?",
       tipp: "Wasser kühlt. Eine Decke hält die Luft fern. Eine Schneise nimmt dem Feuer das Holz.",
       paare: [["Ein Lagerfeuer wird mit Wasser gelöscht.", "Wärme (Zündtemperatur)"], ["Eine brennende Jacke wird mit einer Decke umwickelt.", "Sauerstoff"], ["Bei einem Waldbrand wird eine Schneise geschlagen.", "brennbarer Stoff"]] },
-    { id: "6.5", typ: "wf", frage: "Richtig oder falsch?",
+    { id: "6.5", typ: "wf", online: true, frage: "Richtig oder falsch?",
       tipp: "Lies den roten Warnkasten zum Fettbrand.",
       aussagen: [
         ["Rosten ist eine langsame Oxidation.", true],
@@ -179,7 +179,7 @@ window.KAPITEL.push(
     id: "atome", titel: "Labor: Atom-Baukasten",
     auftrag: "Baue Atome aus Protonen, Neutronen und Elektronen. Der Baukasten zeigt dir, welches Element du gebaut hast und wie die Elektronen auf den Schalen verteilt sind.",
     aufgaben: [
-      { id: "7.L1", typ: "frei", zeilen: 3, frage: "Baue ein Kohlenstoffatom (6 p⁺, 6 n, 6 e⁻) und ein Sauerstoffatom (8 p⁺, 8 n, 8 e⁻). Notiere jeweils die Elektronenverteilung.",
+      { id: "7.L1", typ: "frei", online: true, zeilen: 3, frage: "Baue ein Kohlenstoffatom (6 p⁺, 6 n, 6 e⁻) und ein Sauerstoffatom (8 p⁺, 8 n, 8 e⁻). Notiere jeweils die Elektronenverteilung.",
         muster: "Kohlenstoff: 2 – 4 (4 Außenelektronen). Sauerstoff: 2 – 6 (6 Außenelektronen)." },
       { id: "7.L2", typ: "frei", zeilen: 2, online: true, stern: true, frage: "Was passiert, wenn du bei einem Atom ein Elektron wegnimmst? Was zeigt der Baukasten an?",
         muster: "Das Teilchen hat dann mehr Protonen als Elektronen. Es ist positiv geladen – ein Ion (z. B. Na⁺)." }
@@ -200,11 +200,11 @@ window.KAPITEL.push(
       tipp: "Fülle von innen: erst 2, dann 8, dann 8. Was übrig bleibt, kommt auf die nächste Schale.",
       text: "Lithium (3 e⁻): 2 – ___. Magnesium (12 e⁻): 2 – 8 – ___. Chlor (17 e⁻): 2 – 8 – ___. Argon (18 e⁻): 2 – 8 – ___.",
       loesungen: [["1"], ["2"], ["7"], ["8"]] },
-    { id: "7.5", typ: "luecke", frage: "Lies aus dem Periodensystem ab.",
+    { id: "7.5", typ: "luecke", online: true, frage: "Lies aus dem Periodensystem ab.",
       tipp: "Periode = Anzahl Schalen. Hauptgruppe = Anzahl Außenelektronen.",
       text: "Aluminium steht in der 3. Periode und in der III. Hauptgruppe. Es hat also ___ Schalen und ___ Außenelektronen.",
       loesungen: [["3", "drei"], ["3", "drei"]] },
-    { id: "7.6", typ: "frei", zeilen: 3, zeichnen: true, tipp: "Schau auf das Bild vom Natrium-Atom.", frage: "Zeichne das Schalenmodell von Natrium (2 – 8 – 1). Beschrifte Kern und Schalen.",
+    { id: "7.6", typ: "frei", online: true, zeilen: 3, zeichnen: true, tipp: "Schau auf das Bild vom Natrium-Atom.", frage: "Zeichne das Schalenmodell von Natrium (2 – 8 – 1). Beschrifte Kern und Schalen.",
       muster: "Kern in der Mitte mit „11 p⁺, 12 n“. Drei Kreise darum: innen 2 Punkte, Mitte 8 Punkte, außen 1 Punkt." },
     { id: "7.7", typ: "frei", zeilen: 3, stern: true, tipp: "Wenn fast alles durchfliegt – wie viel Platz ist dann im Atom leer?", frage: "Rutherford beschoss eine Goldfolie. Fast alle Teilchen flogen durch. Was schloss er daraus?",
       muster: "Das Atom ist fast leer. Die Masse sitzt in einem winzigen Kern in der Mitte. Darum fliegen fast alle Teilchen durch die Folie und nur sehr wenige treffen einen Kern und prallen zurück." }
@@ -283,7 +283,7 @@ window.KAPITEL.push(
     id: "bindung", titel: "Labor: Bindungs-Werkstatt",
     auftrag: "Wähle zwei Elemente aus. Starte die Reaktion und beobachte, ob Elektronen übertragen oder geteilt werden. Notiere Bindungsart und Formel.",
     aufgaben: [
-      { id: "8.L1", typ: "frei", zeilen: 4, frage: "Probiere diese Paare aus und notiere jeweils Bindungsart und Formel: Na + Cl, Mg + O, H + O, Cu + Zn.",
+      { id: "8.L1", typ: "frei", online: true, zeilen: 4, frage: "Probiere diese Paare aus und notiere jeweils Bindungsart und Formel: Na + Cl, Mg + O, H + O, Cu + Zn.",
         muster: "Na + Cl: Ionenbindung, NaCl. Mg + O: Ionenbindung, MgO. H + O: Elektronenpaarbindung, H₂O. Cu + Zn: Metallbindung (Legierung Messing)." },
       { id: "8.L2", typ: "frei", zeilen: 2, online: true, frage: "Bei welchem Paar werden Elektronen geteilt? Woran erkennst du das?",
         muster: "Bei H + O (und anderen Nichtmetall-Paaren). Beide sind Nichtmetalle. Im Labor bleiben die Elektronenpaare zwischen beiden Atomen." }
@@ -301,7 +301,7 @@ window.KAPITEL.push(
     { id: "8.3", typ: "zuordnen", frage: "Welche Bindungsart liegt vor?",
       tipp: "Metall + Nichtmetall → Ionenbindung. Nichtmetall + Nichtmetall → Elektronenpaarbindung. Nur Metall → Metallbindung.",
       paare: [["Kochsalz (Natrium + Chlor)", "Ionenbindung"], ["Wasser (Wasserstoff + Sauerstoff)", "Elektronenpaarbindung"], ["Kupferdraht", "Metallbindung"], ["Magnesiumoxid", "Ionenbindung"], ["Chlorgas Cl₂", "Elektronenpaarbindung"]] },
-    { id: "8.4", typ: "luecke", stern: true, frage: "Bestimme die Formeln der Salze.",
+    { id: "8.4", typ: "luecke", online: true, stern: true, frage: "Bestimme die Formeln der Salze.",
       tipp: "Die Ladungen müssen zusammen null ergeben. Schau dir das Beispiel Calciumchlorid an.",
       text: "Natrium + Chlor: ___. Magnesium + Sauerstoff: ___. Calcium + Chlor: ___.",
       loesungen: [["NaCl"], ["MgO"], ["CaCl2", "CaCl₂"]] },
@@ -396,7 +396,7 @@ window.KAPITEL.push(
     aufgaben: [
       { id: "9.L1", typ: "frei", zeilen: 4, online: true, frage: "Trage für 5 Haushaltsstoffe aus dem Labor Farbe und pH-Wert ein und ordne zu: sauer, neutral oder alkalisch.",
         muster: "z. B. Essig: rot, pH 3, sauer; Leitungswasser: violett, pH 7, neutral; Seifenlauge: blaugrün, pH 10, alkalisch; Zitronensaft: rot, pH 2, sauer; Natron-Lösung: blau, pH 8–9, alkalisch." },
-      { id: "9.L2", typ: "luecke", frage: "Teil B: Neutralisation.",
+      { id: "9.L2", typ: "luecke", online: true, frage: "Teil B: Neutralisation.",
         text: "Zu Beginn hat die Salzsäure pH ___. Nach ___ Tropfen Natronlauge ist die Lösung neutral. Gibt man weiter Lauge zu, wird die Lösung ___.",
         loesungen: [["1"], ["20", "zwanzig"], ["alkalisch", "basisch"]] }
     ]
@@ -409,7 +409,7 @@ window.KAPITEL.push(
       tipp: "Schau in die Indikator-Tabelle oder auf das Foto mit den Flaschen.",
       text: "In Zitronensaft wird Rotkohlsaft ___. In Wasser bleibt er ___. In Waschmittellösung wird er ___.",
       loesungen: [["rot"], ["violett", "lila"], ["grün", "blaugrün", "blau", "gelb"]] },
-    { id: "9.3", typ: "reihe", frage: "Ordne die Stoffe von stark sauer (1) nach stark alkalisch (5).",
+    { id: "9.3", typ: "reihe", online: true, frage: "Ordne die Stoffe von stark sauer (1) nach stark alkalisch (5).",
       tipp: "Sortiere einfach nach dem pH-Wert: kleinste Zahl zuerst.",
       schritte: ["Magensaft (pH 1)", "Essig (pH 3)", "Wasser (pH 7)", "Seifenlauge (pH 10)", "Abflussreiniger (pH 14)"] },
     { id: "9.4", typ: "luecke", frage: "Ergänze.",
@@ -421,7 +421,7 @@ window.KAPITEL.push(
       tipp: "Säure + Lauge → Salz + Wasser. Das Salz aus Salzsäure und Natronlauge ist Kochsalz.",
       text: "Salzsäure + Natronlauge → ___ + ___",
       loesungen: [["Natriumchlorid", "Kochsalz", "Wasser"], ["Wasser", "Natriumchlorid", "Kochsalz"]] },
-    { id: "9.6", typ: "wf", frage: "Richtig oder falsch?",
+    { id: "9.6", typ: "wf", online: true, frage: "Richtig oder falsch?",
       tipp: "Denke an den Merksatz: „Erst das Wasser, dann die Säure …“",
       aussagen: [
         ["Ein pH-Wert von 2 ist stärker sauer als ein pH-Wert von 5.", true],

@@ -15,9 +15,9 @@
 
 ### 🚪 Einstieg: Achtung, Labor!
 
-Im Chemieraum gibt es Stoffe, die brennen, ätzen oder giftig sind. Profis im Labor tragen Schutzbrille und Kittel und halten sich an feste Regeln. Nicht, weil sie ängstlich sind, sondern weil sie wissen: Mit Regeln kann man fast alles sicher ausprobieren.
+Im Chemieraum gibt es Stoffe, die brennen, ätzen oder giftig sind. Profis tragen deshalb eine Schutzbrille und halten sich an feste Regeln. Mit Regeln kann man fast alles sicher ausprobieren.
 
-**🤔 Überlege: Welche Gefahren könnte es im Chemieraum geben? Nenne zwei.**
+**🤔 Welche Gefahren könnte es im Chemieraum geben? Nenne zwei.**
 
 _______________________________________________________________
 
@@ -29,62 +29,60 @@ _______________________________________________________________
 
 - Ich experimentiere **nur**, wenn die Lehrkraft es erlaubt.
 
-- Ich trage beim Experimentieren eine **Schutzbrille**. Lange Haare binde ich zusammen.
+- Ich trage eine **Schutzbrille**. Lange Haare binde ich zusammen.
 
-- Im Chemieraum wird **nicht gegessen und nicht getrunken**. Ich probiere keine Stoffe.
+- Ich esse und trinke **nicht**. Ich probiere keine Stoffe.
 
-- Ich rieche nie direkt an einem Gefäß. Ich **fächle** den Geruch mit der Hand zu mir.
+- Ich rieche nie direkt am Gefäß. Ich **fächle** den Geruch mit der Hand zu mir.
 
-- Ich lese die Anleitung zuerst ganz durch. Ich nehme nur so viel Stoff wie nötig.
+- Ich lese die Anleitung zuerst ganz durch. Ich nehme nur wenig Stoff.
 
-- Reste kommen in den richtigen **Entsorgungsbehälter**, nie einfach in den Ausguss.
+- Reste kommen in den **Entsorgungsbehälter**, nicht in den Ausguss.
 
-- Unfälle oder Verletzungen melde ich **sofort** der Lehrkraft.
+- Unfälle melde ich **sofort** der Lehrkraft.
 
-- Am Ende räume ich meinen Platz auf und wasche mir die Hände.
+- Am Ende räume ich auf und wasche meine Hände.
 
 #### 2. Gefahrensymbole lesen
 
-Auf Flaschen mit Chemikalien – und auch auf Putzmitteln zu Hause – findest du rote Rauten mit schwarzen Bildern. Das sind Gefahrenpiktogramme. Sie warnen dich auf einen Blick:
+Auf Chemikalien und auf Putzmitteln findest du rote Rauten mit schwarzen Bildern. Das sind Gefahrenpiktogramme. Sie warnen dich auf einen Blick.
 
-→ Übersicht aller Gefahrensymbole: siehe Anhang am Ende des Heftes.
-
-Tipp: Schau zu Hause einmal auf die Rückseite eines Abflussreinigers oder WC-Reinigers. Welches Symbol findest du?
+Tipp: Schau zu Hause auf einen Abflussreiniger. Welches Symbol findest du?
 
 #### 3. Der Gasbrenner
 
-Zum Erhitzen benutzt man im Chemieraum den Gasbrenner. Er hat ein Gasventil, eine Luftzufuhr (Luftregulierung) und ein Brennerrohr.
+Zum Erhitzen benutzt man den Gasbrenner. Er hat einen Gashahn, eine Luftzufuhr und ein Brennerrohr.
 
-- **Luftzufuhr geschlossen:** gelbe, leuchtende Flamme. Sie rußt und ist nicht so heiß.
+- **Luftzufuhr zu:** gelbe, leuchtende Flamme. Sie rußt und ist nicht so heiß.
 
 - **Luftzufuhr offen:** blaue, rauschende Flamme. Sie ist sehr heiß (bis etwa 1500 °C).
 
-**So zündest du ihn an:** Schutzbrille auf, Haare zusammen → Luftzufuhr schließen → Streichholz anzünden → Gashahn öffnen und Flamme an das Brennerrohr halten → Luftzufuhr langsam öffnen, bis die Flamme blau ist. Zum Ausmachen schließt du den Gashahn.
+**So zündest du ihn an:** Schutzbrille auf, Haare zusammen → Luftzufuhr schließen → Streichholz anzünden → Gashahn öffnen und Flamme an das Rohr halten → Luftzufuhr langsam öffnen, bis die Flamme blau ist. **Zum Ausmachen** schließt du den Gashahn.
 
 #### 4. Das Versuchsprotokoll
 
-Forscher schreiben jeden Versuch genau auf, damit andere ihn nachmachen können. Das nennt man Versuchsprotokoll. Es hat immer diese Teile:
+Forscher schreiben jeden Versuch genau auf. So können andere ihn nachmachen. Das ist ein Versuchsprotokoll. Es hat sechs Teile:
 
 1. **Frage:** Was will ich herausfinden?
 2. **Vermutung:** Was glaube ich, passiert?
 3. **Material:** Geräte und Stoffe
 4. **Durchführung:** Was mache ich Schritt für Schritt? (mit Skizze)
-5. **Beobachtung:** Was sehe, höre, rieche ich? (nur beschreiben, nicht erklären!)
+5. **Beobachtung:** Was sehe, höre, rieche ich? Nur beschreiben, nicht erklären!
 6. **Auswertung:** Was bedeutet das? Stimmt meine Vermutung?
 
 ### 💡 Merke
 
-- Schutzbrille auf, Haare zusammen, nichts essen oder probieren.
+- Schutzbrille auf, Haare zusammen, nichts essen und nichts probieren.
 - Gefahrenpiktogramme sind rote Rauten mit schwarzem Bild. Sie zeigen die Gefahr eines Stoffes.
-- Ein Versuchsprotokoll hat: Frage – Vermutung – Material – Durchführung – Beobachtung – Auswertung.
+- Versuchsprotokoll: Frage – Vermutung – Material – Durchführung – Beobachtung – Auswertung.
 
 ### ✏️ Beispiel: Fehler-Detektiv
 
-**Aufgabe:** Tim erhitzt Wasser im Reagenzglas. Seine langen Haare sind offen, die Schutzbrille liegt auf dem Tisch und nebenbei trinkt er aus seiner Wasserflasche. Finde die Fehler und sage, was Tim richtig machen muss.
+**Aufgabe:** Tim erhitzt Wasser im Reagenzglas. Seine langen Haare sind offen. Die Schutzbrille liegt auf dem Tisch. Nebenbei trinkt er aus seiner Flasche. Finde die Fehler.
 
-1. Fehler 1: Haare offen → Tim muss die Haare zusammenbinden (Brandgefahr am Brenner).
+1. Fehler 1: Haare offen → Tim muss sie zusammenbinden (Brandgefahr am Brenner).
 2. Fehler 2: Schutzbrille liegt auf dem Tisch → Tim muss sie aufsetzen (heiße Spritzer).
-3. Fehler 3: Trinken im Chemieraum → verboten, Getränk könnte verunreinigt werden.
+3. Fehler 3: Trinken im Chemieraum → verboten, das Getränk kann verschmutzt werden.
 
 **Ergebnis:** Tim macht drei Fehler. Erst wenn alle behoben sind, darf er weiterarbeiten.
 
@@ -137,22 +135,10 @@ Ist die Luftzufuhr geschlossen, brennt die Flamme __________ und __________. Ist
 - [ __ ] Beobachtung
 - [ __ ] Vermutung
 
-**Aufgabe 1.6:** Erkläre, warum man im Chemieraum nichts essen und nichts probieren darf.
+**Aufgabe 1.6 (★ Zusatz):** Erkläre, warum man im Chemieraum nichts essen und nichts probieren darf.
 
 
 _______________________________________________________________
-
-_______________________________________________________________
-
-_______________________________________________________________
-
-
-### 💻 Labor-Aufgaben: Sicherheits-Check
-
-*Öffne auf der Lernseite Kapitel 1 → Labor. Ordne im Labor alle Gefahrensymbole richtig zu. Bringe danach die Schritte zum Anzünden des Gasbrenners in die richtige Reihenfolge.*
-
-**Aufgabe 1.L1:** Wie viele Gefahrensymbole hast du im Labor beim ersten Versuch richtig zugeordnet? Welches war am schwierigsten?
-
 
 _______________________________________________________________
 
@@ -182,6 +168,10 @@ Meine Punkte: ____ von 5
 | Ich kann die Gefahrensymbole erklären. | ☐ | ☐ | ☐ |
 | Ich weiß, wie man den Gasbrenner sicher anzündet. | ☐ | ☐ | ☐ |
 | Ich kann ein Versuchsprotokoll schreiben. | ☐ | ☐ | ☐ |
+
+**🔁 Zurück zum Einstieg:** Stimmt deine Vermutung? Was weißt du jetzt?
+
+_______________________________________________________________
 
 ---
 

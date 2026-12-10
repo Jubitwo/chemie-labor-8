@@ -10,14 +10,14 @@
 
 - Ich kann Reinstoffe und Gemische unterscheiden.
 - Ich kann homogene und heterogene Gemische erkennen und benennen.
-- Ich kenne die wichtigsten Trennverfahren und weiß, welche Stoffeigenschaft sie nutzen.
+- Ich kenne wichtige Trennverfahren und weiß, welche Stoffeigenschaft sie nutzen.
 - Ich kann einen Plan zum Trennen eines Gemisches aufstellen.
 
 ### 🚪 Einstieg: Salz aus dem Meer
 
-Meerwasser ist salzig. In Südeuropa gibt es flache Becken am Meer (Salinen). Dort lässt man Meerwasser hineinlaufen. Nach einigen Wochen in der Sonne liegt im Becken weißes Salz. Das Meerwasser war also ein Gemisch aus Wasser und Salz.
+Meerwasser ist salzig. In warmen Ländern gibt es flache Becken am Meer (Salinen). Man lässt Meerwasser hineinlaufen. Nach einigen Wochen Sonne liegt weißes Salz im Becken.
 
-**🤔 Was ist mit dem Wasser passiert? Und warum funktioniert das nur bei Sonne?**
+**🤔 Was ist mit dem Wasser passiert? Warum klappt das nur mit viel Sonne?**
 
 _______________________________________________________________
 
@@ -27,40 +27,38 @@ _______________________________________________________________
 
 #### 1. Reinstoff oder Gemisch?
 
-Ein Reinstoff besteht nur aus einem einzigen Stoff, z. B. destilliertes Wasser, Zucker oder Kupfer. Er hat immer dieselben Eigenschaften (z. B. feste Siedetemperatur).
+Ein Reinstoff besteht nur aus **einem** Stoff, z. B. destilliertes Wasser, Zucker oder Kupfer. Er hat immer dieselben Eigenschaften.
 
-Ein Gemisch besteht aus zwei oder mehr Reinstoffen, z. B. Meerwasser, Luft, Müsli oder Milch. Im Teilchenmodell siehst du verschiedene Teilchensorten durcheinander.
+Ein Gemisch besteht aus **zwei oder mehr** Reinstoffen, z. B. Meerwasser, Luft, Müsli oder Milch.
 
 #### 2. Gemische erkennen
 
-**Heterogen** (uneinheitlich): Man kann die Bestandteile sehen (mit bloßem Auge oder Lupe).
+**Heterogen** (uneinheitlich): Man kann die Bestandteile sehen (mit dem Auge oder der Lupe).
 **Homogen** (einheitlich): Man kann die Bestandteile nicht mehr unterscheiden.
 
 | Name | Was ist gemischt? | Art | Beispiel |
 | --- | --- | --- | --- |
-| Lösung | fest/flüssig/gasförmig in flüssig, gelöst | homogen | Salzwasser, Sprudel |
-| Legierung | Metall in Metall | homogen | Messing, Bronze |
-| Gasgemisch | Gas in Gas | homogen | Luft |
-| Suspension | fest in flüssig | heterogen | Schlammwasser, O-Saft mit Fruchtfleisch |
-| Emulsion | flüssig in flüssig | heterogen | Milch, Mayonnaise, Salatsoße |
-| Gemenge | fest in fest | heterogen | Müsli, Sand mit Kies |
-| Rauch / Nebel / Schaum | fest in Gas / flüssig in Gas / Gas in flüssig | heterogen | Rauch, Nebel, Seifenschaum |
+| Lösung | Stoff in Flüssigkeit gelöst | homogen | Salzwasser, Zuckerwasser |
+| Legierung | Metall mit Metall | homogen | Messing |
+| Gasgemisch | Gas mit Gas | homogen | Luft |
+| Suspension | fest in flüssig | heterogen | Schlammwasser |
+| Emulsion | flüssig in flüssig | heterogen | Milch, Salatsoße |
+| Gemenge | fest mit fest | heterogen | Müsli, Sand mit Kies |
 
 #### 3. Trennverfahren
 
-Ein Trennverfahren nutzt aus, dass die Stoffe im Gemisch **unterschiedliche Eigenschaften** haben.
+Ein Trennverfahren nutzt aus: Die Stoffe im Gemisch haben **unterschiedliche Eigenschaften**.
 
 | Verfahren | Genutzte Eigenschaft | Beispiel |
 | --- | --- | --- |
 | Sieben | Korngröße | Sand und Kies |
-| Magnettrennung | Magnetisierbarkeit | Eisenspäne aus Sand |
-| Sedimentieren und Dekantieren | Dichte | Schlammwasser absetzen lassen und abgießen |
-| Filtrieren | Teilchengröße | Sand aus Wasser; Kaffeefilter |
-| Eindampfen / Verdunsten | Siedetemperatur | Salz aus Salzwasser |
-| Destillieren | Siedetemperatur | Trinkwasser aus Meerwasser, Alkohol aus Wein |
-| Scheidetrichter | Dichte | Öl und Wasser trennen |
-| Extrahieren | Löslichkeit | Tee kochen |
-| Chromatografie | Haften und Löslichkeit | Farbstoffe in Filzstiften |
+| Magnet | Magnetisierbarkeit | Eisenspäne aus Sand |
+| Sedimentieren und Dekantieren | Dichte | Schlamm absetzen lassen, Wasser abgießen |
+| Filtrieren | Teilchengröße | Sand aus Wasser, Kaffeefilter |
+| Eindampfen | Siedetemperatur | Salz aus Salzwasser |
+| Destillieren | Siedetemperatur | Trinkwasser aus Meerwasser |
+| Scheidetrichter | Dichte | Öl und Wasser |
+| Chromatografie | Haften und Löslichkeit | Farbstoffe im Filzstift |
 
 Beim Filtrieren heißt das, was im Filter bleibt, Rückstand. Was durchläuft, heißt Filtrat.
 
@@ -68,11 +66,11 @@ Beim Filtrieren heißt das, was im Filter bleibt, Rückstand. Was durchläuft, h
 
 - Reinstoff = ein Stoff. Gemisch = mehrere Stoffe.
 - Homogen = Bestandteile nicht erkennbar (Lösung, Legierung). Heterogen = Bestandteile erkennbar (Suspension, Emulsion, Gemenge).
-- Trennverfahren nutzen unterschiedliche Stoffeigenschaften: Filtrieren (Teilchengröße), Eindampfen/Destillieren (Siedetemperatur), Magnet, Dichte.
+- Trennverfahren nutzen unterschiedliche Eigenschaften: Filtrieren (Teilchengröße), Eindampfen und Destillieren (Siedetemperatur), Magnet, Dichte.
 
 ### ✏️ Beispiel: Sand-Salz-Gemisch trennen
 
-**Aufgabe:** Ein Gemisch aus Sand und Salz soll getrennt werden, sodass am Ende reiner Sand und reines Salz übrig sind. Stelle einen Plan auf.
+**Aufgabe:** Ein Gemisch aus Sand und Salz soll getrennt werden. Am Ende soll reiner Sand und reines Salz übrig sein. Stelle einen Plan auf.
 
 1. Lösen: Gemisch in Wasser geben und umrühren. Das Salz löst sich, der Sand nicht.
 2. Filtrieren: Der Sand bleibt als Rückstand im Filter. Das Salzwasser läuft als Filtrat durch.
@@ -129,32 +127,10 @@ Beim Filtrieren bleibt der __________ im Filter, durch den Filter läuft das ___
 - [ __ ] Filtrieren
 - [ __ ] Gemisch in Wasser geben und umrühren
 
-**Aufgabe 4.6:** Erkläre, warum man Salzwasser nicht durch Filtrieren trennen kann.
+**Aufgabe 4.6 (★ Zusatz):** Erkläre, warum man Salzwasser nicht durch Filtrieren trennen kann.
 
 
 _______________________________________________________________
-
-_______________________________________________________________
-
-_______________________________________________________________
-
-
-### 💻 Labor-Aufgaben: Trenn-Werkstatt
-
-*Öffne auf der Lernseite Kapitel 4 → Labor. Wähle ein Gemisch. Klicke die Trennverfahren in der richtigen Reihenfolge an. Das Labor zeigt dir, ob du die Stoffe sauber getrennt hast.*
-
-**Aufgabe 4.L1:** Schreibe für das Gemisch „Sand, Eisenspäne und Salz“ deinen erfolgreichen Trennplan auf.
-
-
-_______________________________________________________________
-
-_______________________________________________________________
-
-_______________________________________________________________
-
-
-**Aufgabe 4.L2:** Welches Trennverfahren nutzt du für schwarze Filzstiftfarbe? Was hast du gesehen?
-
 
 _______________________________________________________________
 
@@ -222,8 +198,12 @@ Meine Punkte: ____ von 5
 |---|:-:|:-:|:-:|
 | Ich kann Reinstoffe und Gemische unterscheiden. | ☐ | ☐ | ☐ |
 | Ich kann homogene und heterogene Gemische erkennen und benennen. | ☐ | ☐ | ☐ |
-| Ich kenne die wichtigsten Trennverfahren und weiß, welche Stoffeigenschaft sie nutzen. | ☐ | ☐ | ☐ |
+| Ich kenne wichtige Trennverfahren und weiß, welche Stoffeigenschaft sie nutzen. | ☐ | ☐ | ☐ |
 | Ich kann einen Plan zum Trennen eines Gemisches aufstellen. | ☐ | ☐ | ☐ |
+
+**🔁 Zurück zum Einstieg:** Stimmt deine Vermutung? Was weißt du jetzt?
+
+_______________________________________________________________
 
 ---
 

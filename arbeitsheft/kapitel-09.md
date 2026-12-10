@@ -16,7 +16,7 @@
 
 ### 🚪 Einstieg: Zauberei mit Rotkohl
 
-Rotkohlsaft ist violett. Gibt man Zitronensaft hinein, wird er rot. Gibt man etwas Waschpulver hinein, wird er grün. Kein Trick – sondern Chemie! Rotkohlsaft ist ein Farbstoff, der „anzeigt“, wie eine Lösung ist.
+Rotkohlsaft ist violett. Mit Zitronensaft wird er rot. Mit etwas Waschpulver wird er grün. Das ist kein Zaubertrick, sondern Chemie! Der Farbstoff im Rotkohl „zeigt an“, wie eine Lösung ist.
 
 **🤔 Welche Farbe erwartest du, wenn du Essig in Rotkohlsaft gibst? Begründe.**
 
@@ -28,7 +28,7 @@ _______________________________________________________________
 
 #### 1. Sauer, neutral, alkalisch
 
-Lösungen können **sauer**, **neutral** oder **alkalisch** (auch: basisch) sein. Erkennen kann man das mit einem Indikator – einem Farbstoff, der seine Farbe ändert:
+Lösungen sind **sauer**, **neutral** oder **alkalisch** (auch: basisch). Das zeigt ein Indikator. Das ist ein Farbstoff, der seine Farbe ändert:
 
 | Indikator | sauer | neutral | alkalisch |
 | --- | --- | --- | --- |
@@ -38,8 +38,6 @@ Lösungen können **sauer**, **neutral** oder **alkalisch** (auch: basisch) sein
 #### 2. Die pH-Skala
 
 Wie stark sauer oder alkalisch eine Lösung ist, gibt der pH-Wert an. Die Skala geht von 0 bis 14:
-
-**0 – 1 – 2 – 3 – 4 – 5 – 6 (sauer) | 7 (neutral) | 8 – 9 – 10 – 11 – 12 – 13 – 14 (alkalisch)**
 
 - **pH unter 7:** sauer (je kleiner, desto stärker sauer)
 
@@ -53,23 +51,23 @@ Säuren im Alltag: Zitronensäure (Zitrone, Entkalker), Essigsäure (Essig), Koh
 
 **Gemeinsam ist allen sauren Lösungen:** Sie enthalten **Wasserstoff-Ionen H⁺**. Diese machen die Lösung sauer.
 
-**Eigenschaften:** schmecken sauer (nur Lebensmittel!), färben Indikatoren rot, lösen Kalk auf, reagieren mit unedlen Metallen wie Magnesium oder Zink → dabei entsteht Wasserstoff (Knallgasprobe).
+**Eigenschaften:** Sie schmecken sauer (nur bei Lebensmitteln testen!). Sie färben Indikatoren rot und lösen Kalk auf. Mit Metallen wie Magnesium oder Zink entsteht Wasserstoff (Knallgasprobe).
 
 ⚠️ Konzentrierte Säuren sind ätzend. Beim Verdünnen gilt: **„Erst das Wasser, dann die Säure, sonst geschieht das Ungeheure!“**
 
 #### 4. Laugen
 
-Laugen sind alkalische Lösungen. Sie entstehen z. B., wenn man Metallhydroxide in Wasser löst: Natriumhydroxid + Wasser → Natronlauge.
+Laugen sind alkalische Lösungen. Beispiel: Löst man Natriumhydroxid in Wasser, entsteht Natronlauge.
 
 **Gemeinsam ist allen Laugen:** Sie enthalten **Hydroxid-Ionen OH⁻**.
 
-Laugen im Alltag: Seifenlauge (schwach), Waschmittel, Abflussreiniger, Backofenreiniger (stark!). Laugen fühlen sich seifig an und lösen Fett und Haare.
+Laugen im Alltag: Seifenlauge (schwach), Waschmittel, Abflussreiniger und Backofenreiniger (stark!). Laugen fühlen sich seifig an. Sie lösen Fett und Haare.
 
 ⚠️ Laugen sind für die Augen besonders gefährlich – Schutzbrille! Spritzer sofort mit viel Wasser abspülen.
 
 #### 5. Die Neutralisation
 
-Gibt man zu einer Säure genau so viel Lauge, dass die Lösung neutral wird (pH 7), heißt das Neutralisation. Dabei reagieren die H⁺-Ionen der Säure mit den OH⁻-Ionen der Lauge zu Wasser:
+Gibt man zu einer Säure genau so viel Lauge, dass die Lösung neutral wird (pH 7), heißt das Neutralisation. Die H⁺-Ionen der Säure und die OH⁻-Ionen der Lauge reagieren zu Wasser:
 
 H⁺ + OH⁻ → H₂O
 
@@ -77,7 +75,7 @@ Säure + Lauge → Salz + Wasser
 
 Salzsäure + Natronlauge → Natriumchlorid (Kochsalz) + Wasser
 
-Anwendungen: Tabletten gegen Sodbrennen (zu viel Magensäure), Kalk auf saure Böden streuen, Abwasser in Fabriken neutralisieren. Die Neutralisation ist exotherm – die Lösung wird warm.
+Anwendungen: Tabletten gegen Sodbrennen (zu viel Magensäure), Kalk auf saure Böden streuen, Abwasser in Fabriken neutralisieren. Die Neutralisation ist exotherm: Die Lösung wird warm.
 
 ### 💡 Merke
 
@@ -142,7 +140,7 @@ Salzsäure + Natronlauge → __________ + __________
 | Säuren reagieren mit Magnesium, dabei entsteht Wasserstoff. | ☐ | ☐ |
 | Beim Verdünnen gießt man Wasser in die konzentrierte Säure. | ☐ | ☐ |
 
-**Aufgabe 9.7:** Lisa hat Sodbrennen (zu viel Magensäure). Der Arzt gibt ihr eine Tablette, die eine schwache Base enthält. Erkläre, warum das hilft.
+**Aufgabe 9.7 (★ Zusatz):** Lisa hat Sodbrennen (zu viel Magensäure). Der Arzt gibt ihr eine Tablette, die eine schwache Base enthält. Erkläre, warum das hilft.
 
 
 _______________________________________________________________
@@ -152,21 +150,9 @@ _______________________________________________________________
 _______________________________________________________________
 
 
-### 💻 Labor-Aufgaben: pH-Labor
+### 💻 Labor-Aufgabe: pH-Labor
 
 *Öffne auf der Lernseite Kapitel 9 → Labor. Teil A: Teste Haushaltsstoffe mit Rotkohlsaft. Teil B: Neutralisiere Salzsäure, indem du tropfenweise Natronlauge zugibst. Beobachte pH-Wert und Farbe.*
-
-**Aufgabe 9.L1:** Trage für 5 Haushaltsstoffe aus dem Labor Farbe und pH-Wert ein und ordne zu: sauer, neutral oder alkalisch.
-
-
-_______________________________________________________________
-
-_______________________________________________________________
-
-_______________________________________________________________
-
-_______________________________________________________________
-
 
 **Aufgabe 9.L2:** Teil B: Neutralisation.
 
@@ -237,6 +223,10 @@ Meine Punkte: ____ von 5
 | Ich kenne Säuren und Laugen aus dem Alltag und ihre Gefahren. | ☐ | ☐ | ☐ |
 | Ich weiß, welche Ionen Säuren (H⁺) und Laugen (OH⁻) enthalten. | ☐ | ☐ | ☐ |
 | Ich kann die Neutralisation beschreiben und eine Wortgleichung dazu aufstellen. | ☐ | ☐ | ☐ |
+
+**🔁 Zurück zum Einstieg:** Stimmt deine Vermutung? Was weißt du jetzt?
+
+_______________________________________________________________
 
 ---
 

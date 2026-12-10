@@ -28,25 +28,25 @@ _______________________________________________________________
 
 #### 1. Die Edelgasregel
 
-Edelgase reagieren fast nie, weil ihre Außenschale **voll** ist (meist 8 Außenelektronen, bei Helium 2). Alle anderen Atome „wollen“ auch eine volle Außenschale. Das nennt man Edelgasregel (Achterregel / Oktettregel).
+Edelgase reagieren fast nie. Ihre Außenschale ist **voll** (meist 8 Außenelektronen, bei Helium 2). Andere Atome erreichen bei Reaktionen auch eine volle Außenschale. Das ist die Edelgasregel (Achterregel).
 
 Dafür gibt es drei Möglichkeiten: Elektronen **abgeben**, Elektronen **aufnehmen** oder Elektronen **teilen**.
 
 #### 2. Ionen und Ionenbindung
 
-**Metallatome** haben wenige Außenelektronen (1–3). Sie **geben** diese ab. Dann haben sie mehr Protonen als Elektronen: Es entsteht ein positives Ion (Kation), z. B. Na⁺.
+**Metallatome** haben wenige Außenelektronen (1–3). Sie **geben** diese ab. Dann haben sie mehr Protonen als Elektronen. Es entsteht ein positives Ion (Kation), z. B. Na⁺.
 
 **Nichtmetallatome** haben viele Außenelektronen (5–7). Sie **nehmen** Elektronen auf. Es entsteht ein negatives Ion (Anion), z. B. Cl⁻.
 
 Na (2-8-1) → Na⁺ (2-8) + e⁻     Cl (2-8-7) + e⁻ → Cl⁻ (2-8-8)
 
-Positive und negative Ionen ziehen sich stark an. Das ist die Ionenbindung. Die Ionen ordnen sich in einem Ionengitter an: So entsteht ein Salzkristall, z. B. Natriumchlorid NaCl.
+Positive und negative Ionen ziehen sich stark an. Das ist die Ionenbindung. Die Ionen ordnen sich in einem Ionengitter an. So entsteht ein Salzkristall, z. B. Natriumchlorid NaCl.
 
 **Eigenschaften von Salzen:** hart, spröde, hohe Schmelztemperatur (Kochsalz: 801 °C), Schmelze und Lösung leiten den Strom (frei bewegliche Ionen).
 
 #### 3. Elektronenpaarbindung und Moleküle
 
-Treffen **zwei Nichtmetallatome** aufeinander, will keins Elektronen abgeben. Sie **teilen** sich deshalb Elektronen. Ein gemeinsames Elektronenpaar hält die Atome zusammen: Elektronenpaarbindung (Atombindung). So entstehen Moleküle.
+Bei **zwei Nichtmetallatomen** gibt keines Elektronen ab. Sie **teilen** sich Elektronen. Ein gemeinsames Elektronenpaar hält die Atome zusammen. Das ist die Elektronenpaarbindung. So entstehen Moleküle.
 
 Man schreibt ein gemeinsames Elektronenpaar als Strich:
 
@@ -113,7 +113,7 @@ Metallatome __________ Elektronen. Es entstehen __________ geladene Ionen. Nicht
 4. Magnesiumoxid → __________
 5. Chlorgas Cl₂ → __________
 
-**Aufgabe 8.4:** Bestimme die Formeln der Salze.
+**Aufgabe 8.4 (★ Zusatz):** Bestimme die Formeln der Salze.
 
 Natrium + Chlor: __________. Magnesium + Sauerstoff: __________. Calcium + Chlor: __________.
 
@@ -126,7 +126,7 @@ Natrium + Chlor: __________. Magnesium + Sauerstoff: __________. Calcium + Chlor
 | Metalle leiten den Strom wegen des Elektronengases. | ☐ | ☐ |
 | Ein Natrium-Ion Na⁺ hat ein Elektron mehr als ein Natriumatom. | ☐ | ☐ |
 
-**Aufgabe 8.6:** Beschreibe mit eigenen Worten, wie aus einem Natriumatom und einem Chloratom Kochsalz entsteht.
+**Aufgabe 8.6 (★ Zusatz):** Beschreibe mit eigenen Worten, wie aus einem Natriumatom und einem Chloratom Kochsalz entsteht.
 
 
 _______________________________________________________________
@@ -138,7 +138,7 @@ _______________________________________________________________
 _______________________________________________________________
 
 
-### 💻 Labor-Aufgaben: Bindungs-Werkstatt
+### 💻 Labor-Aufgabe: Bindungs-Werkstatt
 
 *Öffne auf der Lernseite Kapitel 8 → Labor. Wähle zwei Elemente aus. Starte die Reaktion und beobachte, ob Elektronen übertragen oder geteilt werden. Notiere Bindungsart und Formel.*
 
@@ -148,14 +148,6 @@ _______________________________________________________________
 _______________________________________________________________
 
 _______________________________________________________________
-
-_______________________________________________________________
-
-_______________________________________________________________
-
-
-**Aufgabe 8.L2:** Bei welchem Paar werden Elektronen geteilt? Woran erkennst du das?
-
 
 _______________________________________________________________
 
@@ -186,6 +178,10 @@ Meine Punkte: ____ von 5
 | Ich kann die Ionenbindung am Beispiel Kochsalz beschreiben. | ☐ | ☐ | ☐ |
 | Ich kann die Elektronenpaarbindung an Molekülen wie H₂ und H₂O erklären. | ☐ | ☐ | ☐ |
 | Ich kann die drei Bindungsarten unterscheiden und Stoffen zuordnen. | ☐ | ☐ | ☐ |
+
+**🔁 Zurück zum Einstieg:** Stimmt deine Vermutung? Was weißt du jetzt?
+
+_______________________________________________________________
 
 ---
 

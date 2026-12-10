@@ -12,18 +12,25 @@
   function takt(container, fn, ms) { const id = setInterval(() => { if (!document.body.contains(container)) { clearInterval(id); return; } fn(); }, ms); return id; }
 
   /* ================= Helfer für Inhalte ================= */
+  // Gefahrenpiktogramme: echte GHS-Bilder von Wikimedia Commons (gemeinfrei); Emoji nur als Ersatz ohne Internet
   const PIKTOS = [
-    { s: "💥", n: "explosiv", b: "kann explodieren" },
-    { s: "🔥", n: "entzündbar", b: "fängt leicht Feuer" },
-    { s: "⭕", n: "brandfördernd", b: "macht ein Feuer stärker (Flamme über Kreis)" },
-    { s: "🛢️", n: "Gas unter Druck", b: "Gasflasche – kann bei Hitze platzen" },
-    { s: "🧪", n: "ätzend", b: "zerstört Haut, Augen und Metalle" },
-    { s: "☠️", n: "giftig", b: "kann schon in kleinen Mengen tödlich sein" },
-    { s: "❗", n: "reizend / gesundheitsschädlich", b: "reizt Haut und Augen, schadet der Gesundheit" },
-    { s: "🫁", n: "gesundheitsgefährdend", b: "kann Organe schädigen oder Krebs erzeugen" },
-    { s: "🐟", n: "umweltgefährlich", b: "schadet Tieren und Pflanzen im Wasser" }
+    { s: "💥", g: "explosiv", n: "explosiv", b: "kann explodieren" },
+    { s: "🔥", g: "entzuendbar", n: "entzündbar", b: "fängt leicht Feuer" },
+    { s: "⭕", g: "brandfoerdernd", n: "brandfördernd", b: "macht ein Feuer stärker (Flamme über Kreis)" },
+    { s: "🛢️", g: "gas", n: "Gas unter Druck", b: "Gasflasche – kann bei Hitze platzen" },
+    { s: "🧪", g: "aetzend", n: "ätzend", b: "zerstört Haut, Augen und Metalle" },
+    { s: "☠️", g: "giftig", n: "giftig", b: "kann schon in kleinen Mengen tödlich sein" },
+    { s: "❗", g: "reizend", n: "reizend / gesundheitsschädlich", b: "reizt Haut und Augen, schadet der Gesundheit" },
+    { s: "🫁", g: "gesundheit", n: "gesundheitsgefährdend", b: "kann Organe schädigen oder Krebs erzeugen" },
+    { s: "🐟", g: "umwelt", n: "umweltgefährlich", b: "schadet Tieren und Pflanzen im Wasser" }
   ];
-  function piktoHTML(p, mitText) { return `<div class="pikto"><div class="raute"><span>${p.s}</span></div>${mitText ? `<b>${p.n}</b><span>${p.b}</span>` : ""}</div>`; }
+  function piktoHTML(p, mitText) {
+    const datei = window.GHS_BILDER && window.GHS_BILDER[p.g];
+    const bild = datei && window.BILD
+      ? `<img class="ghs" src="${BILD.url(datei, 160)}" alt="Gefahrenpiktogramm${mitText ? "" : " (Bedeutung gesucht)"}" width="80" height="80" loading="lazy" onerror="this.outerHTML='<div class=&quot;raute&quot;><span>${p.s}</span></div>'">`
+      : `<div class="raute"><span>${p.s}</span></div>`;
+    return `<div class="pikto">${bild}${mitText ? `<b>${p.n}</b><span>${p.b}</span>` : ""}</div>`;
+  }
   function pseHTML(klickbar) {
     let h = `<div class="pse"><div class="kopfz"></div>` + [1, 2, 3, 4, 5, 6, 7, 8].map(g => `<div class="kopfz">${C8.ROEM[g]}</div>`).join("");
     for (let p = 1; p <= 4; p++) {
@@ -56,7 +63,7 @@
     const mix = C8.mischen(PIKTOS, "lab-pikto");
     const namen = C8.mischen(PIKTOS.map(p => p.n), "lab-namen");
     const A = c.querySelector("#sA");
-    mix.forEach(p => { const d = el("div", { class: "pikto" }, `<div class="raute"><span>${p.s}</span></div>`); const s = el("select"); s.innerHTML = `<option value="">?</option>` + namen.map(n => `<option>${n}</option>`).join(""); s.dataset.soll = p.n; d.appendChild(s); A.appendChild(d); });
+    mix.forEach(p => { const d = el("div", null, piktoHTML(p, false)).firstChild; const s = el("select"); s.innerHTML = `<option value="">?</option>` + namen.map(n => `<option>${n}</option>`).join(""); s.dataset.soll = p.n; d.appendChild(s); A.appendChild(d); });
     c.querySelector("#sAp").onclick = () => { let n = 0; A.querySelectorAll("select").forEach(s => { const ok = s.value === s.dataset.soll; s.classList.toggle("ok", ok); s.classList.toggle("nein", !ok); if (ok) n++; }); c.querySelector("#sAe").textContent = `${n} von ${PIKTOS.length} richtig.` + (n === PIKTOS.length ? " Perfekt – du kennst alle Gefahrensymbole! 🏆" : " Die roten stimmen noch nicht."); };
 
     const SCHR = ["Schutzbrille auf, Haare zusammen", "Luftzufuhr schließen", "Streichholz anzünden", "Gashahn öffnen + Flamme ans Rohr", "Luftzufuhr öffnen"];

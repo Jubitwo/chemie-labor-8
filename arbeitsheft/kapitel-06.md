@@ -15,9 +15,9 @@
 
 ### 🚪 Einstieg: Die Kerze unter dem Glas
 
-Eine brennende Kerze steht auf dem Tisch. Stülpt man ein Glas darüber, wird die Flamme kleiner und geht nach einigen Sekunden aus. Unter einem großen Glas brennt sie länger als unter einem kleinen.
+Eine Kerze brennt auf dem Tisch. Stülpt man ein Glas darüber, wird die Flamme kleiner. Nach einigen Sekunden geht sie aus. Unter einem großen Glas brennt sie länger als unter einem kleinen.
 
-**🤔 Was braucht die Kerze zum Brennen, das im Glas „verbraucht“ wird?**
+**🤔 Was braucht die Kerze zum Brennen? Was wird im Glas knapp?**
 
 _______________________________________________________________
 
@@ -29,13 +29,11 @@ _______________________________________________________________
 
 Luft ist ein homogenes Gasgemisch:
 
-**Stickstoff 78 % · Sauerstoff 21 % · Rest 1 %**
-
-Dazu kommen ca. 0,9 % Edelgase (vor allem Argon) und ca. 0,04 % Kohlenstoffdioxid. Für das Brennen ist der **Sauerstoff** wichtig. Unter dem Glas ist er irgendwann aufgebraucht – die Kerze geht aus.
+Der Rest sind vor allem Edelgase (ca. 0,9 %, meist Argon) und Kohlenstoffdioxid (ca. 0,04 %). Für das Brennen ist der **Sauerstoff** wichtig. Unter dem Glas verbraucht die Kerze Sauerstoff. Sinkt sein Anteil zu stark, geht die Flamme aus – auch wenn noch etwas Sauerstoff übrig ist.
 
 #### 2. Verbrennung ist Oxidation
 
-Eine Verbrennung ist eine exotherme chemische Reaktion eines Stoffes mit Sauerstoff. Eine Reaktion mit Sauerstoff heißt Oxidation. Die Produkte heißen Oxide.
+Eine Verbrennung ist eine chemische Reaktion mit Sauerstoff. Dabei wird Wärme frei (exotherm). Jede Reaktion mit Sauerstoff heißt Oxidation. Die Produkte heißen Oxide.
 
 Kohlenstoff + Sauerstoff → Kohlenstoffdioxid
 
@@ -61,7 +59,7 @@ Ein Feuer brennt nur, wenn **drei Dinge** gleichzeitig da sind (Verbrennungsdrei
 2. **Sauerstoff** (aus der Luft)
 3. die **Zündtemperatur** (genug Wärme)
 
-Wie gut etwas brennt, hängt auch vom Zerteilungsgrad ab: Eisenwolle brennt, ein Eisennagel nicht. Mehl in der Luft kann sogar explodieren.
+Wie gut etwas brennt, hängt auch vom Zerteilungsgrad ab: Eisenwolle brennt, ein Eisennagel nicht. Feiner Mehlstaub in der Luft kann sogar explodieren.
 
 #### 5. Feuer löschen
 
@@ -128,7 +126,7 @@ Kohlenstoff + Sauerstoff → __________. Eisen + Sauerstoff → __________. Schw
 | Eisenwolle brennt leichter als ein Eisennagel. | ☐ | ☐ |
 | Stickstoff ist das Gas, das die Verbrennung unterhält. | ☐ | ☐ |
 
-**Aufgabe 6.6:** Erkläre, warum die Kerze unter einem großen Glas länger brennt als unter einem kleinen.
+**Aufgabe 6.6 (★ Zusatz):** Erkläre, warum die Kerze unter einem großen Glas länger brennt als unter einem kleinen.
 
 
 _______________________________________________________________
@@ -138,7 +136,7 @@ _______________________________________________________________
 _______________________________________________________________
 
 
-### 💻 Labor-Aufgaben: Feuer-Labor
+### 💻 Labor-Aufgabe: Feuer-Labor
 
 *Öffne auf der Lernseite Kapitel 6 → Labor. Teil A: Stülpe verschieden große Gläser über die Kerze und miss die Brenndauer. Teil B: Lösche das Feuer, indem du eine Seite des Verbrennungsdreiecks entfernst.*
 
@@ -151,14 +149,6 @@ _______________________________________________________________
 
 _______________________________________________________________
 
-
-**Aufgabe 6.L2:** Welche Seite des Dreiecks entfernt die Löschmethode im Labor?
-
-| Nr. | Begriff | | Buchst. | Zuordnung |
-|---|---|---|---|---|
-| 1 | Wasser | → ___ | A | Sauerstoff |
-| 2 | Löschdecke | → ___ | B | brennbarer Stoff |
-| 3 | Gashahn zu | → ___ | C | Wärme |
 
 ### ✅ Selbsttest Kapitel 6
 
@@ -183,6 +173,10 @@ Meine Punkte: ____ von 5
 | Ich weiß: Eine Verbrennung ist eine Reaktion mit Sauerstoff (Oxidation). Dabei entstehen Oxide. | ☐ | ☐ | ☐ |
 | Ich kenne die Nachweise für Sauerstoff und Kohlenstoffdioxid. | ☐ | ☐ | ☐ |
 | Ich kann das Verbrennungsdreieck erklären und Löschmethoden begründen. | ☐ | ☐ | ☐ |
+
+**🔁 Zurück zum Einstieg:** Stimmt deine Vermutung? Was weißt du jetzt?
+
+_______________________________________________________________
 
 ---
 

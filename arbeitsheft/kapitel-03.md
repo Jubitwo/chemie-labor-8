@@ -10,14 +10,14 @@
 
 - Ich kann das Teilchenmodell mit drei Regeln beschreiben.
 - Ich kann die drei Aggregatzustände im Teilchenmodell zeichnen und erklären.
-- Ich kenne die Namen aller Zustandsänderungen.
+- Ich kenne die Namen der Zustandsänderungen.
 - Ich kann Alltagsbeobachtungen (Duft, Pfütze) mit dem Teilchenmodell erklären.
 
 ### 🚪 Einstieg: Der Duft wandert
 
-Jemand öffnet vorne im Klassenzimmer eine Parfümflasche. Nach kurzer Zeit riechen es auch die Schülerinnen und Schüler in der letzten Reihe. Niemand hat gepustet oder gefächelt. Wie kommt der Duft nach hinten?
+Jemand öffnet vorne im Klassenzimmer eine Parfümflasche. Kurz danach riecht man das Parfüm auch in der letzten Reihe. Niemand hat gepustet oder gefächelt.
 
-**🤔 Schreibe deine Erklärung auf. Du kannst sie am Ende des Kapitels überprüfen.**
+**🤔 Wie kommt der Duft nach hinten? Schreibe deine Erklärung auf.**
 
 _______________________________________________________________
 
@@ -27,27 +27,29 @@ _______________________________________________________________
 
 #### 1. Alles besteht aus Teilchen
 
-Man kann es nicht sehen, aber alle Stoffe bestehen aus winzig kleinen Teilchen. Um uns das vorzustellen, benutzen wir ein Modell: das Teilchenmodell. Wir zeichnen die Teilchen als kleine Kugeln.
+Alle Stoffe bestehen aus winzig kleinen Teilchen. Man kann sie nicht sehen. Darum benutzen wir ein Modell: das Teilchenmodell. Wir zeichnen die Teilchen als kleine Kugeln.
 
-1. **Alle Stoffe bestehen aus kleinsten Teilchen.** Teilchen eines Stoffes sind gleich, Teilchen verschiedener Stoffe unterschiedlich.
+1. **Alle Stoffe bestehen aus kleinsten Teilchen.** Die Teilchen eines Stoffes sind gleich. Verschiedene Stoffe haben verschiedene Teilchen.
 2. **Die Teilchen bewegen sich ständig.** Je wärmer es ist, desto schneller bewegen sie sich.
 3. **Zwischen den Teilchen ist leerer Raum.**
 
-Damit ist der Duft erklärt: Die Duftteilchen bewegen sich von selbst und verteilen sich zwischen den Luftteilchen im ganzen Raum. Das nennt man Diffusion.
+So erklärt man den Duft: Die Duftteilchen bewegen sich von selbst. Sie verteilen sich zwischen den Luftteilchen im ganzen Raum. Das nennt man Diffusion.
 
 #### 2. Die drei Aggregatzustände
 
 Ein Stoff kann fest, flüssig oder gasförmig sein. Das sind die Aggregatzustände.
 
-**fest** – Teilchen eng, geordnet, schwingen nur auf der Stelle.
+Teilchen eng und geordnet. Sie schwingen nur auf der Stelle.
 
-**flüssig** – Teilchen nah beieinander, ungeordnet, können aneinander vorbeigleiten.
+**flüssig**
+Teilchen nah beieinander, aber ungeordnet. Sie gleiten aneinander vorbei.
 
-**gasförmig** – Teilchen weit voneinander entfernt, fliegen schnell und frei durcheinander.
+**gasförmig**
+Teilchen weit voneinander entfernt. Sie fliegen schnell und frei herum.
 
 #### 3. Zustandsänderungen
 
-Wenn man einen Stoff erwärmt oder abkühlt, kann sich sein Aggregatzustand ändern. Der Stoff bleibt dabei derselbe!
+Erwärmt oder kühlt man einen Stoff, kann sich sein Aggregatzustand ändern. **Der Stoff bleibt dabei derselbe!**
 
 | von → nach | Name | Beispiel |
 | --- | --- | --- |
@@ -58,24 +60,24 @@ Wenn man einen Stoff erwärmt oder abkühlt, kann sich sein Aggregatzustand änd
 | fest → gasförmig | Sublimieren | Trockeneis „raucht“ |
 | gasförmig → fest | Resublimieren | Raureif im Winter |
 
-Eine Pfütze verschwindet auch ohne Kochen: Die schnellsten Wasserteilchen verlassen die Oberfläche. Das heißt Verdunsten.
+Eine Pfütze verschwindet auch ohne Kochen. Die schnellsten Wasserteilchen verlassen die Oberfläche. Das heißt Verdunsten.
 
 ### 💡 Merke
 
 - Teilchenmodell: 1. Alles besteht aus Teilchen. 2. Teilchen bewegen sich ständig (je wärmer, desto schneller). 3. Dazwischen ist leerer Raum.
 - fest: eng und geordnet – flüssig: nah, aber beweglich – gasförmig: weit entfernt und frei.
-- Schmelzen, Erstarren, Verdampfen, Kondensieren, Sublimieren, Resublimieren: Der Stoff bleibt derselbe.
+- Bei Zustandsänderungen (Schmelzen, Verdampfen, Kondensieren …) bleibt der Stoff derselbe.
 
 ### ✏️ Beispiel: Mit dem Teilchenmodell erklären
 
-**Aufgabe:** Erkläre mit dem Teilchenmodell, warum sich Zucker in heißem Tee schneller auflöst als in kaltem.
+**Aufgabe:** Erkläre mit dem Teilchenmodell: Warum löst sich Zucker in heißem Tee schneller als in kaltem?
 
-1. Regel suchen: Teilchen bewegen sich ständig, je wärmer, desto schneller.
+1. Regel suchen: Teilchen bewegen sich ständig – je wärmer, desto schneller.
 2. Im heißen Tee bewegen sich die Wasserteilchen schneller.
 3. Sie stoßen öfter und stärker gegen die Zuckerteilchen und lösen sie schneller heraus.
 4. Die Zuckerteilchen verteilen sich schneller zwischen den Wasserteilchen.
 
-**Ergebnis:** In heißem Tee bewegen sich die Teilchen schneller, darum löst sich der Zucker schneller.
+**Ergebnis:** In heißem Tee bewegen sich die Teilchen schneller. Darum löst sich der Zucker schneller.
 
 ### ✍️ Aufgaben
 
@@ -112,7 +114,7 @@ Eine Pfütze verschwindet auch ohne Kochen: Die schnellsten Wasserteilchen verla
 | Zwischen den Teilchen ist Luft. | ☐ | ☐ |
 | Ein Spiegel beschlägt, weil Wasserdampf kondensiert. | ☐ | ☐ |
 
-**Aufgabe 3.5:** Zeichne in drei Kästchen Wasser als Eis, als flüssiges Wasser und als Wasserdampf im Teilchenmodell.
+**Aufgabe 3.5:** Zeichne Wasser als Eis, als flüssiges Wasser und als Wasserdampf im Teilchenmodell (drei Kästchen).
 
 
 ```
@@ -123,7 +125,7 @@ Eine Pfütze verschwindet auch ohne Kochen: Die schnellsten Wasserteilchen verla
 
 ```
 
-**Aufgabe 3.6:** Im Sommer verschwindet eine Pfütze, obwohl das Wasser nicht kocht. Erkläre mit dem Teilchenmodell.
+**Aufgabe 3.6 (★ Zusatz):** Im Sommer verschwindet eine Pfütze, obwohl das Wasser nicht kocht. Erkläre mit dem Teilchenmodell.
 
 
 _______________________________________________________________
@@ -133,21 +135,13 @@ _______________________________________________________________
 _______________________________________________________________
 
 
-### 💻 Labor-Aufgaben: Teilchen-Simulator
+### 💻 Labor-Aufgabe: Teilchen-Simulator
 
-*Öffne auf der Lernseite Kapitel 3 → Labor. Verändere die Temperatur mit dem Regler. Beobachte, wie sich die Wasserteilchen bewegen und wann sich der Aggregatzustand ändert.*
+*Öffne auf der Lernseite Kapitel 3 → Labor. Verändere die Temperatur mit dem Regler. Beobachte die Wasserteilchen. Wann ändert sich der Aggregatzustand?*
 
 **Aufgabe 3.L1:** Lies die Temperaturen im Simulator ab.
 
 Wasser schmilzt bei __________ °C. Wasser siedet bei __________ °C. Bei −20 °C ist Wasser __________.
-
-**Aufgabe 3.L2:** Beschreibe, was mit der Bewegung der Teilchen passiert, wenn du die Temperatur erhöhst.
-
-
-_______________________________________________________________
-
-_______________________________________________________________
-
 
 ### ✅ Selbsttest Kapitel 3
 
@@ -170,8 +164,12 @@ Meine Punkte: ____ von 5
 |---|:-:|:-:|:-:|
 | Ich kann das Teilchenmodell mit drei Regeln beschreiben. | ☐ | ☐ | ☐ |
 | Ich kann die drei Aggregatzustände im Teilchenmodell zeichnen und erklären. | ☐ | ☐ | ☐ |
-| Ich kenne die Namen aller Zustandsänderungen. | ☐ | ☐ | ☐ |
+| Ich kenne die Namen der Zustandsänderungen. | ☐ | ☐ | ☐ |
 | Ich kann Alltagsbeobachtungen (Duft, Pfütze) mit dem Teilchenmodell erklären. | ☐ | ☐ | ☐ |
+
+**🔁 Zurück zum Einstieg:** Stimmt deine Vermutung? Was weißt du jetzt?
+
+_______________________________________________________________
 
 ---
 

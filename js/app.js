@@ -5,10 +5,11 @@
   const GL = window.GLOSSAR;
   const LV = window.LEHRERVERSUCHE;
   const app = document.getElementById("app");
+  const PDF_HEFT = "arbeitsheft/Arbeitsheft-Chemie-8-2026-12.pdf"; // neue PDF-Fassung (nach dem Drucken hier ablegen)
   const BUCH = "Fachwerk Chemie Baden-Württemberg, Gesamtband (Cornelsen)";
 
   /* ---------- Speicher (Fortschritt im Browser) ---------- */
-  let S = { geloest: {}, notizen: {}, test: {}, smileys: {} };
+  let S = { geloest: {}, notizen: {}, test: {}, smileys: {}, eingaben: {} };
   try { const roh = localStorage.getItem("chemie8"); if (roh) S = Object.assign(S, JSON.parse(roh)); } catch (e) { }
   function speichern() { try { localStorage.setItem("chemie8", JSON.stringify(S)); } catch (e) { } }
 
@@ -28,6 +29,12 @@
     speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = "de-DE"; u.rate = 0.92; speechSynthesis.speak(u);
   }
   function vorleseKnopf(getText) { const b = el("button", { class: "knopf klein hell vorlesen", title: "Vorlesen" }, "🔊"); b.onclick = () => vorlesen(getText()); return b; }
+  /* ---------- Bilder (Wikimedia Commons) ---------- */
+  function bildHTML(key) {
+    const b = window.BILDER && window.BILDER[key]; if (!b) return "";
+    return `<figure class="bild"><a href="${BILD.seite(b.datei)}" target="_blank" rel="noopener" title="Bild bei Wikimedia Commons öffnen"><img src="${BILD.url(b.datei, 640)}" alt="${esc(b.alt)}" loading="lazy" onerror="this.closest('figure').classList.add('fehlt')"></a><figcaption>${b.text}<small>${esc(BILD.nachweis(b))}</small></figcaption></figure>`;
+  }
+  function bilderHTML(k) { return k ? `<div class="bilder">${[].concat(k).map(bildHTML).join("")}</div>` : ""; }
   function setzeFarbe(f) { document.documentElement.style.setProperty("--k", f || "#2e86ab"); }
 
   /* ---------- Wörterbuch-Fenster ---------- */
@@ -53,9 +60,15 @@
   function aufgabeBauen(a, opt) {
     opt = opt || {};
     const k = el("div", { class: "aufgabe" + (S.geloest[a.id] ? " geloest" : ""), id: "a-" + a.id.replace(/\./g, "-") });
-    k.innerHTML = `<span class="ah">Arbeitsheft: Aufgabe ${a.id}</span><div class="frage"><span class="anr">${a.id}</span>${begriffe(a.frage)}</div>`;
+    k.innerHTML = `<span class="ah">${a.online ? "💻 nur online – nicht im Heft" : "Arbeitsheft: Aufgabe " + a.id}</span><div class="frage"><span class="anr">${a.id}</span>${a.stern ? '<span class="stern" title="Zusatzaufgabe">★ Zusatz</span> ' : ""}${begriffe(a.frage)}</div>`;
     const inhalt = el("div"); k.appendChild(inhalt);
     const kn = el("div", { class: "knoepfe" }); k.appendChild(kn);
+    const tippKnopf = () => {
+      if (!a.tipp) return;
+      const tb = el("button", { class: "knopf klein hell" }, "💡 Tipp");
+      tb.onclick = () => { let t = k.querySelector(".tipp"); if (t) { t.remove(); return; } t = el("div", { class: "tipp" }, "💡 " + begriffe(a.tipp)); kn.after(t); };
+      kn.appendChild(tb);
+    };
     const pruef = el("button", { class: "knopf klein" }, "✔ Prüfen");
     const loes = el("button", { class: "knopf klein hell" }, "Lösung zeigen"); loes.hidden = true;
     let versuche = 0, pruefe = null, zeigeLoesung = null;
@@ -139,7 +152,7 @@
           m.appendChild(el("br")); m.appendChild(ja); kn.after(m);
         }
       };
-      kn.appendChild(pruef); kn.appendChild(vorleseKnopf(() => nurText(a.frage)));
+      kn.appendChild(pruef); tippKnopf(); kn.appendChild(vorleseKnopf(() => nurText(a.frage)));
       return k;
     }
 
@@ -151,7 +164,13 @@
       if (versuche >= 2 && w < 1) loes.hidden = false;
     };
     loes.onclick = () => { zeigeLoesung(); rueck(k, "halb", "Hier ist die Lösung. Übertrage sie in dein Arbeitsheft und versuche zu verstehen, warum sie stimmt."); };
-    kn.appendChild(pruef); kn.appendChild(loes); kn.appendChild(vorleseKnopf(() => nurText(a.frage)));
+    kn.appendChild(pruef); kn.appendChild(loes); tippKnopf(); kn.appendChild(vorleseKnopf(() => nurText(a.frage)));
+    // Eingaben merken (Heft am Bildschirm ausfüllen): Werte im Browser speichern und wiederherstellen
+    const felder = () => [...inhalt.querySelectorAll("input,select")];
+    const alt = S.eingaben[a.id];
+    if (alt) felder().forEach((f, i) => { if (alt[i] == null) return; if (f.type === "radio" || f.type === "checkbox") f.checked = !!alt[i]; else f.value = alt[i]; });
+    inhalt.addEventListener("change", () => { S.eingaben[a.id] = felder().map(f => (f.type === "radio" || f.type === "checkbox") ? f.checked : f.value); speichern(); });
+    inhalt.addEventListener("input", () => { S.eingaben[a.id] = felder().map(f => (f.type === "radio" || f.type === "checkbox") ? f.checked : f.value); speichern(); });
     return k;
   }
 
@@ -179,8 +198,9 @@
       <li>Lies die <b>Erklärung</b>. Klicke auf blaue Wörter, wenn du sie nicht kennst. Mit 🔊 wird dir vorgelesen.</li>
       <li>Schau dir das <b>Beispiel</b> Schritt für Schritt an.</li>
       <li>Probiere das <b>Labor</b> aus und bearbeite die Labor-Aufgaben.</li>
-      <li>Löse die <b>Aufgaben</b> hier und im Arbeitsheft. Die Nummern sind gleich (z. B. Aufgabe 2.3).</li>
-      <li>Mach den <b>Selbsttest</b>. Bei 4 von 5 Punkten bist du fit für das Kapitel!</li></ol>
+      <li>Löse die <b>Aufgaben</b> hier und im <a href="#/heft">Arbeitsheft</a>. Die Nummern sind gleich (z. B. Aufgabe 2.3). Kommst du nicht weiter? Drücke <b>💡 Tipp</b>. Aufgaben mit <span class="stern">★ Zusatz</span> sind für Profis.</li>
+      <li>Mach den <b>Selbsttest</b>. Bei 4 von 5 Punkten bist du fit für das Kapitel!</li>
+      <li>Schau am Ende zurück: <b>Stimmt deine Vermutung</b> vom Anfang?</li></ol>
     </section>
     <h2>Alle Kapitel</h2><div class="kapitelgitter">${KAP.map(kachel).join("")}</div>`;
   }
@@ -198,11 +218,11 @@
 
     add(el("div", { class: "kapkopf" }, `<div class="ic">${kap.icon}</div><div><span class="marke">Kapitel ${kap.nr} · ca. ${kap.wochen} Wochen</span><h1>${kap.titel}</h1><p style="margin:0">${kap.untertitel}</p></div>`));
     add(el("nav", { class: "kapnav" }, `<a href="#/kapitel/${nr}" data-sprung="einstieg">🚪 Einstieg</a><a href="#/kapitel/${nr}" data-sprung="lernen">📖 Lernen</a><a href="#/kapitel/${nr}" data-sprung="merke">💡 Merke</a><a href="#/kapitel/${nr}" data-sprung="beispiel">✏️ Beispiel</a><a href="#/kapitel/${nr}" data-sprung="labor">🧪 Labor</a><a href="#/kapitel/${nr}" data-sprung="ueben">🏋️ Üben</a><a href="#/kapitel/${nr}" data-sprung="test">✅ Selbsttest</a>`));
-    add(el("div", { class: "buch" }, `<span class="ic">📘</span><div><b>Im Schulbuch:</b> ${BUCH} – Thema „${kap.buch.thema}“${kap.buch.seiten ? `, <b>S. ${kap.buch.seiten}</b>` : ""}.<br><b>Im Arbeitsheft:</b> Kapitel ${kap.nr}, Aufgaben ${kap.nr}.1 bis ${kap.nr}.${kap.aufgaben.length} und Labor-Aufgaben.</div>`));
+    add(el("div", { class: "buch" }, `<span class="ic">📘</span><div><b>Im Schulbuch:</b> ${BUCH} – Thema „${kap.buch.thema}“${kap.buch.seiten ? `, <b>S. ${kap.buch.seiten}</b>` : ""}.<br><b>Im Arbeitsheft:</b> Kapitel ${kap.nr}. <a href="arbeitsheft/arbeitsheft.html?kapitel=${kap.nr}" target="_blank" rel="noopener">🖨 Heftseiten dieses Kapitels drucken</a> · <a href="#/meinheft/${kap.nr}">📝 Meine Antworten</a></div>`));
     add(el("section", { class: "karte" }, `<h3>Das lernst du in diesem Kapitel</h3><ul class="ziele">${kap.ziele.map(z => `<li>${z}</li>`).join("")}</ul>`));
 
     // Einstieg
-    const ein = add(el("section", { class: "karte einstieg", id: "einstieg" }, `<span class="marke">Einstieg</span><h2>${kap.einstieg.titel}</h2><p>${begriffe(kap.einstieg.text)}</p><div class="denk"><b>🤔 Denk nach:</b> ${begriffe(kap.einstieg.frage)}</div>`));
+    const ein = add(el("section", { class: "karte einstieg", id: "einstieg" }, `<span class="marke">Einstieg</span><h2>${kap.einstieg.titel}</h2>${bilderHTML(kap.einstieg.bild)}<p>${begriffe(kap.einstieg.text)}</p><div class="denk"><b>🤔 Denk nach:</b> ${begriffe(kap.einstieg.frage)}</div>`));
     ein.querySelector("h2").before(vorleseKnopf(() => kap.einstieg.titel + ". " + kap.einstieg.text + " " + kap.einstieg.frage));
     const vt = el("textarea", { placeholder: "Meine Vermutung …", "aria-label": "Meine Vermutung" }); vt.value = S.notizen["v" + nr] || ""; vt.oninput = () => { S.notizen["v" + nr] = vt.value; speichern(); };
     ein.appendChild(el("p", null, "<b>Meine Vermutung</b> (auch ins Arbeitsheft schreiben):")); ein.appendChild(vt);
@@ -210,7 +230,7 @@
     // Lernen
     const lern = add(el("section", { id: "lernen" }));
     kap.abschnitte.forEach((ab, i) => {
-      const s = el("article", { class: "karte" }, `<span class="marke">Lernen ${i + 1}/${kap.abschnitte.length}</span><h2>${ab.titel}</h2>${begriffe(ab.text)}`);
+      const s = el("article", { class: "karte" }, `<span class="marke">Lernen ${i + 1}/${kap.abschnitte.length}</span><h2>${ab.titel}</h2>${bilderHTML(ab.bild)}${begriffe(ab.text)}`);
       s.querySelector("h2").before(vorleseKnopf(() => ab.titel + ". " + nurText(ab.text)));
       lern.appendChild(s);
     });
@@ -238,7 +258,7 @@
     if (kap.lehrerversuch) add(versuchKarte(kap.lehrerversuch, true));
 
     // Üben
-    const ue = add(el("section", { id: "ueben", class: "karte" }, `<span class="marke">Üben</span><h2>Aufgaben zum Üben</h2><p>Diese Aufgaben findest du genauso in deinem Arbeitsheft. Löse sie hier, prüfe dein Ergebnis und schreibe die richtige Lösung ins Heft.</p>`));
+    const ue = add(el("section", { id: "ueben", class: "karte" }, `<span class="marke">Üben</span><h2>Aufgaben zum Üben</h2><p>Diese Aufgaben findest du genauso in deinem Arbeitsheft. Löse sie hier, prüfe dein Ergebnis und schreibe die richtige Lösung ins Heft. Deine Eingaben werden auf diesem Gerät gespeichert.</p><p class="legende"><span class="stern">★ Zusatz</span> = Zusatzaufgabe für Profis · 💡 Tipp = Hilfe, wenn du nicht weiterkommst · 💻 nur online = steht nicht im Heft</p>`));
     kap.aufgaben.forEach(a => ue.appendChild(aufgabeBauen(a)));
 
     // Selbsttest
@@ -273,6 +293,10 @@
       li.appendChild(sm); li.appendChild(el("span", null, z)); ul.appendChild(li);
     });
 
+    // Rückblick: zurück zum Einstieg
+    const rb = add(el("section", { class: "karte einstieg" }, `<span class="marke">Rückblick</span><h2>🔁 Zurück zum Einstieg: ${kap.einstieg.titel}</h2><p><b>Deine Vermutung am Anfang:</b></p><blockquote class="vermutung">${S.notizen["v" + nr] ? esc(S.notizen["v" + nr]) : "<i>Du hast noch keine Vermutung aufgeschrieben (siehe Einstieg oben).</i>"}</blockquote><p><b>Stimmt deine Vermutung? Was weißt du jetzt? Erkläre mit dem, was du in diesem Kapitel gelernt hast.</b></p>`));
+    const rt = el("textarea", { placeholder: "Jetzt weiß ich …", "aria-label": "Rückblick" }); rt.value = S.notizen["r" + nr] || ""; rt.oninput = () => { S.notizen["r" + nr] = rt.value; speichern(); }; rb.appendChild(rt);
+
     // Weiter
     const nav = el("p", { style: "display:flex;justify-content:space-between;gap:1rem" });
     nav.innerHTML = (nr > 1 ? `<a class="knopf hell" href="#/kapitel/${nr - 1}">← Kapitel ${nr - 1}</a>` : "<span></span>") + (nr < KAP.length ? `<a class="knopf" href="#/kapitel/${nr + 1}">Kapitel ${nr + 1} →</a>` : `<a class="knopf" href="#/">Zur Startseite</a>`);
@@ -291,7 +315,14 @@
       <p class="warn"><b>Sicherheit:</b> ${v.sicherheit}</p>
       <p><b>Darauf achtest du:</b> ${v.beobachtung.join(" · ")}</p>
       <h4>Auswertung (im Arbeitsheft)</h4><ol>${v.auswertung.map(m => `<li>${m}</li>`).join("")}</ol>
-      <p>📄 Das Versuchsprotokoll dazu füllst du im <b>Arbeitsheft</b> aus (Seite „Versuch vor Ort“ in Kapitel ${v.kapitel}).</p>`;
+      <p>📄 Das Versuchsprotokoll füllst du im <b>Arbeitsheft</b> aus (Seite „Versuch vor Ort“ in Kapitel ${v.kapitel}) – oder hier am Bildschirm:</p>`;
+    // Protokoll am Bildschirm (wird im Browser gespeichert)
+    const pr = el("details", { class: "protokoll-online" }, `<summary>✏️ Protokoll am Bildschirm ausfüllen</summary>`);
+    const feld = (key, label, ph) => { pr.appendChild(el("p", null, `<b>${label}</b>`)); const t = el("textarea", { placeholder: ph || "", "aria-label": label }); t.value = S.notizen[key] || ""; t.oninput = () => { S.notizen[key] = t.value; speichern(); }; pr.appendChild(t); };
+    feld(`p-${id}-v`, "2. Meine Vermutung", "Ich vermute, dass …");
+    feld(`p-${id}-b`, "5. Beobachtung (nur beschreiben!)", "Ich sehe / höre / rieche …");
+    v.auswertung.forEach((q, i) => feld(`p-${id}-a${i}`, `6. Auswertung ${i + 1}: ${q}`));
+    c.appendChild(pr);
     return c;
   }
 
@@ -328,6 +359,96 @@
     su.oninput = zeig; zeig();
   }
 
+  /* ---------- Arbeitsheft-Seite ---------- */
+  function seiteHeft() {
+    setzeFarbe("#2e86ab");
+    app.innerHTML = `<h1>📒 Arbeitsheft</h1>
+    <section class="karte"><h2>Das ganze Heft</h2>
+      <p>Das Arbeitsheft passt genau zu dieser Lernseite: gleiche Kapitel, gleiche Aufgabennummern. Du kannst es ausdrucken oder am Bildschirm bearbeiten.</p>
+      <p class="knopfreihe"><a class="knopf" href="arbeitsheft/arbeitsheft.html" target="_blank" rel="noopener">📄 Heft öffnen (drucken oder als PDF speichern)</a>
+      <a class="knopf hell" id="pdfKnopf" hidden href="${PDF_HEFT}" target="_blank" rel="noopener">⬇️ PDF herunterladen</a></p>
+      <p class="klein">Tipp zum Drucken: Im Druckfenster „Hintergrundgrafiken“ einschalten, damit die farbigen Kästen mitgedruckt werden. Für die Bilder braucht der Computer Internet.</p></section>
+    <section class="karte"><h2>Kapitel für Kapitel</h2>
+      <p><b>Am Bildschirm bearbeiten:</b> Deine Antworten werden automatisch auf diesem Gerät gespeichert. Unter „Meine Antworten“ siehst du alles auf einen Blick und kannst es ausdrucken oder deiner Lehrkraft zeigen.</p>
+      <table class="tab heftliste"><tr><th>Kapitel</th><th>Geschafft</th><th></th></tr>${KAP.map(k => `<tr><td>${k.icon} <b>${k.nr}</b> ${k.titel}</td><td><div class="fortschritt" style="--k:${k.farbe}"><span style="width:${fortschritt(k)}%"></span></div><small>${fortschritt(k)} %</small></td>
+      <td class="knopfreihe"><a class="knopf klein" href="#/kapitel/${k.nr}">✏️ Bearbeiten</a><a class="knopf klein hell" href="#/meinheft/${k.nr}">📝 Meine Antworten</a><a class="knopf klein hell" href="arbeitsheft/arbeitsheft.html?kapitel=${k.nr}" target="_blank" rel="noopener">🖨 Drucken</a></td></tr>`).join("")}</table></section>`;
+    // PDF-Knopf nur zeigen, wenn die PDF-Datei wirklich vorhanden ist (auf GitHub Pages)
+    if (window.fetch && location.protocol.startsWith("http")) fetch(PDF_HEFT, { method: "HEAD" }).then(r => { const b = app.querySelector("#pdfKnopf"); if (r.ok && b) b.hidden = false; }).catch(() => { });
+  }
+
+  /* ---------- Meine Antworten (Übersicht eines Kapitels, druckbar) ---------- */
+  function antwortText(a) {
+    if (a.typ === "frei") return S.notizen[a.id] ? esc(S.notizen[a.id]) : "";
+    const e = S.eingaben[a.id]; if (!e) return "";
+    if (a.typ === "mc") return e.map((x, i) => x ? BUCHST[i] + ") " + esc(a.optionen[i]) : null).filter(Boolean).join("; ");
+    if (a.typ === "wf") { const r = []; for (let i = 0; i < a.aussagen.length; i++) r.push(`${i + 1}. ${e[2 * i] ? "richtig" : e[2 * i + 1] ? "falsch" : "–"}`); return r.join(" · "); }
+    if (a.typ === "luecke") return e.map((x, i) => `(${i + 1}) ${esc(x || "–")}`).join(" · ");
+    if (a.typ === "zuordnen") return e.map((x, i) => `${i + 1}. ${esc(x || "–")}`).join(" · ");
+    if (a.typ === "reihe") { const gem = C8.mischen(a.schritte, a.id); return gem.map((sch, i) => `[${e[i] || "–"}] ${esc(sch)}`).join(" · "); }
+    return "";
+  }
+  function seiteMeinHeft(nr) {
+    const kap = KAP.find(k => k.nr === nr); if (!kap) return seiteHeft();
+    setzeFarbe(kap.farbe);
+    const zeile = a => `<div class="antwort ${S.geloest[a.id] ? "ok" : ""}"><b>${a.id}</b> ${a.stern ? "★ " : ""}${begriffe(a.frage)}<div class="text">${antwortText(a) || "<i>noch nicht bearbeitet</i>"}</div></div>`;
+    let h = `<p class="nicht-drucken"><a href="#/heft">← Arbeitsheft</a> · <a href="#/kapitel/${nr}">zum Kapitel ${nr}</a> · <button class="knopf klein" onclick="window.print()">🖨 Drucken</button></p>
+      <h1>📝 Meine Antworten – Kapitel ${nr}: ${kap.titel}</h1><p class="klein">Gespeichert auf diesem Gerät · Stand: ${new Date().toLocaleDateString("de-DE")} · Name: ______________________</p>
+      <section class="karte"><h3>🚪 Einstieg: ${kap.einstieg.titel}</h3><div class="antwort"><b>Meine Vermutung</b><div class="text">${S.notizen["v" + nr] ? esc(S.notizen["v" + nr]) : "<i>leer</i>"}</div></div></section>
+      <section class="karte"><h3>✍️ Aufgaben</h3>${kap.aufgaben.map(zeile).join("")}<h3>💻 Labor-Aufgaben</h3>${kap.labor.aufgaben.map(zeile).join("")}</section>`;
+    if (kap.lehrerversuch) { const v = LV[kap.lehrerversuch]; const n = k => S.notizen[`p-${kap.lehrerversuch}-${k}`]; h += `<section class="karte"><h3>🔬 ${v.titel}</h3><div class="antwort"><b>Vermutung</b><div class="text">${n("v") ? esc(n("v")) : "<i>leer</i>"}</div></div><div class="antwort"><b>Beobachtung</b><div class="text">${n("b") ? esc(n("b")) : "<i>leer</i>"}</div></div>${v.auswertung.map((q, i) => `<div class="antwort"><b>${q}</b><div class="text">${n("a" + i) ? esc(n("a" + i)) : "<i>leer</i>"}</div></div>`).join("")}</section>`; }
+    h += `<section class="karte"><h3>✅ Selbsttest und Rückblick</h3><p>Bester Selbsttest: <b>${S.test[nr] != null ? S.test[nr] + " von 5" : "noch nicht gemacht"}</b></p>
+      <ul>${kap.ziele.map((z, i) => `<li>${S.smileys[nr + "-" + i] || "◻️"} ${z}</li>`).join("")}</ul>
+      <div class="antwort"><b>🔁 Rückblick: Stimmt meine Vermutung?</b><div class="text">${S.notizen["r" + nr] ? esc(S.notizen["r" + nr]) : "<i>leer</i>"}</div></div></section>`;
+    app.innerHTML = h;
+  }
+
+  /* ---------- Bildnachweis ---------- */
+  function seiteBildnachweis() {
+    setzeFarbe("#2e86ab");
+    const B = window.BILDER || {};
+    app.innerHTML = `<h1>Bildnachweis</h1><p>Alle Fotos und Grafiken stammen von <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> und werden direkt von dort geladen. Ein Klick auf ein Bild öffnet die Originalseite mit allen Angaben. Die Bildunterschriften wurden für diese Seite neu geschrieben, die Bilder selbst sind unverändert.</p>
+    <table class="tab"><tr><th>Bild</th><th>Urheber</th><th>Lizenz</th></tr>${Object.keys(B).map(k => { const b = B[k]; return `<tr><td><a href="${BILD.seite(b.datei)}" target="_blank" rel="noopener">${esc(b.datei)}</a></td><td>${esc(b.autor)}</td><td>${b.lizenzUrl ? `<a href="${b.lizenzUrl}" target="_blank" rel="noopener">${b.lizenz}</a>` : b.lizenz}</td></tr>`; }).join("")}
+    <tr><td>Gefahrenpiktogramme (GHS-pictogram-*.svg)</td><td>Vereinte Nationen (UNECE)</td><td>gemeinfrei (amtliches Werk)</td></tr></table>`;
+  }
+
+  /* ---------- Bereich für Lehrkräfte ---------- */
+  function seiteLehrkraft() {
+    setzeFarbe("#3a0ca3");
+    const LK = window.LEHRKRAFT;
+    let offen = false; try { offen = sessionStorage.getItem("c8lk") === "1"; } catch (e) { }
+    if (!offen) {
+      app.innerHTML = `<h1>🔒 Bereich für Lehrkräfte</h1><section class="karte"><p>Hier stehen Lösungen und didaktische Hinweise. Bitte gib den Code ein.</p>
+        <p><input type="text" id="lkCode" aria-label="Code" autocomplete="off"> <button class="knopf" id="lkOk">Öffnen</button></p><p id="lkMeld" class="klein"></p>
+        <p class="klein">Hinweis: Das ist ein einfacher Sichtschutz für Schüler, kein sicherer Passwortschutz.</p></section>`;
+      const go = () => { if (app.querySelector("#lkCode").value.trim().toLowerCase() === String(LK.code).toLowerCase()) { try { sessionStorage.setItem("c8lk", "1"); } catch (e) { } seiteLehrkraft(); } else app.querySelector("#lkMeld").textContent = "Der Code stimmt nicht."; };
+      app.querySelector("#lkOk").onclick = go; app.querySelector("#lkCode").onkeydown = e => { if (e.key === "Enter") go(); };
+      return;
+    }
+    const A = LK.allgemein;
+    const loesListe = auf => `<ul class="loes">${auf.map(a => `<li><b>${a.id}</b>${a.stern ? " ★" : ""}${a.online ? " <small>(nur online)</small>" : ""}: ${esc(C8.loesung(a))}</li>`).join("")}</ul>`;
+    let h = `<h1>👩‍🏫 Bereich für Lehrkräfte</h1>
+    <p class="knopfreihe"><a class="knopf" href="lehrkraft/loesungsblatt.html" target="_blank" rel="noopener">🖨 Lösungsblatt drucken</a><a class="knopf hell" href="lehrkraft/didaktik.html" target="_blank" rel="noopener">🖨 Didaktische Hinweise drucken</a><a class="knopf hell" href="#/heft">📒 Arbeitsheft</a><button class="knopf hell" id="lkZu">🔒 Bereich schließen</button></p>
+    <section class="karte"><h2>Einordnung</h2><p>${A.einordnung}</p><h3>So ist das Material aufgebaut</h3><ul>${A.aufbau.map(x => `<li>${x}</li>`).join("")}</ul>
+      <h3>Methoden – und warum</h3><table class="tab"><tr><th>Methode</th><th>Warum sinnvoll?</th></tr>${A.methoden.map(m => `<tr><td><b>${m.was}</b></td><td>${m.warum}</td></tr>`).join("")}</table>
+      <p class="warn"><b>Sicherheit:</b> ${A.sicherheit}</p></section>`;
+    KAP.forEach(k => {
+      const d = LK.kapitel[k.nr] || {};
+      h += `<details class="karte lkkap" style="--k:${k.farbe}"><summary><h2 style="display:inline">${k.icon} Kapitel ${k.nr}: ${k.titel}</h2> <small>ca. ${k.wochen} Wochen</small></summary>
+        <p><b>Inhaltlicher Bereich:</b> ${d.bereich || ""} <small>(bitte mit dem Bildungsplan abgleichen)</small></p>
+        <p><b>Lernziele:</b> ${k.ziele.join(" · ")}</p>
+        <h3>Einstieg „${k.einstieg.titel}“ – Erwartungshorizont</h3><p>${d.einstieg || ""}</p>
+        <h3>Vorschlag für den Ablauf</h3><ol>${(d.ablauf || []).map(x => `<li>${x}</li>`).join("")}</ol>
+        <h3>Typische Fehlvorstellungen</h3><ul>${(d.fehlvorstellungen || []).map(x => `<li>${x}</li>`).join("")}</ul>
+        <p><b>Differenzierung:</b> ${d.differenzierung || ""}</p>
+        <p class="warn"><b>Sicherheit:</b> ${d.sicherheit || ""}</p>
+        ${k.lehrerversuch && LK.versuche[k.lehrerversuch] ? `<h3>🔬 ${LV[k.lehrerversuch].titel}</h3><p><b>Erwartete Ergebnisse:</b> ${LK.versuche[k.lehrerversuch].erwartung}</p><p><b>Praxistipp:</b> ${LK.versuche[k.lehrerversuch].tipps}</p>` : ""}
+        <h3>Lösungen</h3>${loesListe(k.aufgaben)}<p><b>Labor-Aufgaben</b></p>${loesListe(k.labor.aufgaben)}<p><b>Selbsttest:</b> ${C8.testLoesung(k)} <small>(Buchstaben wie im Heft und auf der Seite)</small></p>
+      </details>`;
+    });
+    app.innerHTML = h;
+    app.querySelector("#lkZu").onclick = () => { try { sessionStorage.removeItem("c8lk"); } catch (e) { } location.hash = "#/"; };
+  }
+
   /* ---------- Router ---------- */
   function route() {
     const h = location.hash.replace(/^#\/?/, "").split("/");
@@ -339,6 +460,10 @@
     else if (h[0] === "labor") seiteLabor(h[1]);
     else if (h[0] === "woerterbuch") seiteWoerterbuch();
     else if (h[0] === "versuche") seiteVersuche();
+    else if (h[0] === "heft") seiteHeft();
+    else if (h[0] === "meinheft") seiteMeinHeft(+h[1]);
+    else if (h[0] === "lehrkraft") seiteLehrkraft();
+    else if (h[0] === "bildnachweis") seiteBildnachweis();
     else seiteStart();
     LABOR_HELFER.platzhalter(app);
     window.scrollTo(0, 0);

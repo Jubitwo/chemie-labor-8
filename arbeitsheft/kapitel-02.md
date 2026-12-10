@@ -16,9 +16,9 @@
 
 ### 🚪 Einstieg: Zucker oder Salz?
 
-Zwei Schälchen stehen vor dir. In beiden ist ein weißes, körniges Pulver. Eins ist Zucker, eins ist Salz. Probieren ist im Chemieraum verboten! Wie kannst du trotzdem herausfinden, was was ist?
+Vor dir stehen zwei Schälchen. In beiden ist ein weißes, körniges Pulver. Eins ist Zucker, eins ist Salz. Probieren ist im Chemieraum verboten!
 
-**🤔 Überlege dir eine Idee, wie du die beiden Stoffe unterscheiden könntest, ohne sie zu probieren.**
+**🤔 Wie kannst du die beiden Stoffe unterscheiden, ohne sie zu probieren? Schreibe eine Idee auf.**
 
 _______________________________________________________________
 
@@ -28,54 +28,48 @@ _______________________________________________________________
 
 #### 1. Stoff oder Gegenstand?
 
-Ein **Gegenstand** (in der Chemie auch „Körper“) hat eine bestimmte Form, z. B. ein Löffel, ein Nagel oder eine Flasche. Ein **Stoff** ist das Material, aus dem der Gegenstand besteht.
+Ein **Gegenstand** hat eine bestimmte Form, z. B. ein Löffel, ein Nagel oder eine Flasche. Ein **Stoff** ist das Material, aus dem der Gegenstand besteht.
 
 Beispiel: Ein Löffel (Gegenstand) kann aus Holz, Metall oder Kunststoff (Stoffe) sein. Die Chemie interessiert sich für die **Stoffe**.
 
 #### 2. Stoffeigenschaften
 
-Jeder Stoff hat typische Merkmale, an denen man ihn erkennt. Das sind Stoffeigenschaften.
+Jeder Stoff hat typische Merkmale. Daran erkennt man ihn. Das sind Stoffeigenschaften.
 
-| Mit den Sinnen | Mit Messgeräten / Versuchen |
+| Mit den Sinnen | Mit Messgeräten oder Versuchen |
 | --- | --- |
-| Farbe, Glanz, Geruch, Form der Kristalle, wie es sich anfühlt | Schmelztemperatur und Siedetemperatur (Thermometer), Dichte (Waage + Messzylinder), Löslichkeit in Wasser, elektrische Leitfähigkeit (Stromkreis mit Lämpchen), Magnetisierbarkeit (Magnet), Härte, Brennbarkeit |
+| Farbe, Glanz, Geruch, Form der Kristalle | Schmelztemperatur (Thermometer), Dichte (Waage + Messzylinder), Löslichkeit in Wasser, Stromleitung (Stromkreis mit Lämpchen), Magnet |
 
-Zucker und Salz unterscheidet man z. B. durch Erhitzen: Zucker schmilzt schnell und wird braun. Salz schmilzt erst bei über 800 °C. Auch eine Salzlösung leitet den Strom, Zuckerlösung nicht.
+Zucker und Salz kann man so unterscheiden: Zucker schmilzt beim Erhitzen schnell und wird braun. Salz schmilzt erst bei über 800 °C. Eine Salzlösung leitet den Strom, eine Zuckerlösung nicht.
 
 Alle Eigenschaften eines Stoffes zusammen ergeben seinen Steckbrief.
 
 #### 3. Die Dichte
 
-Ein Kilogramm Federn ist genauso schwer wie ein Kilogramm Eisen – aber die Federn brauchen viel mehr Platz. Eisen hat eine größere Dichte.
+1 kg Federn ist genauso schwer wie 1 kg Eisen. Aber die Federn brauchen viel mehr Platz. Eisen hat eine größere Dichte.
 
 Dichte = Masse : Volumen    ρ = m : V    Einheit: g/cm³
 
-| Stoff | Dichte in g/cm³ |
-| --- | --- |
-| Holz (Fichte) | ca. 0,5 |
-| Speiseöl | 0,9 |
-| Eis | 0,92 |
-| Wasser | 1,0 |
-| Aluminium | 2,7 |
-| Eisen | 7,9 |
-| Kupfer | 8,9 |
-| Gold | 19,3 |
+| Stoff | Dichte in g/cm³ | Stoff | Dichte in g/cm³ |
+| --- | --- | --- | --- |
+| Holz (Fichte) | ca. 0,5 | Aluminium | 2,7 |
+| Speiseöl | 0,9 | Eisen | 7,9 |
+| Eis | 0,92 | Kupfer | 8,9 |
+| Wasser | 1,0 | Gold | 19,3 |
 
-**Wichtig:** Stoffe mit einer Dichte **kleiner als 1 g/cm³** schwimmen auf Wasser. Stoffe mit einer Dichte **größer als 1 g/cm³** gehen unter.
+**Wichtig:** Ist die Dichte **kleiner als 1 g/cm³**, schwimmt der Stoff auf Wasser. Ist sie **größer**, geht er unter.
 
-#### 4. Stoffgruppen: Metalle und Salze
+#### 4. Metalle und Salze
 
-Stoffe mit ähnlichen Eigenschaften fasst man zu Gruppen zusammen.
+Stoffe mit ähnlichen Eigenschaften bilden eine Gruppe.
 
-**Metalle** (z. B. Eisen, Kupfer, Aluminium, Gold): glänzen, leiten Strom und Wärme sehr gut, sind verformbar. Nur Eisen, Nickel und Cobalt werden vom Magneten angezogen.
+**Metalle** (z. B. Eisen, Kupfer, Aluminium, Gold) glänzen, leiten Strom und Wärme sehr gut und lassen sich verformen. Nur Eisen, Nickel und Cobalt werden vom Magneten angezogen.
 
-**Salze** (z. B. Kochsalz): bilden Kristalle, sind hart, aber spröde, schmelzen erst bei sehr hohen Temperaturen. Fest leiten sie keinen Strom, gelöst in Wasser aber schon.
-
-**Weitere Gruppen:** Kunststoffe (leicht, isolieren), Nichtmetalle wie Schwefel oder Kohlenstoff (glänzen meist nicht, leiten kaum Strom).
+**Salze** (z. B. Kochsalz) bilden Kristalle. Sie sind hart, aber spröde. Sie schmelzen erst bei sehr hohen Temperaturen. Als Feststoff leiten sie keinen Strom, in Wasser gelöst aber schon.
 
 ### 💡 Merke
 
-- Stoffe erkennt man an ihren Stoffeigenschaften. Alle Eigenschaften zusammen ergeben den Steckbrief.
+- Stoffe erkennt man an ihren Stoffeigenschaften. Alle zusammen ergeben den Steckbrief.
 - Dichte = Masse : Volumen (g/cm³). Dichte kleiner als 1 g/cm³ → der Stoff schwimmt auf Wasser.
 - Metalle glänzen und leiten Strom. Salze sind hart, spröde und leiten nur gelöst den Strom.
 
@@ -134,7 +128,7 @@ Ein Stein hat die Masse 30 g und das Volumen 10 cm³. Dichte = __________ g/cm³
 | Eine Kochsalzlösung leitet den Strom. | ☐ | ☐ |
 | Ein Kilogramm Eisen ist schwerer als ein Kilogramm Federn. | ☐ | ☐ |
 
-**Aufgabe 2.6:** Schreibe einen Steckbrief für Kupfer. Nutze: Farbe, Glanz, Magnet, Strom, Dichte (8,9 g/cm³).
+**Aufgabe 2.6 (★ Zusatz):** Schreibe einen Steckbrief für Kupfer. Nutze: Farbe, Glanz, Magnet, Strom, Dichte (8,9 g/cm³).
 
 
 _______________________________________________________________
@@ -143,27 +137,15 @@ _______________________________________________________________
 
 _______________________________________________________________
 
-_______________________________________________________________
 
+### 💻 Labor-Aufgabe: Stoff-Detektiv
 
-### 💻 Labor-Aufgaben: Stoff-Detektiv
-
-*Öffne auf der Lernseite Kapitel 2 → Labor. Du bekommst eine unbekannte Stoffprobe. Führe die Tests im Labor durch und notiere die Ergebnisse. Finde dann heraus, um welchen Stoff es sich handelt.*
+*Öffne auf der Lernseite Kapitel 2 → Labor. Du bekommst eine unbekannte Stoffprobe. Mache die Tests und notiere die Ergebnisse. Finde heraus, welcher Stoff es ist.*
 
 **Aufgabe 2.L1:** Notiere den Steckbrief deiner ersten Probe (Aussehen, Magnet, Löslichkeit, Strom, Dichte). Welcher Stoff war es?
 
 
 _______________________________________________________________
-
-_______________________________________________________________
-
-_______________________________________________________________
-
-_______________________________________________________________
-
-
-**Aufgabe 2.L2:** Mit welchem Test kannst du Zucker und Salz am sichersten unterscheiden?
-
 
 _______________________________________________________________
 
@@ -194,6 +176,10 @@ Meine Punkte: ____ von 5
 | Ich kann einen Stoffsteckbrief erstellen. | ☐ | ☐ | ☐ |
 | Ich kann die Dichte berechnen. | ☐ | ☐ | ☐ |
 | Ich kenne typische Eigenschaften von Metallen und Salzen. | ☐ | ☐ | ☐ |
+
+**🔁 Zurück zum Einstieg:** Stimmt deine Vermutung? Was weißt du jetzt?
+
+_______________________________________________________________
 
 ---
 

@@ -202,3 +202,36 @@ textarea{width:100%;min-height:5rem}
   .kapnav{top:96px}
 }
 @media print{.kopf,.kapnav,.knopf,.fuss{display:none}body{background:#fff}}
+
+/* ===== Überarbeitung Dezember 2026: Bilder, Zusatzaufgaben, Tipps, Arbeitsheft, Lehrkraft ===== */
+p.klein,small.klein{font-size:.88rem;color:var(--grau)}
+.bilder{display:flex;flex-wrap:wrap;gap:.8rem;float:right;max-width:46%;margin:0 0 .8rem 1rem}
+.bild{margin:0;flex:1 1 220px;background:#f6f8fb;border-radius:10px;padding:.4rem;border:1px solid var(--linie)}
+.bild img{display:block;width:100%;max-height:240px;object-fit:contain;border-radius:6px;background:#fff}
+.bild figcaption{font-size:.82rem;line-height:1.35;margin-top:.35rem}
+.bild figcaption small{display:block;color:var(--grau);font-size:.72rem;margin-top:.2rem}
+.bild.fehlt img{display:none}
+.bild.fehlt figcaption::before{content:"🖼 Bild nicht geladen (Internet nötig). ";color:var(--grau)}
+.karte::after{content:"";display:block;clear:both}
+.stern{display:inline-block;background:#fff4d6;color:#7a5800;border:1px solid #f4b400;border-radius:6px;padding:0 .35rem;font-size:.8rem;font-weight:700}
+.tipp{margin-top:.6rem;background:#fff8e1;border-left:5px solid var(--gelb);padding:.5rem .8rem;border-radius:8px}
+.legende{font-size:.88rem;color:var(--grau)}
+.vermutung{margin:.4rem 0 .8rem;padding:.6rem .9rem;background:#fff;border-left:5px solid var(--k);border-radius:8px}
+.knopfreihe{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+.knopfreihe a.knopf{text-decoration:none;display:inline-block}
+a.knopf{text-decoration:none;display:inline-block}
+.protokoll-online{margin-top:.8rem;background:#f6f8fb;border-radius:10px;padding:.6rem .9rem}
+.protokoll-online summary{cursor:pointer;font-weight:700}
+.heftliste td{vertical-align:middle}
+.heftliste .fortschritt{width:120px;display:inline-block;vertical-align:middle;margin-right:.4rem}
+.antwort{border-bottom:1px dashed var(--linie);padding:.5rem 0}
+.antwort .text{margin-top:.3rem;padding:.4rem .7rem;background:#f6f8fb;border-radius:8px;white-space:pre-wrap}
+.antwort.ok b:first-child::after{content:" ✓";color:var(--gruen)}
+.lkkap summary{cursor:pointer;list-style:none}
+.lkkap summary::-webkit-details-marker{display:none}
+.lkkap summary::before{content:"▸ ";color:var(--k);font-weight:700}
+.lkkap[open] summary::before{content:"▾ "}
+.loes li{margin:.25rem 0}
+.pikto img.ghs{width:80px;height:80px;margin:4px}
+@media (max-width:760px){.bilder{float:none;max-width:100%;margin:0 0 .8rem}}
+@media print{.nicht-drucken,.vorlesen,.pult-ruecklink{display:none!important}.karte{box-shadow:none;border:1px solid #ccc;break-inside:avoid}}

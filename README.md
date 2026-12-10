@@ -20,14 +20,18 @@ Reines HTML/CSS/JavaScript – keine Installation, keine Bibliotheken, keine Anm
 
 Jedes Kapitel: Lernziele → Einstieg → Lerntext → Merke → Beispielaufgabe (Schritt für Schritt) → Labor + Labor-Aufgaben → Übungsaufgaben (sofort prüfbar) → Selbsttest → „Das kann ich“.
 
-**Insgesamt:** 73 Aufgaben (gleiche Nummern auf Lernseite und im Arbeitsheft), 45 Selbsttest-Fragen, 104 Wörterbuch-Einträge.
+**Insgesamt:** 73 Aufgaben (63 davon im gedruckten Heft, ★ = Zusatzaufgabe), 45 Selbsttest-Fragen, 104 Wörterbuch-Einträge, Tipps zu fast jeder Aufgabe, Bilder von Wikimedia Commons.
+
+**Neu (Dezember 2026):** Menüpunkt *Arbeitsheft* (Heft drucken – ganz oder je Kapitel –, am Bildschirm ausfüllen, „Meine Antworten“ ansehen und drucken), Rückblick auf die Einstiegsvermutung, Versuchsprotokolle am Bildschirm, echte GHS-Gefahrenpiktogramme, Bereich *Für Lehrkräfte* (`#/lehrkraft`, mit Code) mit didaktischen Hinweisen, Erwartungshorizonten und Lösungsblatt.
 
 ## Ordnerstruktur
 
 ```
 index.html                  Lernseite (Startpunkt)
 css/style.css               Gestaltung
-js/werkzeuge.js             gemeinsame Funktionen (Mischen, Periodensystem-Daten)
+js/werkzeuge.js             gemeinsame Funktionen (Mischen, Periodensystem-Daten, Lösungstexte)
+js/bilder.js                Bilder von Wikimedia Commons mit Lizenzangaben
+js/lehrkraft.js             didaktische Hinweise + Code für den Lehrkraft-Bereich
 js/glossar.js               Wörterbuch (Fremdwörter per Klick)
 js/inhalte-1.js             Kapitel 1–5  ← HIER Inhalte & Aufgaben ändern
 js/inhalte-2.js             Kapitel 6–9  ← HIER Inhalte & Aufgaben ändern
@@ -38,6 +42,8 @@ arbeitsheft/arbeitsheft.html   Arbeitsheft zum Drucken (Browser → Drucken → 
 arbeitsheft/ARBEITSHEFT.md     Arbeitsheft komplett als Markdown
 arbeitsheft/kapitel-01.md …    einzelne Kapitel
 lehrkraft/LOESUNGEN.md      alle Lösungen
+lehrkraft/loesungsblatt.html  Lösungsblatt zum Drucken
+lehrkraft/didaktik.html     didaktische Hinweise zum Drucken
 lehrkraft/JAHRESPLAN.md     Wochenplan für das Schuljahr
 lehrkraft/LEHRERVERSUCHE.md ausführliche Anleitung + Sicherheit für die 3 Versuche
 lehrkraft/BUCHZUORDNUNG.md  Seitenzahlen im Schulbuch eintragen

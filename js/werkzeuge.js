@@ -33,5 +33,18 @@
   const ROEM = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII"];
   // Selbsttest-Fragen: Antworten gesät mischen, damit nicht immer b) richtig ist
   function testFrage(q) { const idx = mischen(q.optionen.map((_, i) => i), q.id); return { optionen: idx.map(i => q.optionen[i]), richtig: idx.indexOf(q.richtig) }; }
-  g.C8 = { mischen, normal, ELEMENTE: E, schalen, ROEM, testFrage };
+  // Lösungstext einer Aufgabe (für Lehrkraft-Bereich, Lösungsblatt und LOESUNGEN.md – überall gleich)
+  const BU = "abcdefghij", GR = "ABCDEFGHIJ";
+  const ohneKlammern = s => String(s).replace(/\{([^{}|]+)(?:\|([^{}]+))?\}/g, "$1");
+  function loesung(a) {
+    if (a.typ === "mc") { const r = Array.isArray(a.richtig) ? a.richtig : [a.richtig]; return r.map(i => `${BU[i]}) ${ohneKlammern(a.optionen[i])}`).join("; "); }
+    if (a.typ === "wf") return a.aussagen.map((z, i) => `${i + 1}. ${z[1] ? "richtig" : "falsch"}`).join(" · ");
+    if (a.typ === "luecke") return a.loesungen.map((l, i) => `(${i + 1}) ${l[0]}`).join(" · ");
+    if (a.typ === "zuordnen") { const rechts = mischen([...new Set(a.paare.map(p => p[1]))], a.id); const eind = rechts.length === a.paare.length; return a.paare.map((p, i) => `${i + 1} → ${eind ? GR[rechts.indexOf(p[1])] + " (" + ohneKlammern(p[1]) + ")" : ohneKlammern(p[1])}`).join(" · "); }
+    if (a.typ === "reihe") { const gm = mischen(a.schritte, a.id); return gm.map(s => `[${a.schritte.indexOf(s) + 1}] ${ohneKlammern(s)}`).join(" · "); }
+    if (a.typ === "frei") return "Musterlösung: " + ohneKlammern(a.muster);
+    return "";
+  }
+  function testLoesung(kap) { return kap.test.map(testFrage).map((q, i) => `${i + 1}${BU[q.richtig]}`).join(", "); }
+  g.C8 = { mischen, normal, ELEMENTE: E, schalen, ROEM, testFrage, loesung, testLoesung };
 })(typeof window !== "undefined" ? window : globalThis);

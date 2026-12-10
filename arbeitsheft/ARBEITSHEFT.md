@@ -35,9 +35,9 @@ Name: ____________________  Klasse: ______  Schuljahr: ________
 
 ### 🚪 Einstieg: Achtung, Labor!
 
-Im Chemieraum gibt es Stoffe, die brennen, ätzen oder giftig sind. Profis im Labor tragen Schutzbrille und Kittel und halten sich an feste Regeln. Nicht, weil sie ängstlich sind, sondern weil sie wissen: Mit Regeln kann man fast alles sicher ausprobieren.
+Im Chemieraum gibt es Stoffe, die brennen, ätzen oder giftig sind. Profis tragen deshalb eine Schutzbrille und halten sich an feste Regeln. Mit Regeln kann man fast alles sicher ausprobieren.
 
-**🤔 Überlege: Welche Gefahren könnte es im Chemieraum geben? Nenne zwei.**
+**🤔 Welche Gefahren könnte es im Chemieraum geben? Nenne zwei.**
 
 _______________________________________________________________
 
@@ -49,62 +49,60 @@ _______________________________________________________________
 
 - Ich experimentiere **nur**, wenn die Lehrkraft es erlaubt.
 
-- Ich trage beim Experimentieren eine **Schutzbrille**. Lange Haare binde ich zusammen.
+- Ich trage eine **Schutzbrille**. Lange Haare binde ich zusammen.
 
-- Im Chemieraum wird **nicht gegessen und nicht getrunken**. Ich probiere keine Stoffe.
+- Ich esse und trinke **nicht**. Ich probiere keine Stoffe.
 
-- Ich rieche nie direkt an einem Gefäß. Ich **fächle** den Geruch mit der Hand zu mir.
+- Ich rieche nie direkt am Gefäß. Ich **fächle** den Geruch mit der Hand zu mir.
 
-- Ich lese die Anleitung zuerst ganz durch. Ich nehme nur so viel Stoff wie nötig.
+- Ich lese die Anleitung zuerst ganz durch. Ich nehme nur wenig Stoff.
 
-- Reste kommen in den richtigen **Entsorgungsbehälter**, nie einfach in den Ausguss.
+- Reste kommen in den **Entsorgungsbehälter**, nicht in den Ausguss.
 
-- Unfälle oder Verletzungen melde ich **sofort** der Lehrkraft.
+- Unfälle melde ich **sofort** der Lehrkraft.
 
-- Am Ende räume ich meinen Platz auf und wasche mir die Hände.
+- Am Ende räume ich auf und wasche meine Hände.
 
 #### 2. Gefahrensymbole lesen
 
-Auf Flaschen mit Chemikalien – und auch auf Putzmitteln zu Hause – findest du rote Rauten mit schwarzen Bildern. Das sind Gefahrenpiktogramme. Sie warnen dich auf einen Blick:
+Auf Chemikalien und auf Putzmitteln findest du rote Rauten mit schwarzen Bildern. Das sind Gefahrenpiktogramme. Sie warnen dich auf einen Blick.
 
-→ Übersicht aller Gefahrensymbole: siehe Anhang am Ende des Heftes.
-
-Tipp: Schau zu Hause einmal auf die Rückseite eines Abflussreinigers oder WC-Reinigers. Welches Symbol findest du?
+Tipp: Schau zu Hause auf einen Abflussreiniger. Welches Symbol findest du?
 
 #### 3. Der Gasbrenner
 
-Zum Erhitzen benutzt man im Chemieraum den Gasbrenner. Er hat ein Gasventil, eine Luftzufuhr (Luftregulierung) und ein Brennerrohr.
+Zum Erhitzen benutzt man den Gasbrenner. Er hat einen Gashahn, eine Luftzufuhr und ein Brennerrohr.
 
-- **Luftzufuhr geschlossen:** gelbe, leuchtende Flamme. Sie rußt und ist nicht so heiß.
+- **Luftzufuhr zu:** gelbe, leuchtende Flamme. Sie rußt und ist nicht so heiß.
 
 - **Luftzufuhr offen:** blaue, rauschende Flamme. Sie ist sehr heiß (bis etwa 1500 °C).
 
-**So zündest du ihn an:** Schutzbrille auf, Haare zusammen → Luftzufuhr schließen → Streichholz anzünden → Gashahn öffnen und Flamme an das Brennerrohr halten → Luftzufuhr langsam öffnen, bis die Flamme blau ist. Zum Ausmachen schließt du den Gashahn.
+**So zündest du ihn an:** Schutzbrille auf, Haare zusammen → Luftzufuhr schließen → Streichholz anzünden → Gashahn öffnen und Flamme an das Rohr halten → Luftzufuhr langsam öffnen, bis die Flamme blau ist. **Zum Ausmachen** schließt du den Gashahn.
 
 #### 4. Das Versuchsprotokoll
 
-Forscher schreiben jeden Versuch genau auf, damit andere ihn nachmachen können. Das nennt man Versuchsprotokoll. Es hat immer diese Teile:
+Forscher schreiben jeden Versuch genau auf. So können andere ihn nachmachen. Das ist ein Versuchsprotokoll. Es hat sechs Teile:
 
 1. **Frage:** Was will ich herausfinden?
 2. **Vermutung:** Was glaube ich, passiert?
 3. **Material:** Geräte und Stoffe
 4. **Durchführung:** Was mache ich Schritt für Schritt? (mit Skizze)
-5. **Beobachtung:** Was sehe, höre, rieche ich? (nur beschreiben, nicht erklären!)
+5. **Beobachtung:** Was sehe, höre, rieche ich? Nur beschreiben, nicht erklären!
 6. **Auswertung:** Was bedeutet das? Stimmt meine Vermutung?
 
 ### 💡 Merke
 
-- Schutzbrille auf, Haare zusammen, nichts essen oder probieren.
+- Schutzbrille auf, Haare zusammen, nichts essen und nichts probieren.
 - Gefahrenpiktogramme sind rote Rauten mit schwarzem Bild. Sie zeigen die Gefahr eines Stoffes.
-- Ein Versuchsprotokoll hat: Frage – Vermutung – Material – Durchführung – Beobachtung – Auswertung.
+- Versuchsprotokoll: Frage – Vermutung – Material – Durchführung – Beobachtung – Auswertung.
 
 ### ✏️ Beispiel: Fehler-Detektiv
 
-**Aufgabe:** Tim erhitzt Wasser im Reagenzglas. Seine langen Haare sind offen, die Schutzbrille liegt auf dem Tisch und nebenbei trinkt er aus seiner Wasserflasche. Finde die Fehler und sage, was Tim richtig machen muss.
+**Aufgabe:** Tim erhitzt Wasser im Reagenzglas. Seine langen Haare sind offen. Die Schutzbrille liegt auf dem Tisch. Nebenbei trinkt er aus seiner Flasche. Finde die Fehler.
 
-1. Fehler 1: Haare offen → Tim muss die Haare zusammenbinden (Brandgefahr am Brenner).
+1. Fehler 1: Haare offen → Tim muss sie zusammenbinden (Brandgefahr am Brenner).
 2. Fehler 2: Schutzbrille liegt auf dem Tisch → Tim muss sie aufsetzen (heiße Spritzer).
-3. Fehler 3: Trinken im Chemieraum → verboten, Getränk könnte verunreinigt werden.
+3. Fehler 3: Trinken im Chemieraum → verboten, das Getränk kann verschmutzt werden.
 
 **Ergebnis:** Tim macht drei Fehler. Erst wenn alle behoben sind, darf er weiterarbeiten.
 
@@ -157,22 +155,10 @@ Ist die Luftzufuhr geschlossen, brennt die Flamme __________ und __________. Ist
 - [ __ ] Beobachtung
 - [ __ ] Vermutung
 
-**Aufgabe 1.6:** Erkläre, warum man im Chemieraum nichts essen und nichts probieren darf.
+**Aufgabe 1.6 (★ Zusatz):** Erkläre, warum man im Chemieraum nichts essen und nichts probieren darf.
 
 
 _______________________________________________________________
-
-_______________________________________________________________
-
-_______________________________________________________________
-
-
-### 💻 Labor-Aufgaben: Sicherheits-Check
-
-*Öffne auf der Lernseite Kapitel 1 → Labor. Ordne im Labor alle Gefahrensymbole richtig zu. Bringe danach die Schritte zum Anzünden des Gasbrenners in die richtige Reihenfolge.*
-
-**Aufgabe 1.L1:** Wie viele Gefahrensymbole hast du im Labor beim ersten Versuch richtig zugeordnet? Welches war am schwierigsten?
-
 
 _______________________________________________________________
 
@@ -203,6 +189,10 @@ Meine Punkte: ____ von 5
 | Ich weiß, wie man den Gasbrenner sicher anzündet. | ☐ | ☐ | ☐ |
 | Ich kann ein Versuchsprotokoll schreiben. | ☐ | ☐ | ☐ |
 
+**🔁 Zurück zum Einstieg:** Stimmt deine Vermutung? Was weißt du jetzt?
+
+_______________________________________________________________
+
 ---
 
 ## Kapitel 2: 🔍 Stoffe und ihre Eigenschaften
@@ -221,9 +211,9 @@ Meine Punkte: ____ von 5
 
 ### 🚪 Einstieg: Zucker oder Salz?
 
-Zwei Schälchen stehen vor dir. In beiden ist ein weißes, körniges Pulver. Eins ist Zucker, eins ist Salz. Probieren ist im Chemieraum verboten! Wie kannst du trotzdem herausfinden, was was ist?
+Vor dir stehen zwei Schälchen. In beiden ist ein weißes, körniges Pulver. Eins ist Zucker, eins ist Salz. Probieren ist im Chemieraum verboten!
 
-**🤔 Überlege dir eine Idee, wie du die beiden Stoffe unterscheiden könntest, ohne sie zu probieren.**
+**🤔 Wie kannst du die beiden Stoffe unterscheiden, ohne sie zu probieren? Schreibe eine Idee auf.**
 
 _______________________________________________________________
 
@@ -233,54 +223,48 @@ _______________________________________________________________
 
 #### 1. Stoff oder Gegenstand?
 
-Ein **Gegenstand** (in der Chemie auch „Körper“) hat eine bestimmte Form, z. B. ein Löffel, ein Nagel oder eine Flasche. Ein **Stoff** ist das Material, aus dem der Gegenstand besteht.
+Ein **Gegenstand** hat eine bestimmte Form, z. B. ein Löffel, ein Nagel oder eine Flasche. Ein **Stoff** ist das Material, aus dem der Gegenstand besteht.
 
 Beispiel: Ein Löffel (Gegenstand) kann aus Holz, Metall oder Kunststoff (Stoffe) sein. Die Chemie interessiert sich für die **Stoffe**.
 
 #### 2. Stoffeigenschaften
 
-Jeder Stoff hat typische Merkmale, an denen man ihn erkennt. Das sind Stoffeigenschaften.
+Jeder Stoff hat typische Merkmale. Daran erkennt man ihn. Das sind Stoffeigenschaften.
 
-| Mit den Sinnen | Mit Messgeräten / Versuchen |
+| Mit den Sinnen | Mit Messgeräten oder Versuchen |
 | --- | --- |
-| Farbe, Glanz, Geruch, Form der Kristalle, wie es sich anfühlt | Schmelztemperatur und Siedetemperatur (Thermometer), Dichte (Waage + Messzylinder), Löslichkeit in Wasser, elektrische Leitfähigkeit (Stromkreis mit Lämpchen), Magnetisierbarkeit (Magnet), Härte, Brennbarkeit |
+| Farbe, Glanz, Geruch, Form der Kristalle | Schmelztemperatur (Thermometer), Dichte (Waage + Messzylinder), Löslichkeit in Wasser, Stromleitung (Stromkreis mit Lämpchen), Magnet |
 
-Zucker und Salz unterscheidet man z. B. durch Erhitzen: Zucker schmilzt schnell und wird braun. Salz schmilzt erst bei über 800 °C. Auch eine Salzlösung leitet den Strom, Zuckerlösung nicht.
+Zucker und Salz kann man so unterscheiden: Zucker schmilzt beim Erhitzen schnell und wird braun. Salz schmilzt erst bei über 800 °C. Eine Salzlösung leitet den Strom, eine Zuckerlösung nicht.
 
 Alle Eigenschaften eines Stoffes zusammen ergeben seinen Steckbrief.
 
 #### 3. Die Dichte
 
-Ein Kilogramm Federn ist genauso schwer wie ein Kilogramm Eisen – aber die Federn brauchen viel mehr Platz. Eisen hat eine größere Dichte.
+1 kg Federn ist genauso schwer wie 1 kg Eisen. Aber die Federn brauchen viel mehr Platz. Eisen hat eine größere Dichte.
 
 Dichte = Masse : Volumen    ρ = m : V    Einheit: g/cm³
 
-| Stoff | Dichte in g/cm³ |
-| --- | --- |
-| Holz (Fichte) | ca. 0,5 |
-| Speiseöl | 0,9 |
-| Eis | 0,92 |
-| Wasser | 1,0 |
-| Aluminium | 2,7 |
-| Eisen | 7,9 |
-| Kupfer | 8,9 |
-| Gold | 19,3 |
+| Stoff | Dichte in g/cm³ | Stoff | Dichte in g/cm³ |
+| --- | --- | --- | --- |
+| Holz (Fichte) | ca. 0,5 | Aluminium | 2,7 |
+| Speiseöl | 0,9 | Eisen | 7,9 |
+| Eis | 0,92 | Kupfer | 8,9 |
+| Wasser | 1,0 | Gold | 19,3 |
 
-**Wichtig:** Stoffe mit einer Dichte **kleiner als 1 g/cm³** schwimmen auf Wasser. Stoffe mit einer Dichte **größer als 1 g/cm³** gehen unter.
+**Wichtig:** Ist die Dichte **kleiner als 1 g/cm³**, schwimmt der Stoff auf Wasser. Ist sie **größer**, geht er unter.
 
-#### 4. Stoffgruppen: Metalle und Salze
+#### 4. Metalle und Salze
 
-Stoffe mit ähnlichen Eigenschaften fasst man zu Gruppen zusammen.
+Stoffe mit ähnlichen Eigenschaften bilden eine Gruppe.
 
-**Metalle** (z. B. Eisen, Kupfer, Aluminium, Gold): glänzen, leiten Strom und Wärme sehr gut, sind verformbar. Nur Eisen, Nickel und Cobalt werden vom Magneten angezogen.
+**Metalle** (z. B. Eisen, Kupfer, Aluminium, Gold) glänzen, leiten Strom und Wärme sehr gut und lassen sich verformen. Nur Eisen, Nickel und Cobalt werden vom Magneten angezogen.
 
-**Salze** (z. B. Kochsalz): bilden Kristalle, sind hart, aber spröde, schmelzen erst bei sehr hohen Temperaturen. Fest leiten sie keinen Strom, gelöst in Wasser aber schon.
-
-**Weitere Gruppen:** Kunststoffe (leicht, isolieren), Nichtmetalle wie Schwefel oder Kohlenstoff (glänzen meist nicht, leiten kaum Strom).
+**Salze** (z. B. Kochsalz) bilden Kristalle. Sie sind hart, aber spröde. Sie schmelzen erst bei sehr hohen Temperaturen. Als Feststoff leiten sie keinen Strom, in Wasser gelöst aber schon.
 
 ### 💡 Merke
 
-- Stoffe erkennt man an ihren Stoffeigenschaften. Alle Eigenschaften zusammen ergeben den Steckbrief.
+- Stoffe erkennt man an ihren Stoffeigenschaften. Alle zusammen ergeben den Steckbrief.
 - Dichte = Masse : Volumen (g/cm³). Dichte kleiner als 1 g/cm³ → der Stoff schwimmt auf Wasser.
 - Metalle glänzen und leiten Strom. Salze sind hart, spröde und leiten nur gelöst den Strom.
 
@@ -339,7 +323,7 @@ Ein Stein hat die Masse 30 g und das Volumen 10 cm³. Dichte = __________ g/cm³
 | Eine Kochsalzlösung leitet den Strom. | ☐ | ☐ |
 | Ein Kilogramm Eisen ist schwerer als ein Kilogramm Federn. | ☐ | ☐ |
 
-**Aufgabe 2.6:** Schreibe einen Steckbrief für Kupfer. Nutze: Farbe, Glanz, Magnet, Strom, Dichte (8,9 g/cm³).
+**Aufgabe 2.6 (★ Zusatz):** Schreibe einen Steckbrief für Kupfer. Nutze: Farbe, Glanz, Magnet, Strom, Dichte (8,9 g/cm³).
 
 
 _______________________________________________________________
@@ -348,27 +332,15 @@ _______________________________________________________________
 
 _______________________________________________________________
 
-_______________________________________________________________
 
+### 💻 Labor-Aufgabe: Stoff-Detektiv
 
-### 💻 Labor-Aufgaben: Stoff-Detektiv
-
-*Öffne auf der Lernseite Kapitel 2 → Labor. Du bekommst eine unbekannte Stoffprobe. Führe die Tests im Labor durch und notiere die Ergebnisse. Finde dann heraus, um welchen Stoff es sich handelt.*
+*Öffne auf der Lernseite Kapitel 2 → Labor. Du bekommst eine unbekannte Stoffprobe. Mache die Tests und notiere die Ergebnisse. Finde heraus, welcher Stoff es ist.*
 
 **Aufgabe 2.L1:** Notiere den Steckbrief deiner ersten Probe (Aussehen, Magnet, Löslichkeit, Strom, Dichte). Welcher Stoff war es?
 
 
 _______________________________________________________________
-
-_______________________________________________________________
-
-_______________________________________________________________
-
-_______________________________________________________________
-
-
-**Aufgabe 2.L2:** Mit welchem Test kannst du Zucker und Salz am sichersten unterscheiden?
-
 
 _______________________________________________________________
 
@@ -400,6 +372,10 @@ Meine Punkte: ____ von 5
 | Ich kann die Dichte berechnen. | ☐ | ☐ | ☐ |
 | Ich kenne typische Eigenschaften von Metallen und Salzen. | ☐ | ☐ | ☐ |
 
+**🔁 Zurück zum Einstieg:** Stimmt deine Vermutung? Was weißt du jetzt?
+
+_______________________________________________________________
+
 ---
 
 ## Kapitel 3: ⚪ Das Teilchenmodell
@@ -412,14 +388,14 @@ Meine Punkte: ____ von 5
 
 - Ich kann das Teilchenmodell mit drei Regeln beschreiben.
 - Ich kann die drei Aggregatzustände im Teilchenmodell zeichnen und erklären.
-- Ich kenne die Namen aller Zustandsänderungen.
+- Ich kenne die Namen der Zustandsänderungen.
 - Ich kann Alltagsbeobachtungen (Duft, Pfütze) mit dem Teilchenmodell erklären.
 
 ### 🚪 Einstieg: Der Duft wandert
 
-Jemand öffnet vorne im Klassenzimmer eine Parfümflasche. Nach kurzer Zeit riechen es auch die Schülerinnen und Schüler in der letzten Reihe. Niemand hat gepustet oder gefächelt. Wie kommt der Duft nach hinten?
+Jemand öffnet vorne im Klassenzimmer eine Parfümflasche. Kurz danach riecht man das Parfüm auch in der letzten Reihe. Niemand hat gepustet oder gefächelt.
 
-**🤔 Schreibe deine Erklärung auf. Du kannst sie am Ende des Kapitels überprüfen.**
+**🤔 Wie kommt der Duft nach hinten? Schreibe deine Erklärung auf.**
 
 _______________________________________________________________
 
@@ -429,27 +405,29 @@ _______________________________________________________________
 
 #### 1. Alles besteht aus Teilchen
 
-Man kann es nicht sehen, aber alle Stoffe bestehen aus winzig kleinen Teilchen. Um uns das vorzustellen, benutzen wir ein Modell: das Teilchenmodell. Wir zeichnen die Teilchen als kleine Kugeln.
+Alle Stoffe bestehen aus winzig kleinen Teilchen. Man kann sie nicht sehen. Darum benutzen wir ein Modell: das Teilchenmodell. Wir zeichnen die Teilchen als kleine Kugeln.
 
-1. **Alle Stoffe bestehen aus kleinsten Teilchen.** Teilchen eines Stoffes sind gleich, Teilchen verschiedener Stoffe unterschiedlich.
+1. **Alle Stoffe bestehen aus kleinsten Teilchen.** Die Teilchen eines Stoffes sind gleich. Verschiedene Stoffe haben verschiedene Teilchen.
 2. **Die Teilchen bewegen sich ständig.** Je wärmer es ist, desto schneller bewegen sie sich.
 3. **Zwischen den Teilchen ist leerer Raum.**
 
-Damit ist der Duft erklärt: Die Duftteilchen bewegen sich von selbst und verteilen sich zwischen den Luftteilchen im ganzen Raum. Das nennt man Diffusion.
+So erklärt man den Duft: Die Duftteilchen bewegen sich von selbst. Sie verteilen sich zwischen den Luftteilchen im ganzen Raum. Das nennt man Diffusion.
 
 #### 2. Die drei Aggregatzustände
 
 Ein Stoff kann fest, flüssig oder gasförmig sein. Das sind die Aggregatzustände.
 
-**fest** – Teilchen eng, geordnet, schwingen nur auf der Stelle.
+Teilchen eng und geordnet. Sie schwingen nur auf der Stelle.
 
-**flüssig** – Teilchen nah beieinander, ungeordnet, können aneinander vorbeigleiten.
+**flüssig**
+Teilchen nah beieinander, aber ungeordnet. Sie gleiten aneinander vorbei.
 
-**gasförmig** – Teilchen weit voneinander entfernt, fliegen schnell und frei durcheinander.
+**gasförmig**
+Teilchen weit voneinander entfernt. Sie fliegen schnell und frei herum.
 
 #### 3. Zustandsänderungen
 
-Wenn man einen Stoff erwärmt oder abkühlt, kann sich sein Aggregatzustand ändern. Der Stoff bleibt dabei derselbe!
+Erwärmt oder kühlt man einen Stoff, kann sich sein Aggregatzustand ändern. **Der Stoff bleibt dabei derselbe!**
 
 | von → nach | Name | Beispiel |
 | --- | --- | --- |
@@ -460,24 +438,24 @@ Wenn man einen Stoff erwärmt oder abkühlt, kann sich sein Aggregatzustand änd
 | fest → gasförmig | Sublimieren | Trockeneis „raucht“ |
 | gasförmig → fest | Resublimieren | Raureif im Winter |
 
-Eine Pfütze verschwindet auch ohne Kochen: Die schnellsten Wasserteilchen verlassen die Oberfläche. Das heißt Verdunsten.
+Eine Pfütze verschwindet auch ohne Kochen. Die schnellsten Wasserteilchen verlassen die Oberfläche. Das heißt Verdunsten.
 
 ### 💡 Merke
 
 - Teilchenmodell: 1. Alles besteht aus Teilchen. 2. Teilchen bewegen sich ständig (je wärmer, desto schneller). 3. Dazwischen ist leerer Raum.
 - fest: eng und geordnet – flüssig: nah, aber beweglich – gasförmig: weit entfernt und frei.
-- Schmelzen, Erstarren, Verdampfen, Kondensieren, Sublimieren, Resublimieren: Der Stoff bleibt derselbe.
+- Bei Zustandsänderungen (Schmelzen, Verdampfen, Kondensieren …) bleibt der Stoff derselbe.
 
 ### ✏️ Beispiel: Mit dem Teilchenmodell erklären
 
-**Aufgabe:** Erkläre mit dem Teilchenmodell, warum sich Zucker in heißem Tee schneller auflöst als in kaltem.
+**Aufgabe:** Erkläre mit dem Teilchenmodell: Warum löst sich Zucker in heißem Tee schneller als in kaltem?
 
-1. Regel suchen: Teilchen bewegen sich ständig, je wärmer, desto schneller.
+1. Regel suchen: Teilchen bewegen sich ständig – je wärmer, desto schneller.
 2. Im heißen Tee bewegen sich die Wasserteilchen schneller.
 3. Sie stoßen öfter und stärker gegen die Zuckerteilchen und lösen sie schneller heraus.
 4. Die Zuckerteilchen verteilen sich schneller zwischen den Wasserteilchen.
 
-**Ergebnis:** In heißem Tee bewegen sich die Teilchen schneller, darum löst sich der Zucker schneller.
+**Ergebnis:** In heißem Tee bewegen sich die Teilchen schneller. Darum löst sich der Zucker schneller.
 
 ### ✍️ Aufgaben
 
@@ -514,7 +492,7 @@ Eine Pfütze verschwindet auch ohne Kochen: Die schnellsten Wasserteilchen verla
 | Zwischen den Teilchen ist Luft. | ☐ | ☐ |
 | Ein Spiegel beschlägt, weil Wasserdampf kondensiert. | ☐ | ☐ |
 
-**Aufgabe 3.5:** Zeichne in drei Kästchen Wasser als Eis, als flüssiges Wasser und als Wasserdampf im Teilchenmodell.
+**Aufgabe 3.5:** Zeichne Wasser als Eis, als flüssiges Wasser und als Wasserdampf im Teilchenmodell (drei Kästchen).
 
 
 ```
@@ -525,7 +503,7 @@ Eine Pfütze verschwindet auch ohne Kochen: Die schnellsten Wasserteilchen verla
 
 ```
 
-**Aufgabe 3.6:** Im Sommer verschwindet eine Pfütze, obwohl das Wasser nicht kocht. Erkläre mit dem Teilchenmodell.
+**Aufgabe 3.6 (★ Zusatz):** Im Sommer verschwindet eine Pfütze, obwohl das Wasser nicht kocht. Erkläre mit dem Teilchenmodell.
 
 
 _______________________________________________________________
@@ -535,21 +513,13 @@ _______________________________________________________________
 _______________________________________________________________
 
 
-### 💻 Labor-Aufgaben: Teilchen-Simulator
+### 💻 Labor-Aufgabe: Teilchen-Simulator
 
-*Öffne auf der Lernseite Kapitel 3 → Labor. Verändere die Temperatur mit dem Regler. Beobachte, wie sich die Wasserteilchen bewegen und wann sich der Aggregatzustand ändert.*
+*Öffne auf der Lernseite Kapitel 3 → Labor. Verändere die Temperatur mit dem Regler. Beobachte die Wasserteilchen. Wann ändert sich der Aggregatzustand?*
 
 **Aufgabe 3.L1:** Lies die Temperaturen im Simulator ab.
 
 Wasser schmilzt bei __________ °C. Wasser siedet bei __________ °C. Bei −20 °C ist Wasser __________.
-
-**Aufgabe 3.L2:** Beschreibe, was mit der Bewegung der Teilchen passiert, wenn du die Temperatur erhöhst.
-
-
-_______________________________________________________________
-
-_______________________________________________________________
-
 
 ### ✅ Selbsttest Kapitel 3
 
@@ -572,8 +542,12 @@ Meine Punkte: ____ von 5
 |---|:-:|:-:|:-:|
 | Ich kann das Teilchenmodell mit drei Regeln beschreiben. | ☐ | ☐ | ☐ |
 | Ich kann die drei Aggregatzustände im Teilchenmodell zeichnen und erklären. | ☐ | ☐ | ☐ |
-| Ich kenne die Namen aller Zustandsänderungen. | ☐ | ☐ | ☐ |
+| Ich kenne die Namen der Zustandsänderungen. | ☐ | ☐ | ☐ |
 | Ich kann Alltagsbeobachtungen (Duft, Pfütze) mit dem Teilchenmodell erklären. | ☐ | ☐ | ☐ |
+
+**🔁 Zurück zum Einstieg:** Stimmt deine Vermutung? Was weißt du jetzt?
+
+_______________________________________________________________
 
 ---
 
@@ -587,14 +561,14 @@ Meine Punkte: ____ von 5
 
 - Ich kann Reinstoffe und Gemische unterscheiden.
 - Ich kann homogene und heterogene Gemische erkennen und benennen.
-- Ich kenne die wichtigsten Trennverfahren und weiß, welche Stoffeigenschaft sie nutzen.
+- Ich kenne wichtige Trennverfahren und weiß, welche Stoffeigenschaft sie nutzen.
 - Ich kann einen Plan zum Trennen eines Gemisches aufstellen.
 
 ### 🚪 Einstieg: Salz aus dem Meer
 
-Meerwasser ist salzig. In Südeuropa gibt es flache Becken am Meer (Salinen). Dort lässt man Meerwasser hineinlaufen. Nach einigen Wochen in der Sonne liegt im Becken weißes Salz. Das Meerwasser war also ein Gemisch aus Wasser und Salz.
+Meerwasser ist salzig. In warmen Ländern gibt es flache Becken am Meer (Salinen). Man lässt Meerwasser hineinlaufen. Nach einigen Wochen Sonne liegt weißes Salz im Becken.
 
-**🤔 Was ist mit dem Wasser passiert? Und warum funktioniert das nur bei Sonne?**
+**🤔 Was ist mit dem Wasser passiert? Warum klappt das nur mit viel Sonne?**
 
 _______________________________________________________________
 
@@ -604,40 +578,38 @@ _______________________________________________________________
 
 #### 1. Reinstoff oder Gemisch?
 
-Ein Reinstoff besteht nur aus einem einzigen Stoff, z. B. destilliertes Wasser, Zucker oder Kupfer. Er hat immer dieselben Eigenschaften (z. B. feste Siedetemperatur).
+Ein Reinstoff besteht nur aus **einem** Stoff, z. B. destilliertes Wasser, Zucker oder Kupfer. Er hat immer dieselben Eigenschaften.
 
-Ein Gemisch besteht aus zwei oder mehr Reinstoffen, z. B. Meerwasser, Luft, Müsli oder Milch. Im Teilchenmodell siehst du verschiedene Teilchensorten durcheinander.
+Ein Gemisch besteht aus **zwei oder mehr** Reinstoffen, z. B. Meerwasser, Luft, Müsli oder Milch.
 
 #### 2. Gemische erkennen
 
-**Heterogen** (uneinheitlich): Man kann die Bestandteile sehen (mit bloßem Auge oder Lupe).
+**Heterogen** (uneinheitlich): Man kann die Bestandteile sehen (mit dem Auge oder der Lupe).
 **Homogen** (einheitlich): Man kann die Bestandteile nicht mehr unterscheiden.
 
 | Name | Was ist gemischt? | Art | Beispiel |
 | --- | --- | --- | --- |
-| Lösung | fest/flüssig/gasförmig in flüssig, gelöst | homogen | Salzwasser, Sprudel |
-| Legierung | Metall in Metall | homogen | Messing, Bronze |
-| Gasgemisch | Gas in Gas | homogen | Luft |
-| Suspension | fest in flüssig | heterogen | Schlammwasser, O-Saft mit Fruchtfleisch |
-| Emulsion | flüssig in flüssig | heterogen | Milch, Mayonnaise, Salatsoße |
-| Gemenge | fest in fest | heterogen | Müsli, Sand mit Kies |
-| Rauch / Nebel / Schaum | fest in Gas / flüssig in Gas / Gas in flüssig | heterogen | Rauch, Nebel, Seifenschaum |
+| Lösung | Stoff in Flüssigkeit gelöst | homogen | Salzwasser, Zuckerwasser |
+| Legierung | Metall mit Metall | homogen | Messing |
+| Gasgemisch | Gas mit Gas | homogen | Luft |
+| Suspension | fest in flüssig | heterogen | Schlammwasser |
+| Emulsion | flüssig in flüssig | heterogen | Milch, Salatsoße |
+| Gemenge | fest mit fest | heterogen | Müsli, Sand mit Kies |
 
 #### 3. Trennverfahren
 
-Ein Trennverfahren nutzt aus, dass die Stoffe im Gemisch **unterschiedliche Eigenschaften** haben.
+Ein Trennverfahren nutzt aus: Die Stoffe im Gemisch haben **unterschiedliche Eigenschaften**.
 
 | Verfahren | Genutzte Eigenschaft | Beispiel |
 | --- | --- | --- |
 | Sieben | Korngröße | Sand und Kies |
-| Magnettrennung | Magnetisierbarkeit | Eisenspäne aus Sand |
-| Sedimentieren und Dekantieren | Dichte | Schlammwasser absetzen lassen und abgießen |
-| Filtrieren | Teilchengröße | Sand aus Wasser; Kaffeefilter |
-| Eindampfen / Verdunsten | Siedetemperatur | Salz aus Salzwasser |
-| Destillieren | Siedetemperatur | Trinkwasser aus Meerwasser, Alkohol aus Wein |
-| Scheidetrichter | Dichte | Öl und Wasser trennen |
-| Extrahieren | Löslichkeit | Tee kochen |
-| Chromatografie | Haften und Löslichkeit | Farbstoffe in Filzstiften |
+| Magnet | Magnetisierbarkeit | Eisenspäne aus Sand |
+| Sedimentieren und Dekantieren | Dichte | Schlamm absetzen lassen, Wasser abgießen |
+| Filtrieren | Teilchengröße | Sand aus Wasser, Kaffeefilter |
+| Eindampfen | Siedetemperatur | Salz aus Salzwasser |
+| Destillieren | Siedetemperatur | Trinkwasser aus Meerwasser |
+| Scheidetrichter | Dichte | Öl und Wasser |
+| Chromatografie | Haften und Löslichkeit | Farbstoffe im Filzstift |
 
 Beim Filtrieren heißt das, was im Filter bleibt, Rückstand. Was durchläuft, heißt Filtrat.
 
@@ -645,11 +617,11 @@ Beim Filtrieren heißt das, was im Filter bleibt, Rückstand. Was durchläuft, h
 
 - Reinstoff = ein Stoff. Gemisch = mehrere Stoffe.
 - Homogen = Bestandteile nicht erkennbar (Lösung, Legierung). Heterogen = Bestandteile erkennbar (Suspension, Emulsion, Gemenge).
-- Trennverfahren nutzen unterschiedliche Stoffeigenschaften: Filtrieren (Teilchengröße), Eindampfen/Destillieren (Siedetemperatur), Magnet, Dichte.
+- Trennverfahren nutzen unterschiedliche Eigenschaften: Filtrieren (Teilchengröße), Eindampfen und Destillieren (Siedetemperatur), Magnet, Dichte.
 
 ### ✏️ Beispiel: Sand-Salz-Gemisch trennen
 
-**Aufgabe:** Ein Gemisch aus Sand und Salz soll getrennt werden, sodass am Ende reiner Sand und reines Salz übrig sind. Stelle einen Plan auf.
+**Aufgabe:** Ein Gemisch aus Sand und Salz soll getrennt werden. Am Ende soll reiner Sand und reines Salz übrig sein. Stelle einen Plan auf.
 
 1. Lösen: Gemisch in Wasser geben und umrühren. Das Salz löst sich, der Sand nicht.
 2. Filtrieren: Der Sand bleibt als Rückstand im Filter. Das Salzwasser läuft als Filtrat durch.
@@ -706,32 +678,10 @@ Beim Filtrieren bleibt der __________ im Filter, durch den Filter läuft das ___
 - [ __ ] Filtrieren
 - [ __ ] Gemisch in Wasser geben und umrühren
 
-**Aufgabe 4.6:** Erkläre, warum man Salzwasser nicht durch Filtrieren trennen kann.
+**Aufgabe 4.6 (★ Zusatz):** Erkläre, warum man Salzwasser nicht durch Filtrieren trennen kann.
 
 
 _______________________________________________________________
-
-_______________________________________________________________
-
-_______________________________________________________________
-
-
-### 💻 Labor-Aufgaben: Trenn-Werkstatt
-
-*Öffne auf der Lernseite Kapitel 4 → Labor. Wähle ein Gemisch. Klicke die Trennverfahren in der richtigen Reihenfolge an. Das Labor zeigt dir, ob du die Stoffe sauber getrennt hast.*
-
-**Aufgabe 4.L1:** Schreibe für das Gemisch „Sand, Eisenspäne und Salz“ deinen erfolgreichen Trennplan auf.
-
-
-_______________________________________________________________
-
-_______________________________________________________________
-
-_______________________________________________________________
-
-
-**Aufgabe 4.L2:** Welches Trennverfahren nutzt du für schwarze Filzstiftfarbe? Was hast du gesehen?
-
 
 _______________________________________________________________
 
@@ -799,8 +749,12 @@ Meine Punkte: ____ von 5
 |---|:-:|:-:|:-:|
 | Ich kann Reinstoffe und Gemische unterscheiden. | ☐ | ☐ | ☐ |
 | Ich kann homogene und heterogene Gemische erkennen und benennen. | ☐ | ☐ | ☐ |
-| Ich kenne die wichtigsten Trennverfahren und weiß, welche Stoffeigenschaft sie nutzen. | ☐ | ☐ | ☐ |
+| Ich kenne wichtige Trennverfahren und weiß, welche Stoffeigenschaft sie nutzen. | ☐ | ☐ | ☐ |
 | Ich kann einen Plan zum Trennen eines Gemisches aufstellen. | ☐ | ☐ | ☐ |
+
+**🔁 Zurück zum Einstieg:** Stimmt deine Vermutung? Was weißt du jetzt?
+
+_______________________________________________________________
 
 ---
 
@@ -813,14 +767,14 @@ Meine Punkte: ____ von 5
 **🎯 Das lernst du:**
 
 - Ich kann physikalische Vorgänge und chemische Reaktionen unterscheiden.
-- Ich kenne die Kennzeichen einer chemischen Reaktion.
+- Ich kenne die zwei Kennzeichen einer chemischen Reaktion.
 - Ich kann eine Wortgleichung aufstellen und Edukte und Produkte benennen.
 - Ich kann exotherme und endotherme Reaktionen unterscheiden.
 - Ich weiß: Bei einer Reaktion geht keine Masse verloren.
 
 ### 🚪 Einstieg: Ist das noch Zucker?
 
-Weißer Zucker wird in einer Pfanne erhitzt. Erst schmilzt er zu einer klaren Flüssigkeit. Dann wird er goldgelb, später braun. Es riecht nach Karamell. Nach dem Abkühlen ist der Stoff hart, braun und schmeckt ganz anders als Zucker. Er lässt sich nicht mehr in weißen Zucker zurückverwandeln.
+Weißer Zucker wird in einer Pfanne erhitzt. Erst schmilzt er. Dann wird er goldgelb, später braun. Es riecht nach Karamell. Nach dem Abkühlen ist der Stoff hart, braun und schmeckt anders. Er wird nicht wieder zu weißem Zucker.
 
 **🤔 Ist der braune Stoff noch Zucker? Begründe deine Meinung.**
 
@@ -834,42 +788,42 @@ _______________________________________________________________
 
 Beim physikalischen Vorgang ändert sich nur der Zustand oder die Form. Der Stoff bleibt derselbe. Beispiele: Eis schmilzt, Zucker löst sich in Wasser, Papier wird zerschnitten.
 
-Bei einer **chemischen Reaktion** entstehen **neue Stoffe mit neuen Eigenschaften**. Beispiele: Zucker wird zu Karamell, Holz verbrennt, Eisen rostet, Brot wird getoastet, ein Ei wird gekocht.
+Bei einer **chemischen Reaktion** entstehen **neue Stoffe mit neuen Eigenschaften**. Beispiele: Zucker wird zu Karamell, Holz verbrennt, Eisen rostet, Brot wird getoastet.
 
 #### 2. Kennzeichen einer chemischen Reaktion
 
 Jede chemische Reaktion hat **zwei Kennzeichen**:
 
 1. **Stoffumwandlung:** Aus den Ausgangsstoffen entstehen neue Stoffe.
-2. **Energieumwandlung:** Es wird Energie abgegeben (Wärme, Licht) oder aufgenommen.
+2. **Energieumwandlung:** Energie wird abgegeben (Wärme, Licht) oder aufgenommen.
 
-Hinweise, an denen du eine Reaktion oft erkennst: Farbänderung, neuer Geruch, Gasbildung (Bläschen), Licht oder Wärme, ein Niederschlag (Trübung).
+Daran erkennst du eine Reaktion oft: neue Farbe, neuer Geruch, Gasbläschen, Licht oder Wärme, eine Trübung (Niederschlag).
 
 #### 3. Wortgleichung: Edukte und Produkte
 
-Eine Reaktion schreibt man als Wortgleichung. Links stehen die Ausgangsstoffe (Edukte), rechts die neuen Stoffe (Produkte). Der Pfeil bedeutet „reagiert zu“.
+Eine Reaktion schreibt man als Wortgleichung. Links stehen die Ausgangsstoffe (Edukte). Rechts stehen die neuen Stoffe (Produkte). Der Pfeil bedeutet „reagiert zu“.
 
 Eisen + Schwefel → Eisensulfid
 
 Zucker → Karamell + Wasser(dampf)
 
-Erhitzt man Karamell weiter, wird er schwarz. Dann ist Kohlenstoff (Zuckerkohle) entstanden. Der Zucker wurde zerlegt. Das Zerlegen eines Stoffes nennt man Analyse, das Aufbauen eines neuen Stoffes aus mehreren Stoffen Synthese.
+Erhitzt man Karamell weiter, wird er schwarz. Dann ist Kohlenstoff entstanden. Der Zucker wurde zerlegt. Zerlegen heißt Analyse, Aufbauen heißt Synthese.
 
 #### 4. Energie bei Reaktionen
 
-**Exotherme** Reaktionen geben Wärme ab. Einmal gestartet, laufen sie von selbst weiter, z. B. die Verbrennung oder Eisen + Schwefel.
+**Exotherme** Reaktionen geben Wärme ab. Einmal gestartet, laufen sie von selbst weiter, z. B. eine Verbrennung.
 
-**Endotherme** Reaktionen brauchen ständig Wärme. Hört man auf zu erhitzen, stoppt die Reaktion, z. B. das Karamellisieren von Zucker.
+**Endotherme** Reaktionen brauchen ständig Wärme. Hört man auf zu erhitzen, stoppt die Reaktion, z. B. beim Karamellisieren.
 
-Viele Reaktionen brauchen zum Start einen Anstoß, die Aktivierungsenergie: Ein Streichholz muss man reiben, eine Kerze anzünden.
+Viele Reaktionen brauchen einen Anstoß zum Start, die Aktivierungsenergie: Ein Streichholz muss man reiben, eine Kerze anzünden.
 
 #### 5. Nichts geht verloren
 
-Der französische Forscher Antoine Lavoisier hat schon vor über 200 Jahren gewogen: Bei einer chemischen Reaktion in einem geschlossenen Gefäß ist die Masse vorher und nachher gleich.
+Der Forscher Antoine Lavoisier hat vor über 200 Jahren genau gewogen. Bei einer Reaktion in einem geschlossenen Gefäß ist die Masse vorher und nachher gleich.
 
 Masse der Edukte = Masse der Produkte
 
-Wenn Holz verbrennt, scheint es leichter zu werden. Das liegt daran, dass Gase entstehen, die in die Luft entweichen.
+Verbranntes Holz scheint leichter zu werden. Der Grund: Es entstehen Gase, die in die Luft entweichen.
 
 ### 💡 Merke
 
@@ -880,10 +834,10 @@ Wenn Holz verbrennt, scheint es leichter zu werden. Das liegt daran, dass Gase e
 
 ### ✏️ Beispiel: Reaktion erkennen und Wortgleichung schreiben
 
-**Aufgabe:** Eisenpulver und gelbes Schwefelpulver werden gemischt und mit einem glühenden Draht angestoßen. Das Gemisch glüht von selbst durch. Danach liegt ein grauschwarzer Stoff da, der nicht mehr vom Magneten angezogen wird. Ist das eine chemische Reaktion? Schreibe die Wortgleichung.
+**Aufgabe:** Eisenpulver und gelbes Schwefelpulver werden gemischt und mit einem glühenden Draht angestoßen. Das Gemisch glüht von selbst durch. Danach liegt ein grauschwarzer Stoff da. Er wird nicht mehr vom Magneten angezogen. Ist das eine chemische Reaktion?
 
 1. Stoffumwandlung? Ja: Der neue Stoff ist grauschwarz und nicht magnetisch – neue Eigenschaften.
-2. Energieumwandlung? Ja: Das Gemisch glüht, es wird Wärme und Licht frei.
+2. Energieumwandlung? Ja: Das Gemisch glüht, Wärme und Licht werden frei.
 3. Edukte: Eisen und Schwefel. Produkt: Eisensulfid.
 4. Wortgleichung: Eisen + Schwefel → Eisensulfid. Die Reaktion läuft von selbst weiter, also exotherm.
 
@@ -921,11 +875,11 @@ Kupfer + Schwefel → __________. Magnesium + Sauerstoff → __________. Zucker 
 
 Die Ausgangsstoffe heißen __________, die neuen Stoffe heißen __________. Eine Reaktion, die Wärme abgibt, ist __________. Eine Reaktion, die ständig Wärme braucht, ist __________.
 
-**Aufgabe 5.5:** In einem geschlossenen Glas reagieren 5,6 g Eisen mit 3,2 g Schwefel vollständig. Wie viel Gramm Eisensulfid entstehen?
+**Aufgabe 5.5 (★ Zusatz):** In einem geschlossenen Glas reagieren 5,6 g Eisen mit 3,2 g Schwefel vollständig. Wie viel Gramm Eisensulfid entstehen?
 
 Es entstehen __________ g Eisensulfid.
 
-**Aufgabe 5.6:** Erkläre, warum ein Lagerfeuer nach dem Abbrennen weniger wiegt, obwohl bei Reaktionen keine Masse verloren geht.
+**Aufgabe 5.6 (★ Zusatz):** Erkläre, warum ein Lagerfeuer nach dem Abbrennen weniger wiegt, obwohl bei Reaktionen keine Masse verloren geht.
 
 
 _______________________________________________________________
@@ -935,23 +889,13 @@ _______________________________________________________________
 _______________________________________________________________
 
 
-### 💻 Labor-Aufgaben: Karamell-Küche (virtuell)
+### 💻 Labor-Aufgabe: Karamell-Küche (virtuell)
 
-*Öffne auf der Lernseite Kapitel 5 → Labor. Erhitze den Zucker im virtuellen Labor. Beobachte Farbe, Geruch und Temperatur. Lass ihn danach abkühlen. Wird er wieder zu weißem Zucker?*
+*Öffne auf der Lernseite Kapitel 5 → Labor. Erhitze den Zucker. Beobachte Farbe, Geruch und Temperatur. Lass ihn danach abkühlen. Wird er wieder zu weißem Zucker?*
 
 **Aufgabe 5.L1:** Notiere deine Beobachtungen aus dem Labor.
 
-Bei etwa __________ °C schmilzt der Zucker. Danach wird er goldgelb und dann __________. Bei sehr starkem Erhitzen wird er __________. Nach dem Abkühlen ist er __________ wieder weißer Zucker (wieder / nicht wieder).
-
-**Aufgabe 5.L2:** Begründe mit den zwei Kennzeichen, dass beim Karamellisieren eine chemische Reaktion abläuft.
-
-
-_______________________________________________________________
-
-_______________________________________________________________
-
-_______________________________________________________________
-
+Bei etwa __________ °C schmilzt der Zucker. Danach wird er goldgelb und dann __________. Bei sehr starkem Erhitzen wird er __________. Nach dem Abkühlen ist er __________ weißer Zucker (wieder / nicht wieder).
 
 ### 🔬 Versuch vor Ort: Wir stellen Karamell her
 
@@ -1018,10 +962,14 @@ Meine Punkte: ____ von 5
 | Ich kann … | 😃 | 😐 | 😟 |
 |---|:-:|:-:|:-:|
 | Ich kann physikalische Vorgänge und chemische Reaktionen unterscheiden. | ☐ | ☐ | ☐ |
-| Ich kenne die Kennzeichen einer chemischen Reaktion. | ☐ | ☐ | ☐ |
+| Ich kenne die zwei Kennzeichen einer chemischen Reaktion. | ☐ | ☐ | ☐ |
 | Ich kann eine Wortgleichung aufstellen und Edukte und Produkte benennen. | ☐ | ☐ | ☐ |
 | Ich kann exotherme und endotherme Reaktionen unterscheiden. | ☐ | ☐ | ☐ |
 | Ich weiß: Bei einer Reaktion geht keine Masse verloren. | ☐ | ☐ | ☐ |
+
+**🔁 Zurück zum Einstieg:** Stimmt deine Vermutung? Was weißt du jetzt?
+
+_______________________________________________________________
 
 ---
 
@@ -1040,9 +988,9 @@ Meine Punkte: ____ von 5
 
 ### 🚪 Einstieg: Die Kerze unter dem Glas
 
-Eine brennende Kerze steht auf dem Tisch. Stülpt man ein Glas darüber, wird die Flamme kleiner und geht nach einigen Sekunden aus. Unter einem großen Glas brennt sie länger als unter einem kleinen.
+Eine Kerze brennt auf dem Tisch. Stülpt man ein Glas darüber, wird die Flamme kleiner. Nach einigen Sekunden geht sie aus. Unter einem großen Glas brennt sie länger als unter einem kleinen.
 
-**🤔 Was braucht die Kerze zum Brennen, das im Glas „verbraucht“ wird?**
+**🤔 Was braucht die Kerze zum Brennen? Was wird im Glas knapp?**
 
 _______________________________________________________________
 
@@ -1054,13 +1002,11 @@ _______________________________________________________________
 
 Luft ist ein homogenes Gasgemisch:
 
-**Stickstoff 78 % · Sauerstoff 21 % · Rest 1 %**
-
-Dazu kommen ca. 0,9 % Edelgase (vor allem Argon) und ca. 0,04 % Kohlenstoffdioxid. Für das Brennen ist der **Sauerstoff** wichtig. Unter dem Glas ist er irgendwann aufgebraucht – die Kerze geht aus.
+Der Rest sind vor allem Edelgase (ca. 0,9 %, meist Argon) und Kohlenstoffdioxid (ca. 0,04 %). Für das Brennen ist der **Sauerstoff** wichtig. Unter dem Glas verbraucht die Kerze Sauerstoff. Sinkt sein Anteil zu stark, geht die Flamme aus – auch wenn noch etwas Sauerstoff übrig ist.
 
 #### 2. Verbrennung ist Oxidation
 
-Eine Verbrennung ist eine exotherme chemische Reaktion eines Stoffes mit Sauerstoff. Eine Reaktion mit Sauerstoff heißt Oxidation. Die Produkte heißen Oxide.
+Eine Verbrennung ist eine chemische Reaktion mit Sauerstoff. Dabei wird Wärme frei (exotherm). Jede Reaktion mit Sauerstoff heißt Oxidation. Die Produkte heißen Oxide.
 
 Kohlenstoff + Sauerstoff → Kohlenstoffdioxid
 
@@ -1086,7 +1032,7 @@ Ein Feuer brennt nur, wenn **drei Dinge** gleichzeitig da sind (Verbrennungsdrei
 2. **Sauerstoff** (aus der Luft)
 3. die **Zündtemperatur** (genug Wärme)
 
-Wie gut etwas brennt, hängt auch vom Zerteilungsgrad ab: Eisenwolle brennt, ein Eisennagel nicht. Mehl in der Luft kann sogar explodieren.
+Wie gut etwas brennt, hängt auch vom Zerteilungsgrad ab: Eisenwolle brennt, ein Eisennagel nicht. Feiner Mehlstaub in der Luft kann sogar explodieren.
 
 #### 5. Feuer löschen
 
@@ -1153,7 +1099,7 @@ Kohlenstoff + Sauerstoff → __________. Eisen + Sauerstoff → __________. Schw
 | Eisenwolle brennt leichter als ein Eisennagel. | ☐ | ☐ |
 | Stickstoff ist das Gas, das die Verbrennung unterhält. | ☐ | ☐ |
 
-**Aufgabe 6.6:** Erkläre, warum die Kerze unter einem großen Glas länger brennt als unter einem kleinen.
+**Aufgabe 6.6 (★ Zusatz):** Erkläre, warum die Kerze unter einem großen Glas länger brennt als unter einem kleinen.
 
 
 _______________________________________________________________
@@ -1163,7 +1109,7 @@ _______________________________________________________________
 _______________________________________________________________
 
 
-### 💻 Labor-Aufgaben: Feuer-Labor
+### 💻 Labor-Aufgabe: Feuer-Labor
 
 *Öffne auf der Lernseite Kapitel 6 → Labor. Teil A: Stülpe verschieden große Gläser über die Kerze und miss die Brenndauer. Teil B: Lösche das Feuer, indem du eine Seite des Verbrennungsdreiecks entfernst.*
 
@@ -1176,14 +1122,6 @@ _______________________________________________________________
 
 _______________________________________________________________
 
-
-**Aufgabe 6.L2:** Welche Seite des Dreiecks entfernt die Löschmethode im Labor?
-
-| Nr. | Begriff | | Buchst. | Zuordnung |
-|---|---|---|---|---|
-| 1 | Wasser | → ___ | A | Sauerstoff |
-| 2 | Löschdecke | → ___ | B | brennbarer Stoff |
-| 3 | Gashahn zu | → ___ | C | Wärme |
 
 ### ✅ Selbsttest Kapitel 6
 
@@ -1209,6 +1147,10 @@ Meine Punkte: ____ von 5
 | Ich kenne die Nachweise für Sauerstoff und Kohlenstoffdioxid. | ☐ | ☐ | ☐ |
 | Ich kann das Verbrennungsdreieck erklären und Löschmethoden begründen. | ☐ | ☐ | ☐ |
 
+**🔁 Zurück zum Einstieg:** Stimmt deine Vermutung? Was weißt du jetzt?
+
+_______________________________________________________________
+
 ---
 
 ## Kapitel 7: ⚛️ Atombau und Periodensystem
@@ -1227,9 +1169,9 @@ Meine Punkte: ____ von 5
 
 ### 🚪 Einstieg: Wie klein ist ein Atom?
 
-Stell dir vor, ein Apfel wird so groß wie die ganze Erde. Dann wäre ein Atom aus diesem Apfel ungefähr so groß wie ein normaler Apfel. In einem einzigen Wassertropfen stecken mehr Atome, als es Sandkörner an allen Stränden der Welt gibt.
+Stell dir vor, ein Apfel wird so groß wie die ganze Erde. Dann wäre ein Atom aus diesem Apfel etwa so groß wie ein normaler Apfel. In einem einzigen Wassertropfen stecken mehr Atome, als es Sandkörner an allen Stränden der Welt gibt.
 
-**🤔 Atome sind unvorstellbar klein. Wie konnten Forscher trotzdem herausfinden, wie ein Atom aufgebaut ist? Stelle eine Vermutung auf.**
+**🤔 Atome sind unvorstellbar klein. Wie konnten Forscher trotzdem herausfinden, wie ein Atom aufgebaut ist? Vermute.**
 
 _______________________________________________________________
 
@@ -1239,18 +1181,18 @@ _______________________________________________________________
 
 #### 1. Elemente und ihre Symbole
 
-Ein Element ist ein Reinstoff, der nur aus einer Atomsorte besteht. Es gibt 118 Elemente. Jedes hat ein Symbol mit einem oder zwei Buchstaben (der erste groß):
+Ein Element ist ein Reinstoff aus nur einer Atomsorte. Es gibt 118 Elemente. Jedes hat ein Symbol aus einem oder zwei Buchstaben. Der erste Buchstabe ist groß.
 
 | H – Wasserstoff | C – Kohlenstoff | N – Stickstoff | O – Sauerstoff |
 | --- | --- | --- | --- |
 | Na – Natrium | Mg – Magnesium | Al – Aluminium | S – Schwefel |
 | Cl – Chlor | Fe – Eisen | Cu – Kupfer | Au – Gold |
 
-Manche Symbole kommen aus dem Lateinischen: Na von „Natrium“, Fe von „Ferrum“, Au von „Aurum“.
+Manche Symbole kommen aus dem Lateinischen: Fe von „Ferrum“ (Eisen), Au von „Aurum“ (Gold).
 
 #### 2. Das Kern-Hülle-Modell
 
-Früher dachte man, Atome seien kleine, massive Kugeln (Dalton, um 1800). Der Forscher Ernest Rutherford beschoss 1911 eine hauchdünne Goldfolie mit winzigen Teilchen. Fast alle flogen einfach durch! Nur ganz wenige prallten zurück. Daraus folgte: Ein Atom ist fast leer und hat einen winzigen, schweren Kern.
+Früher dachte man, Atome seien kleine, volle Kugeln (Dalton, um 1800). Ernest Rutherford beschoss 1911 eine hauchdünne Goldfolie mit winzigen Teilchen. Fast alle flogen einfach durch! Nur ganz wenige prallten zurück. Daraus folgte: Ein Atom ist fast leer. Es hat einen winzigen, schweren Kern.
 
 **Atomkern** (winzig, schwer)
 • Protonen p⁺ – positiv geladen
@@ -1267,11 +1209,11 @@ Massenzahl = Protonen + Neutronen
 
 #### 3. Das Schalenmodell
 
-Im Schalenmodell sind die Elektronen auf Schalen um den Kern verteilt. Von innen nach außen gilt (vereinfacht für die ersten 20 Elemente):
+Im Schalenmodell sind die Elektronen auf Schalen um den Kern verteilt. Für die ersten 20 Elemente gilt vereinfacht:
 
 1. Schale: max. 2 e⁻  |  2. Schale: max. 8 e⁻  |  3. Schale: max. 8 e⁻  |  4. Schale: Rest
 
-Die Elektronen auf der äußersten Schale heißen Außenelektronen (oder Valenzelektronen). Sie sind für chemische Reaktionen am wichtigsten.
+Die Elektronen auf der äußersten Schale heißen Außenelektronen. Sie sind für chemische Reaktionen am wichtigsten.
 
 Beispiel Natrium (11 Elektronen): 2 – 8 – 1. Natrium hat 3 Schalen und 1 Außenelektron.
 
@@ -1283,9 +1225,7 @@ Im Periodensystem sind die Elemente nach der Ordnungszahl sortiert.
 
 - Eine **Spalte** heißt Hauptgruppe. Hauptgruppennummer = **Anzahl der Außenelektronen**.
 
-Elemente einer Hauptgruppe verhalten sich ähnlich. Wichtige Familien: I Alkalimetalle (sehr reaktiv), II Erdalkalimetalle, VII Halogene, VIII Edelgase (volle Außenschale, reagieren kaum).
-
-→ Periodensystem: siehe Anhang am Ende des Heftes.
+Elemente einer Hauptgruppe verhalten sich ähnlich. Wichtige Gruppen: I Alkalimetalle (sehr reaktiv), VII Halogene, VIII Edelgase (volle Außenschale, reagieren kaum).
 
 ### 💡 Merke
 
@@ -1349,7 +1289,7 @@ Aluminium steht in der 3. Periode und in der III. Hauptgruppe. Es hat also _____
 
 ```
 
-**Aufgabe 7.7:** Rutherford beschoss eine Goldfolie. Fast alle Teilchen flogen durch. Was schloss er daraus?
+**Aufgabe 7.7 (★ Zusatz):** Rutherford beschoss eine Goldfolie. Fast alle Teilchen flogen durch. Was schloss er daraus?
 
 
 _______________________________________________________________
@@ -1359,7 +1299,7 @@ _______________________________________________________________
 _______________________________________________________________
 
 
-### 💻 Labor-Aufgaben: Atom-Baukasten
+### 💻 Labor-Aufgabe: Atom-Baukasten
 
 *Öffne auf der Lernseite Kapitel 7 → Labor. Baue Atome aus Protonen, Neutronen und Elektronen. Der Baukasten zeigt dir, welches Element du gebaut hast und wie die Elektronen auf den Schalen verteilt sind.*
 
@@ -1367,14 +1307,6 @@ _______________________________________________________________
 
 
 _______________________________________________________________
-
-_______________________________________________________________
-
-_______________________________________________________________
-
-
-**Aufgabe 7.L2:** Was passiert, wenn du bei einem Atom ein Elektron wegnimmst? Was zeigt der Baukasten an?
-
 
 _______________________________________________________________
 
@@ -1406,6 +1338,10 @@ Meine Punkte: ____ von 5
 | Ich kann das Schalenmodell für die Elemente 1–20 zeichnen. | ☐ | ☐ | ☐ |
 | Ich kann aus dem Periodensystem Schalen und Außenelektronen ablesen. | ☐ | ☐ | ☐ |
 
+**🔁 Zurück zum Einstieg:** Stimmt deine Vermutung? Was weißt du jetzt?
+
+_______________________________________________________________
+
 ---
 
 ## Kapitel 8: 🔗 Chemische Bindung
@@ -1436,25 +1372,25 @@ _______________________________________________________________
 
 #### 1. Die Edelgasregel
 
-Edelgase reagieren fast nie, weil ihre Außenschale **voll** ist (meist 8 Außenelektronen, bei Helium 2). Alle anderen Atome „wollen“ auch eine volle Außenschale. Das nennt man Edelgasregel (Achterregel / Oktettregel).
+Edelgase reagieren fast nie. Ihre Außenschale ist **voll** (meist 8 Außenelektronen, bei Helium 2). Andere Atome erreichen bei Reaktionen auch eine volle Außenschale. Das ist die Edelgasregel (Achterregel).
 
 Dafür gibt es drei Möglichkeiten: Elektronen **abgeben**, Elektronen **aufnehmen** oder Elektronen **teilen**.
 
 #### 2. Ionen und Ionenbindung
 
-**Metallatome** haben wenige Außenelektronen (1–3). Sie **geben** diese ab. Dann haben sie mehr Protonen als Elektronen: Es entsteht ein positives Ion (Kation), z. B. Na⁺.
+**Metallatome** haben wenige Außenelektronen (1–3). Sie **geben** diese ab. Dann haben sie mehr Protonen als Elektronen. Es entsteht ein positives Ion (Kation), z. B. Na⁺.
 
 **Nichtmetallatome** haben viele Außenelektronen (5–7). Sie **nehmen** Elektronen auf. Es entsteht ein negatives Ion (Anion), z. B. Cl⁻.
 
 Na (2-8-1) → Na⁺ (2-8) + e⁻     Cl (2-8-7) + e⁻ → Cl⁻ (2-8-8)
 
-Positive und negative Ionen ziehen sich stark an. Das ist die Ionenbindung. Die Ionen ordnen sich in einem Ionengitter an: So entsteht ein Salzkristall, z. B. Natriumchlorid NaCl.
+Positive und negative Ionen ziehen sich stark an. Das ist die Ionenbindung. Die Ionen ordnen sich in einem Ionengitter an. So entsteht ein Salzkristall, z. B. Natriumchlorid NaCl.
 
 **Eigenschaften von Salzen:** hart, spröde, hohe Schmelztemperatur (Kochsalz: 801 °C), Schmelze und Lösung leiten den Strom (frei bewegliche Ionen).
 
 #### 3. Elektronenpaarbindung und Moleküle
 
-Treffen **zwei Nichtmetallatome** aufeinander, will keins Elektronen abgeben. Sie **teilen** sich deshalb Elektronen. Ein gemeinsames Elektronenpaar hält die Atome zusammen: Elektronenpaarbindung (Atombindung). So entstehen Moleküle.
+Bei **zwei Nichtmetallatomen** gibt keines Elektronen ab. Sie **teilen** sich Elektronen. Ein gemeinsames Elektronenpaar hält die Atome zusammen. Das ist die Elektronenpaarbindung. So entstehen Moleküle.
 
 Man schreibt ein gemeinsames Elektronenpaar als Strich:
 
@@ -1521,7 +1457,7 @@ Metallatome __________ Elektronen. Es entstehen __________ geladene Ionen. Nicht
 4. Magnesiumoxid → __________
 5. Chlorgas Cl₂ → __________
 
-**Aufgabe 8.4:** Bestimme die Formeln der Salze.
+**Aufgabe 8.4 (★ Zusatz):** Bestimme die Formeln der Salze.
 
 Natrium + Chlor: __________. Magnesium + Sauerstoff: __________. Calcium + Chlor: __________.
 
@@ -1534,7 +1470,7 @@ Natrium + Chlor: __________. Magnesium + Sauerstoff: __________. Calcium + Chlor
 | Metalle leiten den Strom wegen des Elektronengases. | ☐ | ☐ |
 | Ein Natrium-Ion Na⁺ hat ein Elektron mehr als ein Natriumatom. | ☐ | ☐ |
 
-**Aufgabe 8.6:** Beschreibe mit eigenen Worten, wie aus einem Natriumatom und einem Chloratom Kochsalz entsteht.
+**Aufgabe 8.6 (★ Zusatz):** Beschreibe mit eigenen Worten, wie aus einem Natriumatom und einem Chloratom Kochsalz entsteht.
 
 
 _______________________________________________________________
@@ -1546,7 +1482,7 @@ _______________________________________________________________
 _______________________________________________________________
 
 
-### 💻 Labor-Aufgaben: Bindungs-Werkstatt
+### 💻 Labor-Aufgabe: Bindungs-Werkstatt
 
 *Öffne auf der Lernseite Kapitel 8 → Labor. Wähle zwei Elemente aus. Starte die Reaktion und beobachte, ob Elektronen übertragen oder geteilt werden. Notiere Bindungsart und Formel.*
 
@@ -1556,14 +1492,6 @@ _______________________________________________________________
 _______________________________________________________________
 
 _______________________________________________________________
-
-_______________________________________________________________
-
-_______________________________________________________________
-
-
-**Aufgabe 8.L2:** Bei welchem Paar werden Elektronen geteilt? Woran erkennst du das?
-
 
 _______________________________________________________________
 
@@ -1595,6 +1523,10 @@ Meine Punkte: ____ von 5
 | Ich kann die Elektronenpaarbindung an Molekülen wie H₂ und H₂O erklären. | ☐ | ☐ | ☐ |
 | Ich kann die drei Bindungsarten unterscheiden und Stoffen zuordnen. | ☐ | ☐ | ☐ |
 
+**🔁 Zurück zum Einstieg:** Stimmt deine Vermutung? Was weißt du jetzt?
+
+_______________________________________________________________
+
 ---
 
 ## Kapitel 9: 🧪 Säuren, Laugen und Neutralisation
@@ -1613,7 +1545,7 @@ Meine Punkte: ____ von 5
 
 ### 🚪 Einstieg: Zauberei mit Rotkohl
 
-Rotkohlsaft ist violett. Gibt man Zitronensaft hinein, wird er rot. Gibt man etwas Waschpulver hinein, wird er grün. Kein Trick – sondern Chemie! Rotkohlsaft ist ein Farbstoff, der „anzeigt“, wie eine Lösung ist.
+Rotkohlsaft ist violett. Mit Zitronensaft wird er rot. Mit etwas Waschpulver wird er grün. Das ist kein Zaubertrick, sondern Chemie! Der Farbstoff im Rotkohl „zeigt an“, wie eine Lösung ist.
 
 **🤔 Welche Farbe erwartest du, wenn du Essig in Rotkohlsaft gibst? Begründe.**
 
@@ -1625,7 +1557,7 @@ _______________________________________________________________
 
 #### 1. Sauer, neutral, alkalisch
 
-Lösungen können **sauer**, **neutral** oder **alkalisch** (auch: basisch) sein. Erkennen kann man das mit einem Indikator – einem Farbstoff, der seine Farbe ändert:
+Lösungen sind **sauer**, **neutral** oder **alkalisch** (auch: basisch). Das zeigt ein Indikator. Das ist ein Farbstoff, der seine Farbe ändert:
 
 | Indikator | sauer | neutral | alkalisch |
 | --- | --- | --- | --- |
@@ -1635,8 +1567,6 @@ Lösungen können **sauer**, **neutral** oder **alkalisch** (auch: basisch) sein
 #### 2. Die pH-Skala
 
 Wie stark sauer oder alkalisch eine Lösung ist, gibt der pH-Wert an. Die Skala geht von 0 bis 14:
-
-**0 – 1 – 2 – 3 – 4 – 5 – 6 (sauer) | 7 (neutral) | 8 – 9 – 10 – 11 – 12 – 13 – 14 (alkalisch)**
 
 - **pH unter 7:** sauer (je kleiner, desto stärker sauer)
 
@@ -1650,23 +1580,23 @@ Säuren im Alltag: Zitronensäure (Zitrone, Entkalker), Essigsäure (Essig), Koh
 
 **Gemeinsam ist allen sauren Lösungen:** Sie enthalten **Wasserstoff-Ionen H⁺**. Diese machen die Lösung sauer.
 
-**Eigenschaften:** schmecken sauer (nur Lebensmittel!), färben Indikatoren rot, lösen Kalk auf, reagieren mit unedlen Metallen wie Magnesium oder Zink → dabei entsteht Wasserstoff (Knallgasprobe).
+**Eigenschaften:** Sie schmecken sauer (nur bei Lebensmitteln testen!). Sie färben Indikatoren rot und lösen Kalk auf. Mit Metallen wie Magnesium oder Zink entsteht Wasserstoff (Knallgasprobe).
 
 ⚠️ Konzentrierte Säuren sind ätzend. Beim Verdünnen gilt: **„Erst das Wasser, dann die Säure, sonst geschieht das Ungeheure!“**
 
 #### 4. Laugen
 
-Laugen sind alkalische Lösungen. Sie entstehen z. B., wenn man Metallhydroxide in Wasser löst: Natriumhydroxid + Wasser → Natronlauge.
+Laugen sind alkalische Lösungen. Beispiel: Löst man Natriumhydroxid in Wasser, entsteht Natronlauge.
 
 **Gemeinsam ist allen Laugen:** Sie enthalten **Hydroxid-Ionen OH⁻**.
 
-Laugen im Alltag: Seifenlauge (schwach), Waschmittel, Abflussreiniger, Backofenreiniger (stark!). Laugen fühlen sich seifig an und lösen Fett und Haare.
+Laugen im Alltag: Seifenlauge (schwach), Waschmittel, Abflussreiniger und Backofenreiniger (stark!). Laugen fühlen sich seifig an. Sie lösen Fett und Haare.
 
 ⚠️ Laugen sind für die Augen besonders gefährlich – Schutzbrille! Spritzer sofort mit viel Wasser abspülen.
 
 #### 5. Die Neutralisation
 
-Gibt man zu einer Säure genau so viel Lauge, dass die Lösung neutral wird (pH 7), heißt das Neutralisation. Dabei reagieren die H⁺-Ionen der Säure mit den OH⁻-Ionen der Lauge zu Wasser:
+Gibt man zu einer Säure genau so viel Lauge, dass die Lösung neutral wird (pH 7), heißt das Neutralisation. Die H⁺-Ionen der Säure und die OH⁻-Ionen der Lauge reagieren zu Wasser:
 
 H⁺ + OH⁻ → H₂O
 
@@ -1674,7 +1604,7 @@ Säure + Lauge → Salz + Wasser
 
 Salzsäure + Natronlauge → Natriumchlorid (Kochsalz) + Wasser
 
-Anwendungen: Tabletten gegen Sodbrennen (zu viel Magensäure), Kalk auf saure Böden streuen, Abwasser in Fabriken neutralisieren. Die Neutralisation ist exotherm – die Lösung wird warm.
+Anwendungen: Tabletten gegen Sodbrennen (zu viel Magensäure), Kalk auf saure Böden streuen, Abwasser in Fabriken neutralisieren. Die Neutralisation ist exotherm: Die Lösung wird warm.
 
 ### 💡 Merke
 
@@ -1739,7 +1669,7 @@ Salzsäure + Natronlauge → __________ + __________
 | Säuren reagieren mit Magnesium, dabei entsteht Wasserstoff. | ☐ | ☐ |
 | Beim Verdünnen gießt man Wasser in die konzentrierte Säure. | ☐ | ☐ |
 
-**Aufgabe 9.7:** Lisa hat Sodbrennen (zu viel Magensäure). Der Arzt gibt ihr eine Tablette, die eine schwache Base enthält. Erkläre, warum das hilft.
+**Aufgabe 9.7 (★ Zusatz):** Lisa hat Sodbrennen (zu viel Magensäure). Der Arzt gibt ihr eine Tablette, die eine schwache Base enthält. Erkläre, warum das hilft.
 
 
 _______________________________________________________________
@@ -1749,21 +1679,9 @@ _______________________________________________________________
 _______________________________________________________________
 
 
-### 💻 Labor-Aufgaben: pH-Labor
+### 💻 Labor-Aufgabe: pH-Labor
 
 *Öffne auf der Lernseite Kapitel 9 → Labor. Teil A: Teste Haushaltsstoffe mit Rotkohlsaft. Teil B: Neutralisiere Salzsäure, indem du tropfenweise Natronlauge zugibst. Beobachte pH-Wert und Farbe.*
-
-**Aufgabe 9.L1:** Trage für 5 Haushaltsstoffe aus dem Labor Farbe und pH-Wert ein und ordne zu: sauer, neutral oder alkalisch.
-
-
-_______________________________________________________________
-
-_______________________________________________________________
-
-_______________________________________________________________
-
-_______________________________________________________________
-
 
 **Aufgabe 9.L2:** Teil B: Neutralisation.
 
@@ -1834,6 +1752,10 @@ Meine Punkte: ____ von 5
 | Ich kenne Säuren und Laugen aus dem Alltag und ihre Gefahren. | ☐ | ☐ | ☐ |
 | Ich weiß, welche Ionen Säuren (H⁺) und Laugen (OH⁻) enthalten. | ☐ | ☐ | ☐ |
 | Ich kann die Neutralisation beschreiben und eine Wortgleichung dazu aufstellen. | ☐ | ☐ | ☐ |
+
+**🔁 Zurück zum Einstieg:** Stimmt deine Vermutung? Was weißt du jetzt?
+
+_______________________________________________________________
 
 ---
 

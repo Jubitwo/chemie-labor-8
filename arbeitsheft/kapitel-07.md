@@ -16,9 +16,9 @@
 
 ### 🚪 Einstieg: Wie klein ist ein Atom?
 
-Stell dir vor, ein Apfel wird so groß wie die ganze Erde. Dann wäre ein Atom aus diesem Apfel ungefähr so groß wie ein normaler Apfel. In einem einzigen Wassertropfen stecken mehr Atome, als es Sandkörner an allen Stränden der Welt gibt.
+Stell dir vor, ein Apfel wird so groß wie die ganze Erde. Dann wäre ein Atom aus diesem Apfel etwa so groß wie ein normaler Apfel. In einem einzigen Wassertropfen stecken mehr Atome, als es Sandkörner an allen Stränden der Welt gibt.
 
-**🤔 Atome sind unvorstellbar klein. Wie konnten Forscher trotzdem herausfinden, wie ein Atom aufgebaut ist? Stelle eine Vermutung auf.**
+**🤔 Atome sind unvorstellbar klein. Wie konnten Forscher trotzdem herausfinden, wie ein Atom aufgebaut ist? Vermute.**
 
 _______________________________________________________________
 
@@ -28,18 +28,18 @@ _______________________________________________________________
 
 #### 1. Elemente und ihre Symbole
 
-Ein Element ist ein Reinstoff, der nur aus einer Atomsorte besteht. Es gibt 118 Elemente. Jedes hat ein Symbol mit einem oder zwei Buchstaben (der erste groß):
+Ein Element ist ein Reinstoff aus nur einer Atomsorte. Es gibt 118 Elemente. Jedes hat ein Symbol aus einem oder zwei Buchstaben. Der erste Buchstabe ist groß.
 
 | H – Wasserstoff | C – Kohlenstoff | N – Stickstoff | O – Sauerstoff |
 | --- | --- | --- | --- |
 | Na – Natrium | Mg – Magnesium | Al – Aluminium | S – Schwefel |
 | Cl – Chlor | Fe – Eisen | Cu – Kupfer | Au – Gold |
 
-Manche Symbole kommen aus dem Lateinischen: Na von „Natrium“, Fe von „Ferrum“, Au von „Aurum“.
+Manche Symbole kommen aus dem Lateinischen: Fe von „Ferrum“ (Eisen), Au von „Aurum“ (Gold).
 
 #### 2. Das Kern-Hülle-Modell
 
-Früher dachte man, Atome seien kleine, massive Kugeln (Dalton, um 1800). Der Forscher Ernest Rutherford beschoss 1911 eine hauchdünne Goldfolie mit winzigen Teilchen. Fast alle flogen einfach durch! Nur ganz wenige prallten zurück. Daraus folgte: Ein Atom ist fast leer und hat einen winzigen, schweren Kern.
+Früher dachte man, Atome seien kleine, volle Kugeln (Dalton, um 1800). Ernest Rutherford beschoss 1911 eine hauchdünne Goldfolie mit winzigen Teilchen. Fast alle flogen einfach durch! Nur ganz wenige prallten zurück. Daraus folgte: Ein Atom ist fast leer. Es hat einen winzigen, schweren Kern.
 
 **Atomkern** (winzig, schwer)
 • Protonen p⁺ – positiv geladen
@@ -56,11 +56,11 @@ Massenzahl = Protonen + Neutronen
 
 #### 3. Das Schalenmodell
 
-Im Schalenmodell sind die Elektronen auf Schalen um den Kern verteilt. Von innen nach außen gilt (vereinfacht für die ersten 20 Elemente):
+Im Schalenmodell sind die Elektronen auf Schalen um den Kern verteilt. Für die ersten 20 Elemente gilt vereinfacht:
 
 1. Schale: max. 2 e⁻  |  2. Schale: max. 8 e⁻  |  3. Schale: max. 8 e⁻  |  4. Schale: Rest
 
-Die Elektronen auf der äußersten Schale heißen Außenelektronen (oder Valenzelektronen). Sie sind für chemische Reaktionen am wichtigsten.
+Die Elektronen auf der äußersten Schale heißen Außenelektronen. Sie sind für chemische Reaktionen am wichtigsten.
 
 Beispiel Natrium (11 Elektronen): 2 – 8 – 1. Natrium hat 3 Schalen und 1 Außenelektron.
 
@@ -72,9 +72,7 @@ Im Periodensystem sind die Elemente nach der Ordnungszahl sortiert.
 
 - Eine **Spalte** heißt Hauptgruppe. Hauptgruppennummer = **Anzahl der Außenelektronen**.
 
-Elemente einer Hauptgruppe verhalten sich ähnlich. Wichtige Familien: I Alkalimetalle (sehr reaktiv), II Erdalkalimetalle, VII Halogene, VIII Edelgase (volle Außenschale, reagieren kaum).
-
-→ Periodensystem: siehe Anhang am Ende des Heftes.
+Elemente einer Hauptgruppe verhalten sich ähnlich. Wichtige Gruppen: I Alkalimetalle (sehr reaktiv), VII Halogene, VIII Edelgase (volle Außenschale, reagieren kaum).
 
 ### 💡 Merke
 
@@ -138,7 +136,7 @@ Aluminium steht in der 3. Periode und in der III. Hauptgruppe. Es hat also _____
 
 ```
 
-**Aufgabe 7.7:** Rutherford beschoss eine Goldfolie. Fast alle Teilchen flogen durch. Was schloss er daraus?
+**Aufgabe 7.7 (★ Zusatz):** Rutherford beschoss eine Goldfolie. Fast alle Teilchen flogen durch. Was schloss er daraus?
 
 
 _______________________________________________________________
@@ -148,7 +146,7 @@ _______________________________________________________________
 _______________________________________________________________
 
 
-### 💻 Labor-Aufgaben: Atom-Baukasten
+### 💻 Labor-Aufgabe: Atom-Baukasten
 
 *Öffne auf der Lernseite Kapitel 7 → Labor. Baue Atome aus Protonen, Neutronen und Elektronen. Der Baukasten zeigt dir, welches Element du gebaut hast und wie die Elektronen auf den Schalen verteilt sind.*
 
@@ -156,14 +154,6 @@ _______________________________________________________________
 
 
 _______________________________________________________________
-
-_______________________________________________________________
-
-_______________________________________________________________
-
-
-**Aufgabe 7.L2:** Was passiert, wenn du bei einem Atom ein Elektron wegnimmst? Was zeigt der Baukasten an?
-
 
 _______________________________________________________________
 
@@ -194,6 +184,10 @@ Meine Punkte: ____ von 5
 | Ich kann aus der Ordnungszahl Protonen und Elektronen bestimmen. | ☐ | ☐ | ☐ |
 | Ich kann das Schalenmodell für die Elemente 1–20 zeichnen. | ☐ | ☐ | ☐ |
 | Ich kann aus dem Periodensystem Schalen und Außenelektronen ablesen. | ☐ | ☐ | ☐ |
+
+**🔁 Zurück zum Einstieg:** Stimmt deine Vermutung? Was weißt du jetzt?
+
+_______________________________________________________________
 
 ---
 

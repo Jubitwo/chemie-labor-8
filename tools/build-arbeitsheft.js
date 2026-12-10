@@ -37,7 +37,7 @@ function md(html) {
 }
 
 /* ---------- Bilder und Grafiken ---------- */
-const PIKTO_NAMEN = [["explosiv", "explosiv"], ["entzuendbar", "entzündbar"], ["brandfoerdernd", "brandfördernd"], ["gas", "Gas unter Druck"], ["aetzend", "ätzend"], ["giftig", "giftig"], ["reizend", "reizend / gesundheitsschädlich"], ["gesundheit", "gesundheitsgefährdend"], ["umwelt", "umweltgefährlich"]];
+const PIKTO_NAMEN = [["explosiv", "explosiv"], ["entzuendbar", "entzündbar"], ["brandfoerdernd", "brandfördernd"], ["gas", "Gas unter Druck"], ["aetzend", "ätzend"], ["giftig", "giftig"], ["reizend", "reizend / gesundheitsschädlich"], ["gesundheit", "gesundheits&shy;gefährdend"], ["umwelt", "umwelt&shy;gefährlich"]];
 const piktoReihe = () => `<div class="piktoreihe">${PIKTO_NAMEN.map(([k, n]) => `<div><img src="${BILD.url(GHS[k], 160)}" alt=""><span>${n}</span></div>`).join("")}</div>`;
 function hbild(key) {
   const b = B[key]; if (!b || b.heft === false) return "";

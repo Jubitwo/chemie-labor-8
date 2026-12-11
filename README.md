@@ -22,6 +22,8 @@ Jedes Kapitel: Lernziele → Einstieg → Lerntext → Merke → Beispielaufgabe
 
 **Insgesamt:** 73 Aufgaben (63 davon im gedruckten Heft, ★ = Zusatzaufgabe), 45 Selbsttest-Fragen, 104 Wörterbuch-Einträge, Tipps zu fast jeder Aufgabe, Bilder von Wikimedia Commons.
 
+**Spiel „Labor-Chaos“** (`#/spiel`, `js/spiel.js`): Quiz mit Maskottchen Kolbi, 3 Leben, Serien-Bonus, 50:50-Joker, Rekord. Die Fragen werden automatisch aus `js/inhalte-*.js` erzeugt.
+
 **Neu (Dezember 2026):** Menüpunkt *Arbeitsheft* (Heft drucken – ganz oder je Kapitel –, am Bildschirm ausfüllen, „Meine Antworten“ ansehen und drucken), Rückblick auf die Einstiegsvermutung, Versuchsprotokolle am Bildschirm, echte GHS-Gefahrenpiktogramme, Bereich *Für Lehrkräfte* (`#/lehrkraft`, mit Code) mit didaktischen Hinweisen, Erwartungshorizonten und Lösungsblatt.
 
 ## Ordnerstruktur

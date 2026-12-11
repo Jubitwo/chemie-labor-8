@@ -12,6 +12,7 @@ window.LEHRKRAFT = {
       "Aufgaben ohne Stern sind Basisaufgaben (Pflicht). Aufgaben mit ★ sind Zusatzaufgaben für schnelle Lernende (eher M-Niveau).",
       "Auf der Lernseite gibt es zu fast jeder Aufgabe einen Knopf „💡 Tipp“ (gestufte Hilfe), eine Vorlesefunktion und Klick-Erklärungen für Fachwörter.",
       "Das gedruckte Arbeitsheft ist bewusst kurz (ca. 23 Seiten): Pro Kapitel eine Doppelseite mit Einstieg, „Das Wichtigste“ (Merke), 4 Basisaufgaben + 1 ★-Aufgabe, „Das kann ich“ und Rückblick. Dazu die drei Versuchsprotokolle und ein Anhang (Periodensystem, Gefahrenpiktogramme, pH-Skala). Lerntext, Beispiel, Labor-Aufgaben, Selbsttest und Wörterbuch stehen auf der Lernseite. Jedes Kapitel gibt es auch einzeln als PDF (Seite „Arbeitsheft“).",
+      "Spiel „Labor-Chaos“ (Menü „🎮 Spiel“): Quiz-Spiel zum Wiederholen. Die rund 170 Fragen entstehen automatisch aus den Kapiteln (Selbsttests, Richtig/Falsch, Zuordnungen, Elementsymbole, Gefahrensymbole). Kapitel und Tempo sind wählbar (auch ohne Zeitdruck). Am Ende empfiehlt das Spiel die Kapitel mit den meisten Fehlern. Gut geeignet als Wiederholung vor Tests oder für schnelle Schüler.",
       "Aufgaben mit „nur online“ stehen nicht im Heft. Sie eignen sich als Übung, Hausaufgabe oder für schnelle Schüler.",
       "Die Antworten der Schüler werden nur im Browser des jeweiligen Geräts gespeichert (kein Konto, keine Übertragung). Auf geteilten iPads sehen andere Schüler die Einträge – ggf. Gastmodus nutzen oder Browserdaten löschen."
     ],

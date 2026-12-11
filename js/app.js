@@ -202,6 +202,7 @@
       <li>Mach den <b>Selbsttest</b>. Bei 4 von 5 Punkten bist du fit für das Kapitel!</li>
       <li>Schau am Ende zurück: <b>Stimmt deine Vermutung</b> vom Anfang?</li></ol>
     </section>
+    <a class="karte spiel-teaser" href="#/spiel"><span class="spiel-teaser-icon">🧪💥</span><span><span class="marke">Neu · Spiel</span><b>Labor-Chaos</b> – Teste dein Wissen aus allen Kapiteln. Schaffst du einen neuen Rekord, bevor Kolbi in Rauch aufgeht?</span><span class="knopf">Spielen ▶</span></a>
     <h2>Alle Kapitel</h2><div class="kapitelgitter">${KAP.map(kachel).join("")}</div>`;
   }
 
@@ -461,6 +462,7 @@
     else if (h[0] === "woerterbuch") seiteWoerterbuch();
     else if (h[0] === "versuche") seiteVersuche();
     else if (h[0] === "heft") seiteHeft();
+    else if (h[0] === "spiel") { setzeFarbe("#7b2cbf"); window.SPIEL.zeige(app); }
     else if (h[0] === "meinheft") seiteMeinHeft(+h[1]);
     else if (h[0] === "lehrkraft") seiteLehrkraft();
     else if (h[0] === "bildnachweis") seiteBildnachweis();
